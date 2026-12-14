@@ -82,3 +82,11 @@ The last policy does not demonstrate that the other 16 configurations are correc
 Decide which combinations create distinct decisions for players, which share a verified behavior and which introduce new risks. Work with QA to establish regression coverage rather than assuming the number of unique assets determines the amount of testing.
 
 See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars|content constraints]].
+
+## Interactive exercise: Content Coverage Builder
+
+```play-lab
+coverage-budget
+```
+
+Start with three families, four layouts and two visibility conditions. At 20 minutes per configuration, all 24 take 480 minutes; sampling eight takes 160 minutes and leaves 16 supported configurations unreviewed. Excluding one family-layout pair across both conditions leaves 22 supported configurations. Choose all supported to compare full inspection cost. A zero-configuration result means there is no supported content in this model, not that a product is ready. The sample is a count, not a coverage-selection algorithm; use the matrix above to identify meaningful cases.

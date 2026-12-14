@@ -114,3 +114,11 @@ Use [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Desig
 |---|---|
 | [[Game Design/Technical Game Design/Technical Design Practice Exercise#Interactive exercise: Capacitor Lock|Capacitor Lock]] | Distinguish command rejection, countdown completion and restored state. |
 | [[Game Design/Technical Game Design/Game State Across Saves and Sessions#Interactive exercise: Gate save consistency|Gate save consistency]] | Compare consistent and split writes at interruption boundaries. |
+
+## Production planning and readiness
+
+| Tool | What to explore |
+|---|---|
+| [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise#Interactive exercise: Workshop Access Planner|Workshop Access Planner]] | Compare dependencies, scope and specialist capacity. |
+| [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets#Interactive exercise: Content Coverage Builder|Content Coverage Builder]] | Compare supported combinations and inspection effort. |
+| [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates#Interactive exercise: Readiness Review|Readiness Review]] | Keep test evidence separate from limited approval. |

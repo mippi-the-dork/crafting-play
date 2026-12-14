@@ -191,3 +191,11 @@ For the final row, assume the second engineer is qualified and available on Day 
 Explain why an additional resource helps in one case but not the other. Draw the prerequisite graph and mark tasks competing for the same specialist. Revisit the decision if the second engineer could instead help another delayed feature.
 
 See [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|feature feasibility]] and [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependency planning]].
+
+## Interactive exercise: Workshop Access Planner
+
+```play-lab
+production-planner
+```
+
+Compare baseline, checkpoint diagnostics and lockpicking. Change engineering capacity and audio availability separately. With one engineer and audio available on Day 4, the baseline finishes on Day 7, diagnostics on Day 8 and lockpicking on Day 10. Two engineers restore the diagnostics schedule to Day 7 but cannot shorten the baseline prerequisite chain. The model schedules the fixed task order with earliest available capacity; it is not a general-purpose optimal scheduler. The original worked tables remain the fallback. The review date assumes retest success, not actual readiness.

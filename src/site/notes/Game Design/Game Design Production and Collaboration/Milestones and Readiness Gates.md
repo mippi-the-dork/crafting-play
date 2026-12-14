@@ -103,3 +103,11 @@ The authorized owner might permit an isolated internal demonstration that avoids
 If the candidate changes, inspect which evidence still applies. A corrected checkpoint implementation needs appropriate regression testing, while unchanged and independent evidence may remain useful.
 
 See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]].
+
+## Interactive exercise: Readiness Review
+
+```play-lab
+readiness-review
+```
+
+Start with passing traversal and feedback, failed checkpoint restoration and untested performance. Authorize an isolated internal demonstration and inspect the decision: the evidence stays unchanged. In this fictional policy the demonstration requires passing traversal and feedback and excludes the unresolved behaviors; it never authorizes release. Set both remaining criteria to Pass to reach Ready for acceptance decision, not automatic approval. Change one to Retest required to see the gate reopen. The preceding evidence table provides the fallback.

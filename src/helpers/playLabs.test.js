@@ -425,3 +425,10 @@ describe("Technical design fixtures",()=>{
  expect(()=>M.gateSnapshot("invalid",1)).toThrow(RangeError);expect(()=>M.gateSnapshot("atomic",3)).toThrow(RangeError);
  });
 });
+
+
+describe("Production planning fixtures",()=>{
+ it("checks all 18 schedule variants, prerequisite order and specialist capacity",()=>{for(const scope of ["baseline","diagnostics","lockpicking"])for(const engineers of [1,2])for(const day of [4,5,6]){const r=M.productionPlan(scope,engineers,day),expected=scope==="baseline"?day+3:scope==="diagnostics"?Math.max(day,engineers===1?5:4)+3:10;expect(r.finish).toBe(expected);expect(r.effort).toBe({baseline:11,diagnostics:12,lockpicking:14}[scope]);const usage={};for(const t of r.tasks){for(const id of t.requires)expect(r.tasks.find(x=>x.id===id).end).toBeLessThan(t.start);for(let d=t.start;d<=t.end;d++){const k=t.owner+":"+d;usage[k]=(usage[k]||0)+1;expect(usage[k]).toBeLessThanOrEqual(t.owner==="Engineering"?engineers:1);if(t.owner==="Audio")expect(d).toBeGreaterThanOrEqual(day);}}}});
+ it("keeps supported and unreviewed content distinct",()=>{expect(M.coverageBudget(3,4,2,20,false,8)).toEqual({possible:24,supported:24,reviewed:8,unreviewed:16,fullMinutes:480,sampleMinutes:160});expect(M.coverageBudget(3,4,2,20,true,512)).toEqual({possible:24,supported:22,reviewed:22,unreviewed:0,fullMinutes:440,sampleMinutes:440});expect(M.coverageBudget(1,1,1,20,true,8).supported).toBe(0);});
+ it("checks all 512 review combinations without turning a waiver into a pass",()=>{const options=["Pass","Fail","Not tested","Retest required"];for(const a of options)for(const b of options)for(const c of options)for(const d of options)for(const limited of [false,true]){const s=[a,b,c,d],r=M.readinessDecision(s,limited),ready=s.every(x=>x==="Pass");expect(r.ready).toBe(ready);expect(r.passed).toBe(s.filter(x=>x==="Pass").length);expect(r.decision).toBe(ready?"Ready for acceptance decision":limited&&a==="Pass"&&b==="Pass"?"Limited internal demonstration only":"Hold review");}});
+});

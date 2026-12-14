@@ -67,6 +67,9 @@
     "harbor-festival": "Harbor Festival",
     "settings-preview": "Settings preview lifecycle",
     "equipment-bench": "Equipment Bench",
+    "production-planner": "Workshop Access Planner",
+    "coverage-budget": "Content Coverage Builder",
+    "readiness-review": "Readiness Review",
     "capacitor-lock": "Capacitor Lock",
     "save-consistency": "Gate save consistency",
     "workflow-cost": "Workflow cost comparison"
@@ -436,5 +439,27 @@ function gateSnapshot(policy,cut){
  const open=cut===2||cut===1&&policy==="gate-first";
  return {key,open,valid:key===Number(!open)};
 }
-  return Object.freeze({ lockStart,lockStep,gateSnapshot,previewStart,previewStep,benchStart,benchStep,festivalStart,festivalStep,festivalSummary,harborStart,harborStep,undoStart,undoStep,focusRestore,workflowCost,gridStart,gridActions,gridStep,gridGoal,gridMastery,gridAnalysis,twinStart,twinActions,twinStep,twinGoal,twinMastery,twinAnalysis,branchWatchStart,branchWatchVisible,branchWatchActions,branchWatchStep,branchWatchGoal,branchWatchMastery,branchWatchAnalysis,contractStart,contractActions,contractStep,contractGoal,contractMastery,contractAnalysis,freightStart,freightStep,freightGoal,freightMastery,freightAnalysis,workshopPlan,workshopStart,workshopActions,workshopStep,workshopGoal,workshopMastery,workshopAnalysis,circuitStart,circuitActions,circuitStep,circuitGoal,circuitMastery,circuitAnalysis,bridgeStart,bridgeActions,bridgeStep,bridgeGoal,bridgeMastery,bridgeAnalysis,cargoCapacity,watchVisible,watchStart,watchActions,watchStep,watchGoal,watchMastery,watchAnalysis,salvageStart,salvageActions,salvageStep,salvageGoal,salvageMastery,salvageAnalysis,cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStart,expeditionActions,expeditionStep,expeditionForecast,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+function productionPlan(scope,engineers,audioDay){
+ if(!["baseline","diagnostics","lockpicking"].includes(scope)||![1,2].includes(engineers)||![4,5,6].includes(audioDay))throw new RangeError("Invalid planning fixture");
+ const tasks=[["A","Contract","Design",1,[]],["B","Core state","Engineering",2,["A"]],["C","Room placement","Level design",2,["A"]],["D","Text cues","UX",1,["A"]],["E","Audio cue","Audio",1,["B"]]];
+ if(scope==="lockpicking")tasks.push(["J","Lockpicking","Engineering",2,["B","C","D"]]);
+ tasks.push(["F","Integration","Engineering",1,scope==="lockpicking"?["B","C","D","J"]:["B","C","D"]]);
+ if(scope==="diagnostics")tasks.push(["L","Diagnostics","Engineering",1,["B"]]);
+ tasks.push(["G","Acceptance","QA",1,scope==="diagnostics"?["E","F","L"]:["E","F"]]);
+ if(scope==="lockpicking")tasks.push(["K","Alternative verification","QA",1,["J","G"]]);
+ tasks.push(["H","Checkpoint fix","Engineering",1,scope==="lockpicking"?["G","K"]:["G"]],["I","Retest","QA",1,["H"]]);
+ const scheduled=[],byId={},usage={};for(const [id,name,owner,days,requires] of tasks){let start=Math.max(owner==="Audio"?audioDay:1,...requires.map(r=>byId[r].end+1));const capacity=owner==="Engineering"?engineers:1;while(Array.from({length:days},(_,i)=>usage[owner+":"+(start+i)]||0).some(n=>n>=capacity))start++;for(let d=start;d<start+days;d++){const key=owner+":"+d;usage[key]=(usage[key]||0)+1;}const task={id,name,owner,days,requires,start,end:start+days-1};scheduled.push(task);byId[id]=task;}
+ return {tasks:scheduled,finish:byId.I.end,effort:scheduled.reduce((n,t)=>n+t.days,0)};
+}
+function coverageBudget(families,layouts,conditions,minutes,excluded,sampled){
+ if(![families,layouts,conditions].every(n=>Number.isInteger(n)&&n>=1&&n<=8)||!Number.isInteger(minutes)||minutes<5||minutes>60||typeof excluded!=="boolean"||!Number.isInteger(sampled)||sampled<0)throw new RangeError("Invalid coverage fixture");
+ const possible=families*layouts*conditions,supported=possible-(excluded?conditions:0),reviewed=Math.min(sampled,supported);
+ return {possible,supported,reviewed,unreviewed:supported-reviewed,fullMinutes:supported*minutes,sampleMinutes:reviewed*minutes};
+}
+function readinessDecision(states,limited){
+ if(!Array.isArray(states)||states.length!==4||!states.every(s=>["Pass","Fail","Not tested","Retest required"].includes(s))||typeof limited!=="boolean")throw new RangeError("Invalid readiness fixture");
+ const passed=states.filter(s=>s==="Pass").length,ready=passed===4;
+ return {passed,ready,decision:ready?"Ready for acceptance decision":limited&&states[0]==="Pass"&&states[1]==="Pass"?"Limited internal demonstration only":"Hold review"};
+}
+  return Object.freeze({ productionPlan,coverageBudget,readinessDecision,lockStart,lockStep,gateSnapshot,previewStart,previewStep,benchStart,benchStep,festivalStart,festivalStep,festivalSummary,harborStart,harborStep,undoStart,undoStep,focusRestore,workflowCost,gridStart,gridActions,gridStep,gridGoal,gridMastery,gridAnalysis,twinStart,twinActions,twinStep,twinGoal,twinMastery,twinAnalysis,branchWatchStart,branchWatchVisible,branchWatchActions,branchWatchStep,branchWatchGoal,branchWatchMastery,branchWatchAnalysis,contractStart,contractActions,contractStep,contractGoal,contractMastery,contractAnalysis,freightStart,freightStep,freightGoal,freightMastery,freightAnalysis,workshopPlan,workshopStart,workshopActions,workshopStep,workshopGoal,workshopMastery,workshopAnalysis,circuitStart,circuitActions,circuitStep,circuitGoal,circuitMastery,circuitAnalysis,bridgeStart,bridgeActions,bridgeStep,bridgeGoal,bridgeMastery,bridgeAnalysis,cargoCapacity,watchVisible,watchStart,watchActions,watchStep,watchGoal,watchMastery,watchAnalysis,salvageStart,salvageActions,salvageStep,salvageGoal,salvageMastery,salvageAnalysis,cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStart,expeditionActions,expeditionStep,expeditionForecast,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

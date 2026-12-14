@@ -131,3 +131,9 @@ A team adds a throwable light to a stealth game. The feature is fun in a test ro
 Use this as a conversation starter rather than a universal assignment chart. A small studio may combine responsibilities. The important distinction is between the decision, the work and the evidence required to accept the result.
 
 See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|feature ownership]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|feature feasibility]].
+
+## Practice production decisions interactively
+
+- [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise#Interactive exercise: Workshop Access Planner|Workshop Access Planner]]: compare scope, dependencies and staffing.
+- [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets#Interactive exercise: Content Coverage Builder|Content Coverage Builder]]: compare supported configurations and inspection effort.
+- [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates#Interactive exercise: Readiness Review|Readiness Review]]: distinguish evidence from limited approval.
