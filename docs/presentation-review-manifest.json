@@ -3891,6 +3891,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Game Design Documentation.md",
+      "sha256": "6324e0382b7fcd9e65c4e65136ae5e2d8324603de59dab3e67ea86111aee3a36",
+      "url": "/game-design/game-design-production-and-collaboration/game-design-documentation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility.md",
+      "sha256": "adde08eec0171b81c0d265861597fcc0a668dbbdd1fe53945f6df6cfda3815df",
+      "url": "/game-design/game-design-production-and-collaboration/feature-scoping-and-feasibility/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control.md",
+      "sha256": "80a3b5a81857e5149b4e42ff3c0f5e003a77bf516e440c1bfa1d5b76c23e4d6a",
+      "url": "/game-design/game-design-production-and-collaboration/feature-prioritization-and-scope-control/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Development Dependencies and Risk.md",
+      "sha256": "cf3b63561b0ff3b6e6c70a05ec5053c23139c1ba4403ea379fc4a33a08f53d37",
+      "url": "/game-design/game-design-production-and-collaboration/development-dependencies-and-risk/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets.md",
+      "sha256": "cb554d5661903ecce47d8f1033be9cd9ca4c13990898c187c7eb262601d4b9bb",
+      "url": "/game-design/game-design-production-and-collaboration/content-variation-and-authoring-budgets/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Managing Design Changes.md",
+      "sha256": "a3bf390fb44c86c859d53da0370bf70e3d5c27874f33b4d376f7c58c15ec8977",
+      "url": "/game-design/game-design-production-and-collaboration/managing-design-changes/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Iterative Design in Production.md",
+      "sha256": "6947dac25995352a6889b94499092879ce1ac3027cb99653fac09f287b9021b2",
+      "url": "/game-design/game-design-production-and-collaboration/iterative-design-in-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

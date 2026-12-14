@@ -8659,5 +8659,208 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Bounded leadership scope covers development and direction; not general people management."
     }
+  },
+  "Game Design/Game Design Production and Collaboration/Game Design Documentation.md": {
+    "sha256": "6324e0382b7fcd9e65c4e65136ae5e2d8324603de59dab3e67ea86111aee3a36",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates required gameplay guarantees, illustrative values and open decisions.",
+      "depth": "Artifact choice, canonical rules, downstream acceptance and scope of changes.",
+      "application": "Write a minimum player contract and record local versus shared changes.",
+      "examples": "Recovery change from 0.8 to 1.0 seconds illustrates local override versus shared default.",
+      "verification": "Representative teammate handoff and document-use observation pending.",
+      "readability": "Source headings, introductory material and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "22 wiki occurrences checked against pinned note paths, including 3 section occurrences verified against exact headings in prior validation batch. Rendered navigation pending.",
+      "references": "Original instructional examples and internal links; no named external source identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical examples, application and limitations."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility.md": {
+    "sha256": "adde08eec0171b81c0d265861597fcc0a668dbbdd1fe53945f6df6cfda3815df",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes aggregate effort from specialist capacity and calendar schedule.",
+      "depth": "Shared systems, content, integration, authoring, verification and uncertain estimates.",
+      "application": "Use feature capacity CSV and compare discipline margins.",
+      "examples": "36 hours required versus 40 available; engineering deficit six hours. CSV defaults independently calculated: net 136, effort 136, remaining zero.",
+      "verification": "CSV source and formulas inspected; default arithmetic checked, spreadsheet application import/recalculation and representative scheduling pending.",
+      "readability": "Source headings, introductory material and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "14 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in prior validation batch. Download source exists at src/site/downloads/feature-capacity.csv. Rendered navigation pending.",
+      "references": "Original instructional examples and internal links; no named external source identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical examples, application and limitations."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control.md": {
+    "sha256": "80a3b5a81857e5149b4e42ff3c0f5e003a77bf516e440c1bfa1d5b76c23e4d6a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes removing implementation from removing player-facing function.",
+      "depth": "Dependency-aware cuts, evidence, reversible alternatives and future option costs.",
+      "application": "Use trade-off card and evaluate complete remaining player route.",
+      "examples": "5 minus 2 minus 1 = 2 person-days net; 2/6 = one-third break-even under stated assumptions.",
+      "verification": "Representative route and playtest evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "13 wiki occurrences checked against pinned note paths, including 3 section occurrences verified against exact headings in prior validation batch. Rendered navigation pending.",
+      "references": "Original instructional examples and internal links; no named external source identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical examples, application and limitations."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Development Dependencies and Risk.md": {
+    "sha256": "cf3b63561b0ff3b6e6c70a05ec5053c23139c1ba4403ea379fc4a33a08f53d37",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates prerequisite graph, staffing and available evidence.",
+      "depth": "Float, provisional assumptions, fallback triggers and parallel work.",
+      "application": "Name dependency output, owner, trigger and fallback.",
+      "examples": "Five consecutive working days ending Day 12 start Day 8, inclusive.",
+      "verification": "Representative dependency execution and risk response evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "12 wiki occurrences checked against pinned note paths, including 3 section occurrences verified against exact headings in prior validation batch. Rendered navigation pending.",
+      "references": "Original instructional examples and internal links; no named external source identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical examples, application and limitations."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets.md": {
+    "sha256": "cb554d5661903ecce47d8f1033be9cd9ca4c13990898c187c7eb262601d4b9bb",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes unique assets, supported combinations and reviewed sample.",
+      "depth": "Coverage matrix, authored variation, review cost and excluded configurations.",
+      "application": "Use Content Coverage Builder; select meaningful representative configurations manually.",
+      "examples": "3×4×2=24; excluding one pairing leaves 22; sample eight costs 160 minutes, leaving 16 unreviewed before exclusion.",
+      "verification": "Pass 186 standalone model checks 162 combinations; full CI and rendered interaction pending.",
+      "readability": "Source headings, introductory material and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "9 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in prior validation batch. Rendered navigation pending.",
+      "references": "Original instructional examples and internal links; no named external source identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical examples, application and limitations."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Managing Design Changes.md": {
+    "sha256": "a3bf390fb44c86c859d53da0370bf70e3d5c27874f33b4d376f7c58c15ec8977",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes new requirement, defect, migration and compatibility exception.",
+      "depth": "Impact inventory, shared rules, verification and exception retirement.",
+      "application": "Trace scanner or traversal changes through content and canonical rules.",
+      "examples": "9×0.5+3×3=13.5 repair hours; 30×10/60=5 audit hours; total 18.5. Two of four exceptions ready for retirement.",
+      "verification": "Representative migration, regression and old-save compatibility evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "15 wiki occurrences checked against pinned note paths, including 2 section occurrences verified against exact headings in prior validation batch. Rendered navigation pending.",
+      "references": "Original instructional examples and internal links; no named external source identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical examples, application and limitations."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Iterative Design in Production.md": {
+    "sha256": "6947dac25995352a6889b94499092879ce1ac3027cb99653fac09f287b9021b2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes playable evidence from process and elapsed time from effort.",
+      "depth": "Turnaround cost, bounded experiments, stopping conditions and combined changes.",
+      "application": "Compare four cue/recovery candidates and retain observation provenance.",
+      "examples": "Four configurations isolate two factors and their combination; source cautions about familiar participants.",
+      "verification": "Actual comparative playtests and production workflow measurements pending.",
+      "readability": "Source headings, introductory material and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "11 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in prior validation batch. Rendered navigation pending.",
+      "references": "Publisher destination reconciled in pass 188; full source-claim review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical examples, application and limitations."
+    }
   }
 }
