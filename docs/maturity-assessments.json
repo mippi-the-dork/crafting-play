@@ -7528,5 +7528,208 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
     }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design.md": {
+    "sha256": "4ac0ecef72e360f47f81abeef79b7e202683c2ef0bf0daff48a42c41359533ac",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes experience across rules, interaction, presentation and access from individual screen design.",
+      "depth": "Eighteen chapter routes, shared responsibilities and end-to-end interrupted preparation task.",
+      "application": "Trace a flooded-passage expedition through equipment inspection, invitation, changed requirement and validated entry.",
+      "examples": "Prior selection can be restored without restoring obsolete mission eligibility or committing inspected equipment.",
+      "verification": "Pass 173 paper flow; prototype, participant comprehension and full journey verification pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "46 wiki link occurrences checked against existing source note destinations at pinned revision. Rendered links, images and accessibility remain separate verification tasks.",
+      "references": "3 distinct external URLs inventoried. Pass 175 destination reconciliation reported; independent comprehensive source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Study path scope explicitly remains in development; end-to-end prototype and specialist coverage review pending."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Game UX Fundamentals.md": {
+    "sha256": "60d08740b40c0e2c9c048390e3dc2f0f52b06eadf3a72adcee9293f552802ee3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes intended challenge, accidental friction, rule understanding and execution barriers.",
+      "depth": "Maps player intention to action and outcome; separates perception, capability choice, placement and traversal.",
+      "application": "Observe selected tool, attempted deployment, surface eligibility and response without coaching.",
+      "examples": "Correct platform selected but unsuitable placement surface rejects deployment; another tool tutorial would not resolve that failure.",
+      "verification": "Pass 170 source fixture; actual player observations and access evaluation pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "10 wiki link occurrences checked against existing source note destinations at pinned revision. Rendered links, images and accessibility remain separate verification tasks.",
+      "references": "3 distinct external URLs inventoried. Pass 175 destination reconciliation reported; independent comprehensive source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Player Interaction Design.md": {
+    "sha256": "df3de7ba600c5f5d6870baeb4df86296f26b9db6ee835c40de9dd07eabfc87be",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes prospective selection from accepted interaction, current eligibility and commitment.",
+      "depth": "Targeting, conflicting signifiers, hysteresis, crowded spaces, interruption and alternate input.",
+      "application": "Compare accepted machine A repair with reticle moving to machine B; test eligibility loss and alternative input.",
+      "examples": "Two-second repair remains bound to A when reticle moves after one second; cancellation does not transfer progress.",
+      "verification": "Pass 170 policy fixture; actual target arbitration, authoritative ordering and input behavior pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "14 wiki link occurrences checked against existing source note destinations at pinned revision. Rendered links, images and accessibility remain separate verification tasks.",
+      "references": "1 distinct external URLs inventoried. Pass 175 destination reconciliation reported; independent comprehensive source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Information Architecture for Games.md": {
+    "sha256": "ba37809205cf0d0724c0980ffeeb23dcfbebe9567be21e4344883761247f80bf",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes route length from discoverability and shared gameplay identity from separate entry paths.",
+      "depth": "Task grouping, predictable navigation, retrieval costs, returning context and contextual shortcuts.",
+      "application": "Prototype a loadout route and mission shortcut with owned, unavailable and unowned tools.",
+      "examples": "Four transitions each way versus one each way, eight versus two, without claiming faster discovery.",
+      "verification": "Pass 170 illustrative route counts; actual navigation, context restoration and participant performance pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "10 wiki link occurrences checked against existing source note destinations at pinned revision. Rendered links, images and accessibility remain separate verification tasks.",
+      "references": "No named external source identified; original instructional examples and internal framework links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/HUD Design.md": {
+    "sha256": "66749962b7010efc51227dd284eaef7f1caadf81cedee4f7c41beea6174d4260",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates visibility, timing, priority and the actual required player response.",
+      "depth": "Context-dependent information, overlap, queued notices, world cues and alternative sensory channels.",
+      "application": "Compare two encounter wireframes and urgent notice timing at larger text and supported aspect ratios.",
+      "examples": "Two-second charge minus 0.5 interpretation and 0.4 response leaves 1.1 seconds; 1.2-second queue leaves -0.1.",
+      "verification": "Pass 170 arithmetic; actual wireframe rendering, encounter response and perceptual evidence pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "9 wiki link occurrences checked against existing source note destinations at pinned revision. Rendered links, images and accessibility remain separate verification tasks.",
+      "references": "1 distinct external URLs inventoried. Pass 175 destination reconciliation reported; independent comprehensive source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Diegetic and Non-Diegetic Interfaces.md": {
+    "sha256": "ad05674354fdd44ff7f6765401d6a79a78cbbffd7c9db695dd09146bd514cf1e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes source of gameplay fact from presentation and warning state from cue trigger.",
+      "depth": "Fictional devices, overlays, occlusion, camera motion and equivalent information across alternatives.",
+      "application": "Toggle overlay during depletion, after refill and when instrument hidden; preserve shared threshold.",
+      "examples": "Air values 25,20,15,21 yield inactive,active,active,inactive at threshold 20 inclusive.",
+      "verification": "Pass 170 threshold checks; actual camera, display, sound, access and state synchronization pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "9 wiki link occurrences checked against existing source note destinations at pinned revision. Rendered links, images and accessibility remain separate verification tasks.",
+      "references": "1 distinct external URLs inventoried. Pass 175 destination reconciliation reported; independent comprehensive source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation.md": {
+    "sha256": "b0b5df350e919208e6ed348565f03c9cdc27ad3105bd84365443d6983487cd97",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes logical focus identity, actual device focus, selection and committed equipment.",
+      "depth": "Modal navigation ownership, confirmation costs, return policy and removal/reorder/filter cases.",
+      "application": "Use Focus restoration lab for removal; separately test reordering and real keyboard/controller focus.",
+      "examples": "A,B,C becomes C,A,B; old row two identifies A while identity B correctly resolves to row three.",
+      "verification": "Pass 171 illustrative identity checks; browser/device focus and combined modal behavior remain pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "7 wiki link occurrences checked against existing source note destinations at pinned revision. Rendered links, images and accessibility remain separate verification tasks.",
+      "references": "4 distinct external URLs inventoried. Pass 175 destination reconciliation reported; independent comprehensive source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
   }
 }

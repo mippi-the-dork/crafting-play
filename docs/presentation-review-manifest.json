@@ -3384,6 +3384,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design.md",
+      "sha256": "4ac0ecef72e360f47f81abeef79b7e202683c2ef0bf0daff48a42c41359533ac",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/game-ux-ui-and-accessibility-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Game UX Fundamentals.md",
+      "sha256": "60d08740b40c0e2c9c048390e3dc2f0f52b06eadf3a72adcee9293f552802ee3",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/game-ux-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Player Interaction Design.md",
+      "sha256": "df3de7ba600c5f5d6870baeb4df86296f26b9db6ee835c40de9dd07eabfc87be",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/player-interaction-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Information Architecture for Games.md",
+      "sha256": "ba37809205cf0d0724c0980ffeeb23dcfbebe9567be21e4344883761247f80bf",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/information-architecture-for-games/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/HUD Design.md",
+      "sha256": "66749962b7010efc51227dd284eaef7f1caadf81cedee4f7c41beea6174d4260",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/hud-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Diegetic and Non-Diegetic Interfaces.md",
+      "sha256": "ad05674354fdd44ff7f6765401d6a79a78cbbffd7c9db695dd09146bd514cf1e",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/diegetic-and-non-diegetic-interfaces/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation.md",
+      "sha256": "b0b5df350e919208e6ed348565f03c9cdc27ad3105bd84365443d6983487cd97",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/menu-design-and-navigation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
