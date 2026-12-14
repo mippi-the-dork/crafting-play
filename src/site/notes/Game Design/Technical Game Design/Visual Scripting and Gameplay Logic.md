@@ -95,3 +95,19 @@ A checkpoint graph binds a listener when activated. The player activates it twic
 Define whether activation should replace an existing subscription, do nothing if already active, or create another independent listener. In this fixture only one listener is intended. Deactivation must remove it and a later activation may create it again.
 
 Test activate, activate, event, deactivate, event, activate, event. Expected cumulative reward counts after the three events are one, one and two. Use a trace of subscription ownership rather than adding a cooldown to hide the duplicate response.
+
+## Make the graph's inputs and outputs inspectable
+
+A designer builds a graph that selects a loot category, spends a token and plays a reveal animation. The result sometimes changes when the interface refreshes because the preview graph also performs selection.
+
+Separate a read-only preview from a committed draw. The committed result should carry enough information for the reveal to display the selected category without repeating the random choice.
+
+| Graph operation | Changes token balance? | Chooses committed reward? |
+|---|---|---|
+| Refresh preview | No | No |
+| Accepted draw | Yes | Yes |
+| Replay reveal | No | No |
+
+For the fixture, begin with two tokens. Refresh twice, commit once and replay the reveal twice. The final balance must be one and the reward identity must remain the same across both replays.
+
+Use a controlled selection source for testing if the project supports one. Actual randomness, persistence and security are separate implementation concerns. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|committed results]].

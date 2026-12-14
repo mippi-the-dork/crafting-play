@@ -93,3 +93,18 @@ A door opens and then closes before a delayed listener processes its opening not
 A sound intended to mark the original transition may use the event's recorded details. A navigation decision about current access must query the current state or a suitable versioned snapshot.
 
 Specify which consumers need the original payload, which need present eligibility and which should ignore obsolete work. Test two transitions in rapid succession and delivery in the opposite order. Do not assume that receiving an event proves its associated state is still active.
+
+## Resolve competing requests using an explicit policy
+
+Two characters request the last available seat on a transport during the same resolution phase. Both requests pass an earlier availability preview. Only one can commit.
+
+For a fictional fixture, order eligible requests by submission tick and then by a stable request identifier when ticks match. This is a reproducible policy for the exercise, not necessarily a fair policy for a networked game.
+
+| Request | Tick | Identifier | Result |
+|---|---:|---:|---|
+| A | 10 | 7 | Accepted |
+| B | 10 | 9 | Rejected: occupied |
+
+Reverse delivery order while preserving the authored ordering information. The winner should remain A in this model. Change B's submission tick to 9 and B should win. Verify that rejection doesn't consume a fare.
+
+In production, the authority's ordering information, latency policy and fairness requirements need agreement with engineering. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|result contracts]] for the distinction between preview and commitment.

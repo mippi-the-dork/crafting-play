@@ -97,3 +97,13 @@ Distinguish a strict rule from a feel target. A crate that must never pass throu
 Run the same reference cases against the replacement, then test new integration risks. If the new movement is smoother but changes the puzzle's timing, evaluate the design rather than declaring the change correct merely because the architecture is cleaner.
 
 Keep the fixture accessible to designers and QA. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression checks]].
+
+## Establish an explicit unsupported boundary
+
+A prototype teleporter was built for stationary destinations. A level designer wants to place its destination on a moving train. The prototype working in its original room does not establish support for this new use.
+
+Record the supported contract and the proposed extension separately. Test a stationary destination, a destination that moves before commitment and one that disappears while a request is pending. Decide whether the unsupported configurations should be prevented in authoring, rejected at runtime or supported after additional engineering.
+
+A useful handoff records the intended player outcome if teleportation fails, including whether a charge is spent and whether the original position remains safe. Do not advertise arbitrary destination support because one moving target happened to work.
+
+Keep the original stationary fixture as a regression. The decision to broaden the contract belongs to the feature's owners, informed by content demand and implementation cost. See [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns|reusable components]].

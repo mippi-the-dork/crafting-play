@@ -110,3 +110,19 @@ Three policies are plausible: grant it retrospectively, require a new optional t
 The migration must preserve legitimate exceptions, such as a door intentionally disabled by a later story event. Use stable fact identities, not a display name that may change during localization.
 
 Design owns the expected player outcome; engineering owns the migration implementation and recovery strategy. QA should retain representative older saves and verify the resulting state, not only that the load succeeded. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest facts]].
+
+## Keep optional presentation failures separate from missing gameplay dependencies
+
+A saved quest requires an opened passage and an associated decorative marker. After an update, a marker asset is missing, but the passage and quest definitions still exist.
+
+Treat the missing marker as a recoverable presentation failure if it has no gameplay responsibility. A missing passage definition is different: the player may have a progression fact that cannot be applied to the world.
+
+| Fixture | Expected design response |
+|---|---|
+| Missing optional marker | Restore quest and access; use approved fallback |
+| Missing required passage | Do not report the route as ready; apply defined recovery |
+| Passage renamed with stable identity retained | Restore normal access |
+
+Specify whether recovery may relocate the player, substitute a route or block loading with an explanation. Engineering owns the recovery mechanism; design owns which outcomes preserve legitimate progression. QA should verify that an attempted recovery never silently revokes a completed quest.
+
+See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].

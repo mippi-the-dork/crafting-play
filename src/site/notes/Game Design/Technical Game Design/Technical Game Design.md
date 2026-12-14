@@ -86,3 +86,17 @@ Separate the evidence rather than treating every successful test as proof of the
 When an integrated encounter fails, identify which of these questions needs another investigation. If the lift arrives correctly but the player doesn't realize they can leave, the problem may be feedback rather than state resolution. If the lift appears to arrive but collision still blocks the exit, inspect the contract between arrival and access.
 
 Use [[Game Design/Technical Game Design/Debugging Gameplay Behavior|Debugging Gameplay Behavior]] to isolate that difference and [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening|Technical Prototyping and Feature Hardening]] to decide when the feature is ready for wider authoring. Keep the original feel test available. A reliability improvement that changes the experience needs another design evaluation.
+
+## Choose the smallest useful technical investigation
+
+A designer reports that a moving platform sometimes leaves the player behind. Before assigning the feature for a rewrite, establish whether the platform moves incorrectly, the passenger loses attachment, or the camera merely makes the movement difficult to read.
+
+Start with one platform and one passenger. Add a second passenger, a reversal and a checkpoint reload only after the baseline is understood. Keep a representative level encounter as a separate test of the intended play.
+
+| Deliverable | Decision it supports |
+|---|---|
+| Rule sketch | What must happen when the platform reverses? |
+| Minimal reproduction | Which interaction first violates that rule? |
+| Integrated encounter | Does the resulting behavior support the intended traversal? |
+
+A technical investigation is finished when the team has enough evidence to choose its next action, not when every possible subsystem has been investigated. Use [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging]] to narrow the problem and [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening|feature hardening]] to determine whether a local solution is ready for wider use.

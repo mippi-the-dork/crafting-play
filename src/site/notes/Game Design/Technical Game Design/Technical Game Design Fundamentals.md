@@ -77,3 +77,13 @@ A stamina-consuming action currently costs ten points. The cost may change durin
 Document the adjustable cost separately from the invariant. Build cases with exactly enough stamina, insufficient stamina and a duplicate completion request. The fixture should remain useful after the designer changes ten to twelve.
 
 Avoid encoding current tuning values throughout the acceptance criteria when the test is intended to protect a stable behavior. The designer owns the intended rule; technical design and engineering agree on how to expose and verify it.
+
+## Decide who should own the next decision
+
+A designer prototypes a magnetic pickup that feels satisfying but periodically pulls items through closed walls. Three different decisions are involved: whether walls should block attraction, how the runtime establishes obstruction, and how the player recognizes a blocked pickup.
+
+Write the intended behavior first. For this example, an obstructed item must remain collectible later rather than vanish or spend a resource. The gameplay designer owns that rule. Technical design can construct representative fixtures and tune a supported implementation; engineering should help establish a reliable obstruction query and its cost. Art and audio can communicate the blocked result.
+
+Don't assign an architectural rewrite merely because the prototype has a defect. Equally, don't require the designer to solve an engine-wide collision problem to continue testing the mechanic. Agree on a bounded temporary fixture if it can preserve the question being investigated.
+
+See [[Game Design/Technical Game Design/Performance-Aware Gameplay Design|performance-aware design]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].

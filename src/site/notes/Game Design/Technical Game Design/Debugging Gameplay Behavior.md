@@ -102,3 +102,21 @@ A successful substitution narrows the investigation; it doesn't prove that an en
 Record the first incorrect gameplay fact and the conditions that produce it. Avoid adding a second cancellation rule in the animation graph simply because that is where the symptom is visible.
 
 See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|debug visualization]].
+
+## Preserve the conditions that make a defect reproducible
+
+A moving hazard occasionally damages a player twice. Repeatedly starting the level from scratch may hide the fact that it occurs only when the hazard is reactivated during its previous damage window.
+
+Record the smallest sequence that produces the fault, including the starting state, action order, relevant configuration and observed result. For a fictional one-hit-per-activation rule, a useful trace is:
+
+| Step | Expected cumulative hits |
+|---|---:|
+| Activate hazard A | 0 |
+| Overlap player | 1 |
+| Repeated overlap during A | 1 |
+| End A; activate B | 1 |
+| Overlap during B | 2 |
+
+The final total alone is insufficient: two hits during A and none during B could produce the same number. Capture the activation identity with each hit.
+
+Keep the original level reproduction and a reduced fixture. The reduced fixture makes the rule easier to inspect; the original guards against losing a necessary interaction during simplification. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]].

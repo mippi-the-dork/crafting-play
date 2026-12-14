@@ -89,3 +89,20 @@ Place two healing stations using the same definition. Each starts with three cha
 Now change the shared definition to four starting charges. Specify separately what happens to newly created stations, existing stations and stations restored from a save. Updating a default is not necessarily a refill operation.
 
 The fixture distinguishes reusable configuration from mutable instance state. Record which values are authored once, which are initialized per instance and which must persist. Engineering can choose the storage mechanism without changing the intended ownership.
+
+## Specify how incompatible authoring choices are handled
+
+A reusable interaction component supports either a single-use reward or a repeatable service. A level author accidentally enables both a repeatable activation policy and a one-time reward policy. Depending on the intended design, that combination might be invalid or represent a legitimate service with an introductory reward.
+
+Do not resolve the ambiguity by letting the last edited setting win. Document supported combinations.
+
+| Activation | Reward | Example policy |
+|---|---|---|
+| Single use | Once | Supported |
+| Repeatable | Every use | Supported |
+| Repeatable | Once | Supported only when explicitly configured |
+| Single use | Every use | Redundant; normalize or reject |
+
+For this example, the third row requires a distinct introductory-reward configuration. Test authoring validation, the first use, the second use and restoration after saving.
+
+The designer should see a meaningful explanation of an invalid combination rather than an internal implementation error. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].

@@ -110,3 +110,19 @@ flowchart TD
 Define whether a newer input replaces the buffered one, whether a stun clears it and which clock controls expiry during pause or slow motion. Otherwise the same buffer can cause surprising actions after a cutscene or interruption.
 
 Test the final valid tick and the first expired tick. Then evaluate the actual feel under realistic input conditions. The fixture verifies the rule, not whether the chosen buffer feels good. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]].
+
+## Define how a timing change affects work already in progress
+
+A crafting upgrade reduces the duration of a four-second recipe to two seconds. The upgrade is acquired after one second of work. Several timing policies are plausible.
+
+| Policy | Remaining time |
+|---|---:|
+| Existing job retains original duration | 3 s |
+| Preserve completed fraction under new duration | 1.5 s |
+| Preserve elapsed seconds under new duration | 1 s |
+
+The second policy preserves 25% completion, whereas the third treats the original second as half of the new duration. These are distinct rules, even if the same upgrade description is used.
+
+Decide what happens if the new duration is already shorter than the elapsed work and whether the completion occurs immediately or at the next resolution boundary. Specify how the progress display derives from the committed schedule.
+
+Test upgrade at start, halfway and immediately before completion, including a repeated upgrade notification. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]].

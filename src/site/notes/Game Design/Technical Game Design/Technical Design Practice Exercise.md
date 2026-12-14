@@ -137,3 +137,20 @@ Enumerate the seven reachable states and four commands. Across the resulting 28 
 > The two reachable charging states have zero or one charge and one tick remaining. Start, Recharge and Wait advance the countdown in each. Cancel does not. That gives six completion cases.
 
 The observation record is an educational fixture, not a prescription for an event bus or a real-time engine. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging gameplay behavior]].
+
+## Extension: distinguish an accepted command from a changed state
+
+Return to the Capacitor Lock variant above. An accepted Recharge at maximum charge doesn't change the state, and an accepted Wait can advance an existing countdown. These are not equivalent observations.
+
+Using the existing command and countdown order, start at (2, 0, false) and execute Recharge, Start, Wait, Wait.
+
+| Command | Ending state | State changed? |
+|---|---|---|
+| Recharge | (2, 0, false) | No |
+| Start | (1, 1, false) | Yes |
+| Wait | (1, 0, true) | Yes |
+| Wait | (1, 0, true) | No |
+
+All four commands are accepted under the preceding variant; only the first Wait produces an unlock event. Compare three separate observations: command acceptance, state change and event emission.
+
+Write an acceptance fixture that would fail if the initial Recharge granted an unlock, or if the last Wait replayed one. Don't change the original state machine to implement the observation. See [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging traces]].

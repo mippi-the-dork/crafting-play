@@ -162,3 +162,19 @@ flowchart TD
 ```
 
 The fixture does not implement refunds. Use it to understand the commit boundary before designing the separate recovery operation. See [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery|error recovery]].
+
+## Define what a result guarantees to a later caller
+
+A repair action restores a bridge. The bridge is then destroyed again before a delayed response reaches the repair tool. A successful repair response may accurately describe the earlier operation without guaranteeing that the bridge is still traversable.
+
+Specify the difference between the outcome of an operation and the current eligibility of an object.
+
+| Observation | Safe interpretation |
+|---|---|
+| Repair 42 committed | That repair completed |
+| Bridge currently traversable | Crossing is presently eligible under the access rules |
+| Repair 42 response received twice | No second repair or resource expenditure is implied |
+
+A crossing request must still be validated against the appropriate current state. A receipt can instead use the recorded repair outcome. If the bridge can be repaired more than once, distinguish the identity of the bridge from the identity of each operation.
+
+Test repair, destruction and delayed receipt in that order. Repeat the receipt and inspect material expenditure. This fixture establishes the behavioral guarantee, not a transport protocol. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|message ordering]].

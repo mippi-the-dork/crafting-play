@@ -96,3 +96,18 @@ A hypothetical gameplay batch requires 6 ms of work every fourth frame. Its aver
 At 60 frames per second, the nominal frame interval is approximately 16.67 ms. If other work on that same critical execution path takes 12 ms, the batch frame takes 18 ms and exceeds that interval, despite an average combined cost of 13.5 ms.
 
 Compare distributing the batch across four frames with processing it together. Distribution may reduce the peak but delay the availability of some results. Specify which gameplay decisions can tolerate that delay. Engineering should measure the actual execution path; the paper estimate does not establish GPU cost, thread overlap or real frame rate.
+
+## Estimate the cost of correlated activity
+
+A level contains 120 sensors. Each needs an eligibility check four times per second. The average demand is 480 checks per second, but scheduling all sensors on the same update creates a different peak from distributing them.
+
+Assume a 60-tick-per-second simulation and evenly staggered groups across each 15-tick interval.
+
+| Schedule | Checks per active tick | Checks per second |
+|---|---:|---:|
+| Synchronized | 120 | 480 |
+| Evenly staggered | 8 | 480 |
+
+These are counts of work, not measured milliseconds. Staggering can change the relative time at which nearby sensors observe the same event, so the designer must decide whether those observations need a shared snapshot.
+
+Use a representative encounter with a simultaneous activation, not just an idle room. Ask engineering to profile the actual processing path and distinguish scheduling improvements from changes to the gameplay rule. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|timing boundaries]].

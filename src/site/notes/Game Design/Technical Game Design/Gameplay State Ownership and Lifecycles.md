@@ -132,3 +132,20 @@ If the feature intentionally survives streaming or level travel, put the durable
 Test instance replacement, repeated completion and restoration separately. A correct final visual state does not prove that the old operation failed safely; inspect resource transfers and objective credit too.
 
 See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].
+
+## Make temporary overrides explicit
+
+A designer adds a security alarm that temporarily disables otherwise unlocked doors. When the alarm ends, a door that was locked before the alarm should not become unlocked simply because every door received an enable message.
+
+Model underlying access and the temporary restriction independently. Assume the alarm denies access regardless of the underlying lock.
+
+| Underlying unlocked | Alarm active | Access allowed |
+|---|---|---|
+| No | No | No |
+| No | Yes | No |
+| Yes | No | Yes |
+| Yes | Yes | No |
+
+Test a lock change during the alarm. If a player legitimately unlocks a door while access is suppressed, the new underlying fact remains when suppression ends. If the design forbids unlocking during an alarm, define that as a separate eligibility rule.
+
+Do not save an effective access value as though it were the underlying lock. Decide independently whether the alarm persists across a load. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions|persistent state]].
