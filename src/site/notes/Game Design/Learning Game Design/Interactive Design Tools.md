@@ -122,3 +122,9 @@ Use [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Desig
 | [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise#Interactive exercise: Workshop Access Planner|Workshop Access Planner]] | Compare dependencies, scope and specialist capacity. |
 | [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets#Interactive exercise: Content Coverage Builder|Content Coverage Builder]] | Compare supported combinations and inspection effort. |
 | [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates#Interactive exercise: Readiness Review|Readiness Review]] | Keep test evidence separate from limited approval. |
+
+## Economy planning and recovery
+
+- [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise#Playable exercise: Foundry Dispatch|Foundry Dispatch]]: Play the existing eight-shift contract.
+- [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems#Interactive exercise: Crafting Batch Planner|Crafting Batch Planner]]: Compare whole-batch capacity and acceptance policies.
+- [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives#Interactive exercise: Reward Distribution Explorer|Reward Distribution Explorer]]: Compare equal means and recovery probability.

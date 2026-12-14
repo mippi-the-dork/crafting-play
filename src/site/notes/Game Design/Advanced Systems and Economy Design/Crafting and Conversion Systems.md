@@ -147,3 +147,11 @@ After two batches the player retains three ore, receives four plates and receive
 Compare a request for three batches under two explicitly different policies: reject the request entirely, or commit the largest permitted whole-batch quantity and report the accepted count. Both can preserve the inventory contract, but their interaction and confirmation requirements differ.
 
 If the game allows slag disposal, that is a separate sink with its own permission and feedback. Never silently assume every byproduct can be discarded. Check that repeated delivery of the same request cannot consume additional materials. See [[Game Design/Advanced Systems and Economy Design/Inventory and Itemization|inventory capacity]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|partial acceptance]].
+
+## Interactive exercise: Crafting Batch Planner
+
+```play-lab
+refinery-batches
+```
+
+The default request asks for three batches, but slag capacity allows only two. Under full-request acceptance, nothing changes. Enable partial acceptance to receive four plates and two slag, retaining three ore. Change storage and input quantities to find the limiting constraint. This is a single transaction preview, not a persistent inventory or a multi-recipe optimization model.

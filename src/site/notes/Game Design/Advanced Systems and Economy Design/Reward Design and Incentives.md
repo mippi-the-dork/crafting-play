@@ -124,3 +124,11 @@ With two independent variable draws, the chance of receiving no units at all is 
 The appropriate reward distribution depends on what uncertainty is supposed to contribute to the experience and what happens when a player cannot continue. Check short horizons and recovery paths before equating two rewards by their mean.
 
 See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|outcome distributions]] and [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|recovery]].
+
+## Interactive exercise: Reward Distribution Explorer
+
+```play-lab
+reward-recovery
+```
+
+Compare four guaranteed units per activity with independent equally likely zero/eight-unit draws. The default three-unit requirement is met by the reliable reward every time, but only half the variable outcomes. Add activities and change the threshold; inspect the exact distribution as well as the mean. Filled bars meet the threshold, outlined bars do not. No pity rules, starting resources or other costs are included.

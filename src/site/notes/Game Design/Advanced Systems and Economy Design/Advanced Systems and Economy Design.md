@@ -90,3 +90,9 @@ Follow a representative player through the complete activity.
 The same low purchase rate can arise from different problems. Record the available resources, reachable purchases and actual decisions before changing a shared rate. Start with a small deterministic fixture, then compare representative player histories.
 
 See [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy boundaries]], [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|simulation]] and [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|recovery routes]].
+
+## Practice economy decisions interactively
+
+- [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise#Playable exercise: Foundry Dispatch|Foundry Dispatch]]: Play the existing eight-shift contract.
+- [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems#Interactive exercise: Crafting Batch Planner|Crafting Batch Planner]]: Compare whole-batch capacity and acceptance policies.
+- [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives#Interactive exercise: Reward Distribution Explorer|Reward Distribution Explorer]]: Compare equal means and recovery probability.
