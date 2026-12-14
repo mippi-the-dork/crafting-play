@@ -117,7 +117,7 @@ Distinguish guaranteed accessible supply from conditional supply. A map showing 
 
 ## Further reading
 
-- Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
+- Donella H. Meadows, [*Thinking in Systems: A Primer*](https://www.chelseagreen.com/product/thinking-in-systems/) (2008).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 ## Compare reserve requirements when the exit changes

@@ -44,7 +44,7 @@ The designer's goal is not necessarily equal reward rates. It is a reward relati
 
 A reward can draw attention to an activity, but that doesn't establish that the activity is enjoyable. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] gives us a way to ask whether play supports competence, autonomy and relatedness. A player who feels compelled to repeat an unwanted activity for its payout may have a very different experience from someone who chooses it because they enjoy getting better.
 
-Don't assume that raising the payout fixes boredom. First observe what happens when the player isn't chasing the reward. Emmanuel Guardiola's *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016) offers a way to examine the player's activity and the states available to them. Map what they actually do between receiving and spending the reward, not just the points they accumulate.
+Don't assume that raising the payout fixes boredom. First observe what happens when the player isn't chasing the reward. Emmanuel Guardiola's [*The Gameplay Loop: a Player Activity Model for Game Design and Analysis*](https://colognegamelab.de/research/publications/conference-proceedings/) (publication listing and DOI) (2016) offers a way to examine the player's activity and the states available to them. Map what they actually do between receiving and spending the reward, not just the points they accumulate.
 
 ## Handle uncertain rewards
 
@@ -104,7 +104,7 @@ Measure the actual cost to each participant, including the time spent waiting fo
 
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
-- Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).
+- Emmanuel Guardiola, [*The Gameplay Loop: a Player Activity Model for Game Design and Analysis*](https://colognegamelab.de/research/publications/conference-proceedings/) (publication listing and DOI) (2016).
 
 For random reward tables, use [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|outcome distributions]]. A fixed expected value doesn't guarantee a predictable individual experience.
 

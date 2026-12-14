@@ -83,7 +83,7 @@ Review the player's entire decision, not just the offer screen. A fictional outf
 
 If an offer uses virtual currency, show what the player must actually purchase when their current balance is insufficient. Distinguish unused currency from the cost of the item. Don't describe something as free if a payment is required to obtain it.
 
-Paid chance-based rewards deserve a separate review. If such a design is considered, document what can be received, the actual probability rules including any changing probabilities, and how disclosures remain accurate as the system changes. A direct purchase may communicate value more clearly. The FTC's 2020 report *FTC Video Game Loot Box Workshop: Staff Perspective* discusses consumer concerns around disclosures, spending and chance-based purchases. It isn't a universal legal standard.
+Paid chance-based rewards deserve a separate review. If such a design is considered, document what can be received, the actual probability rules including any changing probabilities, and how disclosures remain accurate as the system changes. A direct purchase may communicate value more clearly. The FTC's 2020 report [*FTC Video Game Loot Box Workshop: Staff Perspective*](https://www.ftc.gov/reports/staff-perspective-paper-loot-box-workshop) discusses consumer concerns around disclosures, spending and chance-based purchases. It isn't a universal legal standard.
 
 > [!WARNING] A reassuring presentation isn't a safeguard
 > A purchase confirmation, parental control or spending limit needs to work through the actual payment path, including errors and repeated requests.
@@ -97,7 +97,7 @@ Paid chance-based rewards deserve a separate review. If such a design is conside
 - [ ] Purchase failures, duplicate requests and support paths are tested.
 - [ ] Applicable regional, platform and consumer protection requirements are verified by the appropriate owners.
 
-The FTC's 2022 report *Bringing Dark Patterns to Light* documents examples of obscured costs and difficult cancellation. Use it as a review reference, not as a substitute for legal and platform review. Keep the fictional offer tests separate from decisions about commercial effectiveness.
+The FTC's 2022 report [*Bringing Dark Patterns to Light*](https://www.ftc.gov/reports/bringing-dark-patterns-light) documents examples of obscured costs and difficult cancellation. Use it as a review reference, not as a substitute for legal and platform review. Keep the fictional offer tests separate from decisions about commercial effectiveness.
 
 ## Further reading
 
