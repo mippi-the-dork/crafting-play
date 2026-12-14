@@ -92,3 +92,26 @@ The [[Game Design/Game Design Production and Collaboration/Game Design Productio
 [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, movement and traversal design]] expands player communication into the full 3Cs, including view authority, motion and input.
 
 The same [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|UX principles]] apply when designers are the users of an editor. Test the authoring workflow rather than assuming fewer controls means less friction.
+
+## Follow a task through an interruption and a changed prerequisite
+
+A player prepares for a flooded-passage expedition from the equipment menu. They inspect an inflatable platform but receive an urgent invitation from a friend. The game supports temporarily leaving preparation to respond to the invitation.
+
+During the interruption, the expedition changes. The platform remains owned, but the updated mission requires an additional safety tool. Returning to the preparation menu must distinguish the player's previous intention from the current requirements.
+
+| Task boundary | Design question |
+|---|---|
+| Before interruption | What was the player inspecting or editing? |
+| Respond to invitation | Which actions remain pending, and which are cancelled? |
+| Return to preparation | Which selection and draft can be restored? |
+| Discover changed requirement | How is the new constraint communicated? |
+| Commit equipment | Are the current requirements satisfied? |
+| Enter expedition | Can the player verify that the intended preparation succeeded? |
+
+Restoring the prior screen alone is not sufficient. If the earlier mission requirement is no longer valid, the interface needs to reconcile that change. It should preserve useful context without showing obsolete eligibility or committing equipment the player merely inspected.
+
+Use this as a cross-discipline exercise after reading the chapters on menus, controls, feedback and recovery. Start with a paper flow and record the intended state at each boundary. Then build a small prototype and test both a normal return and a return after the requirement changes.
+
+Ask participants to explain what changed, what remained available and what they need to do next. Retain their access settings and use supported input methods throughout the test.
+
+Continue with [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention|Cognitive Load and Attention]] for interrupted tasks and [[Game Design/Game UX UI and Accessibility Design/UX Documentation and Production|UX Documentation and Production]] for converting the flow into a shared feature contract. The aim is to evaluate a coherent player task across systems, not to grade each screen in isolation.

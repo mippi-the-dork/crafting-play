@@ -55,3 +55,25 @@ Record which information is required before commitment and which can remain avai
 See [[Game Design/Game UX UI and Accessibility Design/UX Documentation and Production|UX documentation]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] to include these cases in the feature contract.
 
 For the study path, see [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design|Game UX UI and Accessibility Design]].
+
+## Preserve the relationship between an instruction and its target
+
+A fictional maintenance puzzle has two valves with stable identities: inlet and outlet. The instruction tells the player to open the inlet before opening the outlet. Both valves are labeled, and the instruction can be revisited.
+
+In the source language, the labels fit on separate buttons. A longer localized version causes the inlet label to wrap. The layout moves the outlet button to another row. A controller user must still be able to identify and reach both valves, and the intended order must remain inlet then outlet.
+
+| Change | What must remain true |
+|---|---|
+| Longer label | The full valve identity remains understandable |
+| Reordered visual layout | The instruction still identifies the intended valve |
+| Different writing direction | Navigation follows the supported layout |
+| Changed input binding | The instruction describes the current action |
+| Language changed during play | Previously opened valves retain their state |
+
+Avoid implementing the sequence as "activate the left button, then the right button" unless spatial position is deliberately part of the puzzle. The authored instruction should refer to the gameplay identity that the rule actually uses.
+
+Test a synthetic layout in which the buttons exchange positions. Under the stated identity-based contract, inlet followed by outlet remains valid, while outlet followed by inlet remains invalid. A layout test does not establish that a translated term is understandable or grammatically correct; localization specialists need to review the actual language in context.
+
+Include a player who revisits the instruction after opening the inlet. The remaining objective should identify the outlet without incorrectly asking them to repeat the completed step.
+
+See [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation|Menu Design and Navigation]] for focus after layout changes and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|Feedback and State Communication]] for keeping objective presentation consistent with gameplay state.

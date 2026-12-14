@@ -145,3 +145,25 @@ Only Activate on Detail for an available, unequipped item changes equipment in t
 Try both versions with players. Watch accidental activations, time spent comparing items and whether they know which item is equipped. The smaller state model and shorter input sequence don't by themselves prove the immediate variant is more usable.
 
 See [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] to evaluate the actual task.
+
+## Compare confirmation policies using the same player intentions
+
+Return to Equipment Bench. Keep the original A and B availability, locked C, list order and initial equipment. Compare the existing confirmation flow with the immediate-equip variant. Do not change the navigation rules while comparing them.
+
+Consider two separate tasks from the initial state: inspect B without intending to equip it, and intentionally equip B. In both tasks the player first moves focus to B and opens its details.
+
+| Task | Confirmation flow | Immediate-equip flow |
+|---|---|---|
+| Inspect B and return | Next, Activate, Back | Same |
+| Intentionally equip B | Next, Activate, Activate, Next, Activate | Next, Activate, Activate |
+| Unintentionally Activate while inspecting B | Opens confirmation with Cancel focused | Equips B |
+
+The immediate variant saves two inputs for intentional equipment changes. It also changes the consequence of an accidental activation on Detail. The confirmation variant protects against that particular single accidental activation because equipment remains unchanged until Apply is deliberately selected.
+
+For a paper fixture, assume a player makes ten intentional equipment changes, each starting from the appropriate List state with the unequipped item one navigation step away. Assume no other interactions. The confirmation variant requires fifty inputs and the immediate variant requires thirty. This count excludes inspection time, mistakes and recovery, and does not establish the better experience.
+
+Now add one unintended equipment change in the immediate variant. Restoring the previous item from List requires three inputs if the prior item is adjacent. The total becomes thirty-four inputs when the accidental activation itself is counted. The confirmation version may instead incur a dialog-opening input and a Back input. These are explicit hypothetical histories, not measured error frequencies.
+
+Test whether participants know when an action commits, whether they can inspect without changing equipment, and whether they notice and recover from a mistake. Keep the original exercise and variant separate so the comparison isolates the confirmation policy.
+
+Use [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing|Game Usability Testing]] to record observed intentions and outcomes, and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|Feedback and State Communication]] to distinguish inspection, confirmation and committed equipment.

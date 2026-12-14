@@ -80,3 +80,26 @@ Observe the effective behavior in actual play, not merely the position of a slid
 Keep this contract alongside [[Game Design/Game UX UI and Accessibility Design/UX Documentation and Production|UX documentation]].
 
 For the study path, see [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design|Game UX UI and Accessibility Design]].
+
+## Distinguish a temporary preview from a confirmed preference
+
+A fictional game supports two display modes. The current confirmed mode is A. A player requests mode B, which is applied temporarily for a fifteen-second preview. Confirming the preview stores B; cancellation or expiry restores A.
+
+The preview begins when B is successfully applied, not when the player initially requests it. In this fixture, the confirmation window includes its start and excludes its endpoint.
+
+| Event | Effective mode | Confirmed mode |
+|---|---|---|
+| Before preview | A | A |
+| Preview successfully starts | B | A |
+| Confirm at 14 seconds | B | B |
+| Alternative: no confirmation by 15 seconds | A | A |
+
+The final two rows are alternative outcomes, not successive events. Confirmation at exactly fifteen seconds is too late under the stated policy. A delayed confirmation from an expired preview must not commit that preview after restoration.
+
+Suppose the application of B takes three seconds. The preview ends eighteen seconds after the request if application succeeds at the three-second mark and the player never confirms. Starting the timer at the request would leave only twelve seconds to inspect the new mode.
+
+Test failure to apply B, loss of input during the preview and restarting the game before confirmation. For this example, a restart loads the last confirmed mode, not the temporary preview. If restoring A can also fail, engineering must establish a supported recovery path rather than relying on the same inaccessible interface.
+
+Keep unrelated preferences intact. Confirming a display change should not reset text size, input mappings or motion accommodations. A preview time limit is itself an interaction requirement and must be evaluated with accessibility specialists.
+
+See [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery|Error Prevention and Recovery]] for recovery from failed changes and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|Accessibility Design and Accommodations]] for accessible confirmation and recovery.
