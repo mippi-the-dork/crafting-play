@@ -3982,6 +3982,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Designing with Environment Artists.md",
+      "sha256": "bfac5f3a13da1e81dd66a77956e601dfbc5980ff4ee77a1ffee61cfd21e781e4",
+      "url": "/game-design/game-design-production-and-collaboration/designing-with-environment-artists/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Designing with Game Audio.md",
+      "sha256": "574864e320cf8fde63c354e31ee282ce35d88747f5c642a8f5e04ac306ad0145",
+      "url": "/game-design/game-design-production-and-collaboration/designing-with-game-audio/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Designing with Visual Effects.md",
+      "sha256": "5867f195b5e2db87277db03423b4212769e5f2ced3e5132bbb568c70f93e210a",
+      "url": "/game-design/game-design-production-and-collaboration/designing-with-visual-effects/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices.md",
+      "sha256": "33641c4d389fe4668778e06bf4fce61806a68268c5eb09fe7fc241f958fd9cf2",
+      "url": "/game-design/game-design-production-and-collaboration/prototypes-and-vertical-slices/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness.md",
+      "sha256": "b0232fc1e031fa89b7abbdf6c2be20f69c07f335ae29346fbbfab4ba4be32638",
+      "url": "/game-design/game-design-production-and-collaboration/feature-handoff-and-release-readiness/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates.md",
+      "sha256": "aa3208c0a008c79dd31d0f3a7e89ffcb82f880811bc19a1944e887c67b235a5a",
+      "url": "/game-design/game-design-production-and-collaboration/milestones-and-readiness-gates/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Design Production Practice Exercise.md",
+      "sha256": "815f1aa8ecb5852cbbcf432afe74cd7f4c8e152b0c17764df9de61970c7c0647",
+      "url": "/game-design/game-design-production-and-collaboration/design-production-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
