@@ -9471,5 +9471,208 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Bounded chapter scope includes practical application, examples and limitations."
     }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence.md": {
+    "sha256": "20082f720d123d7448bbfa1fa1d99e80adb5bedb4962e95ee233079d8a88bceb",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Separates functional verification, player observation, interpretation and production decisions.",
+      "depth": "Study path connects hypotheses, research methods, agency, comprehension and follow-up decisions.",
+      "application": "Research-to-production artifact chain, five copy-ready resource links and three new interactive exercises.",
+      "examples": "Repair interruption example distinguishes cue misreading from timing; no outcome assumed.",
+      "verification": "Integrated study-path use and representative research application pending.",
+      "readability": "Source headings, introductory material, example tables and recent instructional sections reviewed; direct rendered readability pending.",
+      "integration": "53 wiki occurrences checked against pinned note paths, including 10 section occurrences verified against exact headings in preceding batch. Rendered navigation pending.",
+      "references": "Publication inventory and selected landing-page checks in pass 199; full claim review pending. Individual deep-link access not fully verified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Advanced research, specialized multiplayer testing and production case studies explicitly remain open."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals.md": {
+    "sha256": "c7fb2286a571815e847dc8866245a421e9ec82425bdf9b073077b223ab4cc578",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes designer playthrough, functional QA, moderated observation and player-reported experience.",
+      "depth": "Formative/evaluative work, measurement units, enjoyment and intervention policy.",
+      "application": "Select a method for a question; define help and session limits before testing.",
+      "examples": "Eight independent plus two assisted completions out of twelve: 8/12 independent and 10/12 under full procedure.",
+      "verification": "Arithmetic checked; representative session and participant evidence pending.",
+      "readability": "Source headings, introductory material, example tables and recent instructional sections reviewed; direct rendered readability pending.",
+      "integration": "15 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in preceding batch. Rendered navigation pending.",
+      "references": "Publication inventory and selected landing-page checks in pass 199; full claim review pending. Individual deep-link access not fully verified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded introduction to test selection, preparation and interpretation."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses.md": {
+    "sha256": "6f846d55583fc3bf76704690b21ad0cad1f7344e63465d39aa77fdf919fd5d1b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates observation, operational measure, competing prediction and production decision.",
+      "depth": "Testable predictions, limits, disconfirmation and inconclusive results.",
+      "application": "Use prediction card; define contrary evidence and handling of interrupted comparison.",
+      "examples": "Weak-point visibility/function/preference and exit-marker examples yield different follow-ups.",
+      "verification": "Representative study execution and decision review pending.",
+      "readability": "Source headings, introductory material, example tables and recent instructional sections reviewed; direct rendered readability pending.",
+      "integration": "17 wiki occurrences checked against pinned note paths, including 4 section occurrences verified against exact headings in preceding batch. Rendered navigation pending.",
+      "references": "Publication inventory and selected landing-page checks in pass 199; full claim review pending. Individual deep-link access not fully verified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope includes questions, predictions, criteria and decision limits."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration.md": {
+    "sha256": "4d5864f063f3d810c98488755823d8c7c684255d1c2c393e3f6e37c60ebd3b4e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes descriptive contrasts, confounds, carryover and pooled versus subgroup outcomes.",
+      "depth": "Baseline/candidate, assignment, two-factor interaction and prior-experience imbalance.",
+      "application": "Use four-condition lab and compare original and revised presentation.",
+      "examples": "Pooled 19/25 versus 13/25 reverses direction within both experience groups; warning contrasts 10 and 40 points differ by 30.",
+      "verification": "23 selected assertions across batch; 14,641 bounded factorial combinations checked in pass 198; CI and empirical comparison pending.",
+      "readability": "Source headings, introductory material, example tables and recent instructional sections reviewed; direct rendered readability pending.",
+      "integration": "17 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in preceding batch. Rendered navigation pending.",
+      "references": "Publication inventory and selected landing-page checks in pass 199; full claim review pending. Individual deep-link access not fully verified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded introductory experimental methods, not a statistical inference manual."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters.md": {
+    "sha256": "0fefd26aafd9c7cb9cc44ab1acf3ff7b8783a5bf4af7e2a9284aca959bdcf2fa",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates recruited sample, assignment and observed participation; protects voluntary withdrawal.",
+      "depth": "Relevant experience, selection, group balance, attrition and replacement procedure.",
+      "application": "Use recruitment brief and predefine blocked assignment and replacement.",
+      "examples": "Balanced six-per-group assignment contrasts confounded assignment; 16 recruited becomes 13 starts (6 and 7).",
+      "verification": "Arithmetic checked; real recruitment and participant selection review pending.",
+      "readability": "Source headings, introductory material, example tables and recent instructional sections reviewed; direct rendered readability pending.",
+      "integration": "8 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in preceding batch. Rendered navigation pending.",
+      "references": "Publication inventory and selected landing-page checks in pass 199; full claim review pending. Individual deep-link access not fully verified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded recruitment scope includes consent, sampling limitations and assignment."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Observing Player Behavior.md": {
+    "sha256": "e15598830faebd02f59193e8bffd667d16a5d36192be08b20e9a753156688fc5",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates visible behavior, participant account and observer interpretation.",
+      "depth": "Moderation, help, opportunity denominators, think-aloud and disagreement.",
+      "application": "Use observation record; code shared recording independently and preserve disagreement.",
+      "examples": "One observed dodge across two eligible available opportunities; seven of ten classifications agree, not proof of reliability.",
+      "verification": "Arithmetic checked; representative observer coding and participant evidence pending.",
+      "readability": "Source headings, introductory material, example tables and recent instructional sections reviewed; direct rendered readability pending.",
+      "integration": "18 wiki occurrences checked against pinned note paths, including 5 section occurrences verified against exact headings in preceding batch. Rendered navigation pending.",
+      "references": "Publication inventory and selected landing-page checks in pass 199; full claim review pending. Individual deep-link access not fully verified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded observation scope includes procedure, classification and limits."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback.md": {
+    "sha256": "366740b2c1384557340074e5af683925fb33b45628b6f5c73d4fca5c922fbe9b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes reported experience, observed behavior and proposed solution.",
+      "depth": "Neutral prompts, feedback provenance, ratings and contradictions.",
+      "application": "Compare spontaneous reports and prompted reports; preserve prompt and timing.",
+      "examples": "Four spontaneous plus five additional prompted reports gives nine of twelve, not a behavioral failure count.",
+      "verification": "Arithmetic checked; representative interview and coding evidence pending.",
+      "readability": "Source headings, introductory material, example tables and recent instructional sections reviewed; direct rendered readability pending.",
+      "integration": "10 wiki occurrences checked against pinned note paths, including 2 section occurrences verified against exact headings in preceding batch. Rendered navigation pending.",
+      "references": "Publication inventory and selected landing-page checks in pass 199; full claim review pending. Individual deep-link access not fully verified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope includes neutral interviewing, feedback and interpretive limits."
+    }
   }
 }

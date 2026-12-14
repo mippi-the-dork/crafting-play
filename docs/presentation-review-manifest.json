@@ -4255,6 +4255,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence.md",
+      "sha256": "20082f720d123d7448bbfa1fa1d99e80adb5bedb4962e95ee233079d8a88bceb",
+      "url": "/game-design/playtesting-iteration-and-evidence/playtesting-iteration-and-evidence/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals.md",
+      "sha256": "c7fb2286a571815e847dc8866245a421e9ec82425bdf9b073077b223ab4cc578",
+      "url": "/game-design/playtesting-iteration-and-evidence/playtesting-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses.md",
+      "sha256": "6f846d55583fc3bf76704690b21ad0cad1f7344e63465d39aa77fdf919fd5d1b",
+      "url": "/game-design/playtesting-iteration-and-evidence/research-questions-and-design-hypotheses/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration.md",
+      "sha256": "4d5864f063f3d810c98488755823d8c7c684255d1c2c393e3f6e37c60ebd3b4e",
+      "url": "/game-design/playtesting-iteration-and-evidence/experimental-design-and-controlled-iteration/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters.md",
+      "sha256": "0fefd26aafd9c7cb9cc44ab1acf3ff7b8783a5bf4af7e2a9284aca959bdcf2fa",
+      "url": "/game-design/playtesting-iteration-and-evidence/recruiting-and-selecting-playtesters/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Observing Player Behavior.md",
+      "sha256": "e15598830faebd02f59193e8bffd667d16a5d36192be08b20e9a753156688fc5",
+      "url": "/game-design/playtesting-iteration-and-evidence/observing-player-behavior/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback.md",
+      "sha256": "366740b2c1384557340074e5af683925fb33b45628b6f5c73d4fca5c922fbe9b",
+      "url": "/game-design/playtesting-iteration-and-evidence/player-interviews-and-feedback/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
