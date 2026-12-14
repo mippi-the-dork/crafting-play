@@ -3306,6 +3306,84 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Rollback Recovery and Compensation.md",
+      "sha256": "bdb7a7106641287c8eee8d795391353d9fd97145248ffa65ec562b7fe3881ffc",
+      "url": "/game-design/live-game-design-and-operations/rollback-recovery-and-compensation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Live Incident Triage.md",
+      "sha256": "3853afe5f27df90233e20c09d8d3893b2145a38a6e66612a1c89875ea9ed9fdf",
+      "url": "/game-design/live-game-design-and-operations/live-incident-triage/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Community Feedback and Patch Communication.md",
+      "sha256": "c8136add5a86cc6d770b6f34f2a579cd12b286c2557074203ae4b4554c147b16",
+      "url": "/game-design/live-game-design-and-operations/community-feedback-and-patch-communication/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Sustainable Live Production.md",
+      "sha256": "57e7ec58f05112f2558137813f503bb44c19623c4938d24f2e4ab593ccc6bdab",
+      "url": "/game-design/live-game-design-and-operations/sustainable-live-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Sunset and Long-Term Access.md",
+      "sha256": "0136cf18a409b9e99bf3ed3c3e0d2d0615c7f9e0c47448f3f1003a726a6cdbe2",
+      "url": "/game-design/live-game-design-and-operations/sunset-and-long-term-access/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Live Game Design Practice Exercise.md",
+      "sha256": "10bab5c0790f743e818280db6db17962c5cc45142b679ba3bb7ab7cf412bf569",
+      "url": "/game-design/live-game-design-and-operations/live-game-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

@@ -7354,5 +7354,179 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
     }
+  },
+  "Game Design/Live Game Design and Operations/Rollback Recovery and Compensation.md": {
+    "sha256": "bdb7a7106641287c8eee8d795391353d9fd97145248ffa65ec562b7fe3881ffc",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes restoring rules from restoring persistent state, missing from excess grants, and entitlement from compensation.",
+      "depth": "Stable grant keys, committed downstream effects, separately approved policy exceptions and repeated requests.",
+      "application": "Trace recovery ledger and test delayed ordinary claims, lost responses and independently scoped compensation.",
+      "examples": "Two missing crates for one account require two restorations but only one incident/account compensation token.",
+      "verification": "Pass 163 sequential identity and ledger fixtures; actual atomic settlement, concurrent requests and approved recovery pending.",
+      "readability": "Source headings, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "10 wiki occurrences resolve against pinned source revision; 2 section-fragment occurrences match exact headings.",
+      "references": "No named external source identified in chapter; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Incident Triage.md": {
+    "sha256": "3853afe5f27df90233e20c09d8d3893b2145a38a6e66612a1c89875ea9ed9fdf",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates containment, diagnosis, confirmed settlement records, unmatched reports and reopening.",
+      "depth": "Entry paths, evidence quality, scope, responsibility and recovery verification.",
+      "application": "Prepare incident decision record; test fresh and already settled entitlement paths before reopening.",
+      "examples": "Twelve keys: eight correct, two excess and two missing; actual 110 credits, intended 120; restore missing while preserving excess yields 130.",
+      "verification": "Pass 164 illustrative arithmetic; actual query coverage, incident procedure, safe containment and recovery pending.",
+      "readability": "Source headings, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "9 wiki occurrences resolve against pinned source revision; 2 section-fragment occurrences match exact headings.",
+      "references": "2 distinct external URLs inventoried; pass 166 reports official destinations, but comprehensive source-claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Community Feedback and Patch Communication.md": {
+    "sha256": "c8136add5a86cc6d770b6f34f2a579cd12b286c2557074203ae4b4554c147b16",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates report volume from evidence, public expectations from internal changes, and repaired future behavior from historical recovery.",
+      "depth": "Observable changes, report-to-decision trace, alternative explanations, remaining limitations and support coordination.",
+      "application": "Write a partial-fix note and evaluate it against three readers with distinct incident states.",
+      "examples": "New deliveries award ten credits while earlier missing rewards remain under investigation; no unapproved guarantee.",
+      "verification": "Pass 164 source-level communication exercise; actual reader comprehension, localization and released behavior pending.",
+      "readability": "Source headings, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "11 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings.",
+      "references": "No named external source identified in chapter; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Sustainable Live Production.md": {
+    "sha256": "57e7ec58f05112f2558137813f503bb44c19623c4938d24f2e4ab593ccc6bdab",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates discipline-specific capacity from aggregate labor and recurring maintenance from initial tooling costs.",
+      "depth": "Interruption capacity, recurring work, break-even and bottleneck displacement.",
+      "application": "Compare manual and tool-assisted work by discipline; record actual verification and maintenance costs.",
+      "examples": "Manual five days per recurrence versus ten initial plus 2.5 recurring; break-even four; engineering requires eight days by that point.",
+      "verification": "Pass 164 arithmetic; actual production capacity, workflow adoption and quality outcomes pending.",
+      "readability": "Source headings, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "11 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings.",
+      "references": "1 distinct external URLs inventoried; pass 166 reports official destinations, but comprehensive source-claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Sunset and Long-Term Access.md": {
+    "sha256": "0136cf18a409b9e99bf3ed3c3e0d2d0615c7f9e0c47448f3f1003a726a6cdbe2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes assets from usable functionality and cached installations from fresh supported installations.",
+      "depth": "Dependency mapping, final supported journey, persistent state, distribution, entitlement and feasibility review.",
+      "application": "Complete dependency worksheet and test fresh installation, old saves, restarts and unavailable services.",
+      "examples": "Local mission assets may load while character initialization and rule resolution fail without retiring services.",
+      "verification": "Pass 164 source-level dependency fixture; actual engineering feasibility, rights and final-build behavior pending.",
+      "readability": "Source headings, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "8 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings.",
+      "references": "1 distinct external URLs inventoried; pass 166 reports official destinations, but comprehensive source-claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Game Design Practice Exercise.md": {
+    "sha256": "10bab5c0790f743e818280db6db17962c5cc45142b679ba3bb7ab7cf412bf569",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates eligibility, completion evidence, grant identity, revision, suspension, closure and approved recovery.",
+      "depth": "Original incident, lost response, suspended claims, alternative recovery policies and sequential lab limitations.",
+      "application": "Reproduce Harbor Festival ledger and test all six keys, retries and post-closure restoration.",
+      "examples": "Original final balances 45/40/30 total 115; suspended variant 30/30/20 total 80; five of 24 recovery combinations permit new grant.",
+      "verification": "Pass 164 finite policy fixture; pass 165 registered three unit tests and browser scenario, workflow still in progress at inspection; concurrency and actual learning outcomes pending.",
+      "readability": "Source headings, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "7 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings.",
+      "references": "No named external source identified in chapter; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
   }
 }
