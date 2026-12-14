@@ -98,3 +98,24 @@ A catch-up policy can reduce the cost of missing a week without making every mis
 Compare attending only weeks three and four: the carry policy can earn forty, while expiry yields twenty. Ask whether the intended completion path remains realistic for players who return late. Unused allowance is not earned progress and should not be presented as an already granted reward.
 
 See [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up|catch-up design]].
+
+## Distinguish available points from achievable points
+
+A fictional season requires 300 points. During its final week, a returning player has earned 190 points and has 150 unused allowance available. A successful activity awards 20 points, takes 15 minutes, and cannot be repeated once remaining allowance is less than the full reward. There is no partial award in this example.
+
+The player has 60 minutes available before the season closes. Even assuming every attempt succeeds and there is no travel or setup time, they can complete four activities and earn 80 points. Their maximum total under those conditions is 270.
+
+| Available successful activity time | Maximum activities within time and allowance | Maximum final points |
+|---|---:|---:|
+| 60 minutes | 4 | 270 |
+| 75 minutes | 5 | 290 |
+| 90 minutes | 6 | 310 |
+| 120 minutes | 7 | 330 |
+
+Unused allowance alone suggests the target is reachable, but it does not account for required time or indivisible awards. Six successful activities are required to reach the target. Ninety minutes is a lower bound for this particular route, not a promise about the player's actual completion time.
+
+Consider a second supported activity that takes less time but requires equipment the returning player does not yet own. It is not a realistic alternative until acquisition and preparation costs are included.
+
+Use the existing seasonal allowance lab to investigate point availability, then calculate time and eligibility constraints separately. Avoid presenting an estimated remaining time as a guaranteed completion path, and avoid using the time estimate to pressure a player into continued play.
+
+See [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up|Returning Players and Catch-Up]] for access to useful activities and [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement|Retention and Healthy Engagement]] for voluntary participation.

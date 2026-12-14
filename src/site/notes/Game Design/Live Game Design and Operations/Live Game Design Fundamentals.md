@@ -71,3 +71,22 @@ Choose the workshop example above. Propose one change to its recipes and one cha
 If a recipe changes cost, test an existing partially completed order as well as a new order. If the workshop moves, check a player whose objective already points toward its old location.
 
 The brief is incomplete until the team can explain what happens to players already using the feature. See [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility|rollout compatibility]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|recovery]].
+
+## Evaluate the cost transferred to another part of the loop
+
+A settlement game has a preparation workshop beside its expedition entrance. The team proposes moving the workshop to a more visible plaza to encourage experimentation with equipment. The change improves discovery, but players who already know what they want may have to make an extra trip.
+
+For a fictional comparison, assume a direct preparation trip currently takes 20 seconds. The plaza version takes 45 seconds. A new player who needs a recipe explanation spends another 60 seconds searching in the original workshop, or 10 seconds in the better-signposted plaza.
+
+| Preparation task | Original | Plaza version |
+|---|---:|---:|
+| Known recipe | 20 s | 45 s |
+| Discover and prepare recipe | 80 s | 55 s |
+
+If 20 of 100 preparation trips require discovery, the original layout totals 3,200 seconds and the plaza totals 4,700 seconds. If 80 trips require discovery, the corresponding totals are 6,800 and 5,300 seconds. These are illustrative task costs, not estimates of actual player populations or behavior.
+
+The improvement is not uniformly faster. Its usefulness depends on which player task needs improvement and what other experience the change affects. It may be possible to preserve the existing workshop access and improve recipe communication instead.
+
+Write a brief that identifies who benefits, who incurs the additional cost, and whether an alternative preserves both benefits. Check existing objective markers, travel routes and preparation routines before release. Evaluate actual task understanding and interesting equipment choices, rather than assuming fewer seconds necessarily means better play.
+
+See [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation|Cohorts and Player Segmentation]] for population composition and [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry|Live Metrics and Telemetry]] for defining the observation.

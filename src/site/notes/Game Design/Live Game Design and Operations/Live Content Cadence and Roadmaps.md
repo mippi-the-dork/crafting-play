@@ -119,3 +119,23 @@ Don't move only QA into the next week while leaving a release commitment in week
 At the end of each week, compare planned and actual work, replace the elapsed week with a new future week and recheck each discipline. If the team continually spends its buffer on normal content, revise its assumptions instead of treating the buffer as a permanent part of the content budget.
 
 See Shawna Williams's [*Live Service Release Planning: Maintaining 'Destiny 2'*](https://gdcvault.com/play/1034336/Live-Service-Release-Planning-Maintaining) (GDC 2024), a public developer presentation on release planning and shipping sustainability. The capacity values here are a teaching example, not Bungie's staffing figures.
+
+## Account for the work a release creates after it ships
+
+A small team has six QA person-days available each week. Two days are reserved for routine maintenance and one for unexpected defects. A new activity needs two QA days before release and one day of follow-up verification in the following week. Assume the follow-up cannot be performed before release.
+
+| Week | Maintenance | Protected buffer | New activity | Prior release follow-up | Remaining QA days |
+|---|---:|---:|---:|---:|---:|
+| 1 | 2 | 1 | 2 | 0 | 1 |
+| 2 | 2 | 1 | 2 | 1 | 0 |
+| 3 | 2 | 1 | 2 | 1 | 0 |
+
+The recurring plan fits, but only just. If week two's first release follow-up needs two days instead of one, remaining capacity becomes negative one. Moving the buffer into planned content disguises the shortage rather than solving it.
+
+One option is to delay the second activity until week three, replacing the originally planned third activity. Week two then retains one day after its extended follow-up, while week three has one day remaining if there is no other carryover. The delay also moves the second activity's own follow-up to week four. The displaced third activity needs a new window with sufficient capacity. Don't simply remove that work from the forecast.
+
+The numbers describe one discipline and one constrained schedule. Actual planning also depends on localization, implementation, monitoring and other dependencies. Include those separately rather than converting all work into interchangeable days.
+
+Exercise the rolling capacity workbook with follow-up work represented as planned release support in the subsequent week. Recalculate after a late defect and compare a smaller verified activity with a delayed release. The production team owns the schedule; design identifies which reduced scope remains a complete, worthwhile experience.
+
+See [[Game Design/Live Game Design and Operations/Sustainable Live Production|Sustainable Live Production]] and [[Game Design/Live Game Design and Operations/Live Incident Triage|Live Incident Triage]] for support capacity and unexpected work.

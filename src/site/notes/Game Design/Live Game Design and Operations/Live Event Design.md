@@ -111,3 +111,25 @@ Create a test account for each state: ineligible, eligible, active run, complete
 Use the [encounter scheduling workbook](/downloads/encounter-wave-timing.xlsx) when planning the order of encounters *inside* a delivery activity. It doesn't replace the lifecycle or the [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|rolling capacity plan]] for producing that activity.
 
 Further study: Simon Hade's [*Life After Launch: How to Grow Mobile Games with In-Game Events*](https://www.gdcvault.com/play/1023771/Life-After-Launch-How-to) (GDC Europe 2016), an official conference session record.
+
+## Specify whether accepted work survives a suspension
+
+A fictional festival offers delivery contracts. New deliveries are suspended at 15:00 UTC because a route is producing invalid results. Under the approved example policy, already accepted deliveries on unaffected routes may finish before 15:10; affected deliveries are cancelled and their reserved materials are returned. Previously earned entitlements remain claimable.
+
+| State when suspension takes effect | Expected outcome |
+|---|---|
+| No accepted contract | Cannot start a new delivery |
+| Active, unaffected route | Can finish before 15:10 |
+| Active, affected route | Cancel and release reservation |
+| Verified completion | Preserve earned entitlement |
+| Settled reward | Preserve settled ownership |
+
+An unaffected delivery completes at 15:09:59 and earns its reward. At 15:10:00 it no longer qualifies under the declared exclusive cutoff. A cancellation releases only materials still reserved; the example does not authorize refunding materials already consumed by unrelated activities.
+
+If the event resumes at 16:00, a cancelled delivery does not automatically reopen. The player may accept a new contract if eligible. An earned entitlement created before suspension must not be replaced with a new one when the event resumes.
+
+Test suspension arriving just before acceptance, just after acceptance, and after completion but before the response reaches the player. The authoritative ordering determines which policy applies. Do not use the visibility of the event banner as proof that a contract is accepted, cancelled or settled.
+
+This policy requires an approved method of distinguishing affected routes. If the team cannot reliably distinguish them, a broader suspension and recovery policy may be necessary. Design defines the permitted outcomes; engineering and incident owners establish whether they can be enforced safely.
+
+See [[Game Design/Live Game Design and Operations/Live Incident Triage|Live Incident Triage]] for containment and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|Rollback Recovery and Compensation]] for reservation and entitlement reconciliation.

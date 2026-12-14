@@ -75,3 +75,24 @@ Use [[Game Design/Live Game Design and Operations/Live Game Design Practice Exer
 The feature isn't done when the event starts. It also needs to end correctly.
 
 A student can follow this example through [[Game Design/Live Game Design and Operations/Live Event Design\|Live Event Design]], then use [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] to budget the rewards and [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Harbor Festival]] to test what happens when the release goes wrong. The same process applies to a small single-player game with downloadable updates. You may not need a live configuration service, but you still need to respect saves, communicate changes and verify existing ownership.
+
+## Review the commitments that cross a release boundary
+
+A fictional harbor update replaces a delivery contract with a new version that uses a different reward currency. At release, some players have not accepted a delivery, some are carrying cargo, and others have completed a delivery but not claimed its reward.
+
+The team decides that existing accepted deliveries retain their original reward contract. New deliveries use the new contract. This is a design decision about what the player has already been promised, not a prescription for a particular database architecture.
+
+| Player state at release | Intended treatment |
+|---|---|
+| No accepted delivery | Offer the new contract |
+| Accepted, not completed | Continue under accepted contract |
+| Completed, not claimed | Resolve the earned entitlement |
+| Claimed | Preserve settled ownership |
+
+A player who opens the activity after release might still be completing the old version. The interface needs to describe the rules governing that particular delivery, not merely the currently advertised event.
+
+Use this as a cross-discipline review exercise. Ask design to specify the promised experience, engineering to establish which state is authoritative, QA to reproduce each transition, and support to identify what evidence would explain a disputed reward. Production coordinates when the change is ready. These responsibilities can overlap in a small team, but none disappear because the feature is small.
+
+Trace one accepted delivery across release, completion, claim and retry. Then consider a rollback to the original content configuration. The rollback must not accidentally grant a reward already settled under the newer rules. The complete design includes what happens to commitments after the feature stops being available.
+
+Continue with [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility|Feature Rollouts and Compatibility]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|Rollback Recovery and Compensation]] for the state transition and reconciliation contracts.
