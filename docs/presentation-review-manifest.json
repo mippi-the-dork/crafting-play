@@ -4346,6 +4346,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Prototype Validation.md",
+      "sha256": "195cf4439428eddc4530e0cbb66f03e324e0968c69bb0104d37a312cbea12107",
+      "url": "/game-design/playtesting-iteration-and-evidence/prototype-validation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Accessibility Testing.md",
+      "sha256": "73d310bcab0dc787d6758c961c03440b1fc3a4971179de68c46bf042163d8ac7",
+      "url": "/game-design/playtesting-iteration-and-evidence/accessibility-testing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics.md",
+      "sha256": "aff31a0803823ef751a44e68b11a31ae55a3879e8f32aaac6dedf59fa8bba057",
+      "url": "/game-design/playtesting-iteration-and-evidence/telemetry-and-gameplay-analytics/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Testing Player Agency.md",
+      "sha256": "caef0a4f90cf7f7cce8752b8e580ca87bd42ed3196f2fab5b391d9d36c739bbf",
+      "url": "/game-design/playtesting-iteration-and-evidence/testing-player-agency/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Testing Player Understanding.md",
+      "sha256": "c02c9c8088996e4dfaffa0f74f574d8db8b47a3c34be944fd04e2ef4afef930d",
+      "url": "/game-design/playtesting-iteration-and-evidence/testing-player-understanding/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes.md",
+      "sha256": "44606c77612539dd0f8ac79a59b88f932ec049024981c9c75b501d73c4a556db",
+      "url": "/game-design/playtesting-iteration-and-evidence/prioritizing-design-changes/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise.md",
+      "sha256": "10a0d7d104c53db89feae7d2db5c62b7f9e83d509820c262721f71675f2e7a90",
+      "url": "/game-design/playtesting-iteration-and-evidence/playtesting-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

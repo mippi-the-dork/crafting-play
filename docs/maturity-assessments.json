@@ -254,7 +254,7 @@
       "examples": "Checked gate eligibility, jump comparison and dodge alternatives for scope and consistency.",
       "verification": "Inspected playtestInterpretation predicate and feedback; fictional gate and comparison cases logically checked, no empirical results claimed.",
       "readability": "Clarified observation versus explanation in initial diagnosis table and removed repeated framing from final exercise.",
-      "integration": "All qualified page targets and two section headings verified.",
+      "integration": "All qualified page targets and two section headings verified. Pass 201 recheck: source and presentation manifest hashes unchanged; 14 qualified wiki occurrences and 2 section occurrences verified against pinned source.",
       "references": "Steve Bromley's original 2021 publication announcement and Oxford Academic chapter 195460088 verified title, attribution and relevance; chapter listing may require access for full text.",
       "presentation": "Direct rendered Mermaid, code block, tables and lab inspection pending. Automated capture manifest from successful CI 669 (artifact 16558971700) reports no page or table-cell overflow at 390, 768, 1440 px; direct review not yet complete.",
       "completeness": "Covers intended practical diagnostic workflow with remaining uncertainty and follow-up."
@@ -283,7 +283,7 @@
       "examples": "Recalculated mean 40, median 24, 12/17, 12/20, 15/20 and report rate changes; examples marked invented.",
       "verification": "Executed exact four CSV formulas retrieved from blob 9030459db9b8f0b89511d187f0fd2f612b4d3f4b in artifact_tool spreadsheet calculation engine, preserving cell coordinates. Six input cases passed: default 0.6, 12/17, 0.75, OK; all outcomes missing; all complete; zero starts; impossible counts; missing input. CSV import behavior in Excel or Sheets not tested.",
       "readability": "Clarified observed completion by cutoff versus eventual completion; distinguished recording failure from ongoing attempts.",
-      "integration": "All qualified page paths, one section target and CSV path verified in source tree.",
+      "integration": "All qualified page paths, one section target and CSV path verified in source tree. Pass 201 recheck: source and presentation manifest hashes unchanged; 17 qualified wiki occurrences and 1 section occurrences verified against pinned source.",
       "references": "Official NIST Handbook 151 publication, public proportion confidence-interval section and Oxford Academic Games User Research volume verified; Wilson method supports worked interval. Book link is publisher listing, not a free full-text claim.",
       "presentation": "Pending rendered chart, table, interactive control and worksheet inspection. Automated capture manifest from successful CI 669 (artifact 16558971700) reports no page or table-cell overflow at 390, 768, 1440 px; direct review not yet complete.",
       "completeness": "Introductory measurement scope appropriately bounded; directs advanced inference to qualified research."
@@ -9673,6 +9673,209 @@
       "references": "Publication inventory and selected landing-page checks in pass 199; full claim review pending. Individual deep-link access not fully verified.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Bounded scope includes neutral interviewing, feedback and interpretive limits."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Prototype Validation.md": {
+    "sha256": "195cf4439428eddc4530e0cbb66f03e324e0968c69bb0104d37a312cbea12107",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates prototype purpose, fidelity, supported claims and production readiness.",
+      "depth": "Rule acceptance, representative interaction, timing pressure, fidelity substitutions and transfer limitations.",
+      "application": "Use copy-ready prototype test card; compare paper and real-time resource decision.",
+      "examples": "Paper fixture permits deliberate choices; real-time timing and charge changes cannot be isolated if both differ.",
+      "verification": "Representative playable prototype comparison and actual evidence collection pending.",
+      "readability": "Source headings, introductory material, example tables and recent sections reviewed; rendered readability pending.",
+      "integration": "16 wiki occurrences checked against pinned note paths, including 3 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Selected publication destinations inventoried in pass 199; comprehensive claim-level review and remaining deep-link access checks pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope covers practical application, examples and limitations."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Accessibility Testing.md": {
+    "sha256": "73d310bcab0dc787d6758c961c03440b1fc3a4971179de68c46bf042163d8ac7",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates information access, decision, input and outcome comprehension; distinguishes functional checks from participant evidence.",
+      "depth": "Supported accommodations, combined settings, equivalent actionable information, privacy and specialist review.",
+      "application": "Test a required interaction under relevant supported configurations; record stages separately.",
+      "examples": "Six eligible attacks, five recognized, four attempted defenses and three successful; three distinct transitions, not three established access barriers.",
+      "verification": "Arithmetic checked; relevant participant and specialist review, integrated settings and recovery tests pending.",
+      "readability": "Source headings, introductory material, example tables and recent sections reviewed; rendered readability pending.",
+      "integration": "17 wiki occurrences checked against pinned note paths, including 3 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Selected publication destinations inventoried in pass 199; comprehensive claim-level review and remaining deep-link access checks pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope covers practical application, examples and limitations."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics.md": {
+    "sha256": "aff31a0803823ef751a44e68b11a31ae55a3879e8f32aaac6dedf59fa8bba057",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates event delivery, event identity, attempt identity and actual gameplay outcome.",
+      "depth": "Event contracts, denominators, deduplication, local ordering, observation windows and late outcomes.",
+      "application": "Use Telemetry Event Inspector; reconstruct attempts from a bounded stream before revealing classification.",
+      "examples": "Four accepted attempts, two complete, one cancelled, one unknown: 2/4 recorded, 2/3 known; late completion yields 3/4.",
+      "verification": "Eight bounded event-delivery configurations checked in pass 198; malformed/conflicting events, runtime reconciliation and CI pending.",
+      "readability": "Source headings, introductory material, example tables and recent sections reviewed; rendered readability pending.",
+      "integration": "16 wiki occurrences checked against pinned note paths, including 0 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Selected publication destinations inventoried in pass 199; comprehensive claim-level review and remaining deep-link access checks pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope covers practical application, examples and limitations."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Testing Player Agency.md": {
+    "sha256": "caef0a4f90cf7f7cce8752b8e580ca87bd42ed3196f2fab5b391d9d36c739bbf",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates intended choice, legal actions, actual consequence and perceived effect.",
+      "depth": "Harbor Relay ending profiles, expressive choice, downstream influence, informed trade-offs and resource constraints.",
+      "application": "Use agency review and compare equivalent starting states, predicted outcomes and later opportunities.",
+      "examples": "Two tokens allow none, pump, shelter, beacon or shelter plus beacon; three supplies cannot afford four-supply route.",
+      "verification": "Selected arithmetic and constraints checked; representative implemented consequences and player comprehension pending.",
+      "readability": "Source headings, introductory material, example tables and recent sections reviewed; rendered readability pending.",
+      "integration": "12 wiki occurrences checked against pinned note paths, including 0 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Selected publication destinations inventoried in pass 199; comprehensive claim-level review and remaining deep-link access checks pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope covers practical application, examples and limitations."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Testing Player Understanding.md": {
+    "sha256": "c02c9c8088996e4dfaffa0f74f574d8db8b47a3c34be944fd04e2ef4afef930d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes completion, prediction, explanation, supported application and independent transfer.",
+      "depth": "Contrasting rule fixtures, exceptions, prior exposure, prompt effects and retention limits.",
+      "application": "Use Relay Workshop transfer test and first-time learning record; compare support conditions without hiding ordinary information.",
+      "examples": "Keycard/clearance contrasts and switch connection example distinguish successful guess from valid explanation.",
+      "verification": "Logical fixture review; participant predictions, transfer and retention evidence pending.",
+      "readability": "Source headings, introductory material, example tables and recent sections reviewed; rendered readability pending.",
+      "integration": "10 wiki occurrences checked against pinned note paths, including 0 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Original instructional fixtures and internal references; no named external publication claims identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope covers practical application, examples and limitations."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes.md": {
+    "sha256": "44606c77612539dd0f8ac79a59b88f932ec049024981c9c75b501d73c4a556db",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates severity, reach, confidence, next evidence-producing action and proposed fix.",
+      "depth": "Triage, decision records, retest, stopping conditions and production opportunity cost.",
+      "application": "Use decision record and allocate investigation, comparison and regression capacity.",
+      "examples": "Eight-hour fixture: two investigation, three comparison, one documentation, two reserve.",
+      "verification": "Arithmetic checked; representative decision review and verification of implemented changes pending.",
+      "readability": "Source headings, introductory material, example tables and recent sections reviewed; rendered readability pending.",
+      "integration": "9 wiki occurrences checked against pinned note paths, including 2 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Selected publication destinations inventoried in pass 199; comprehensive claim-level review and remaining deep-link access checks pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope covers practical application, examples and limitations."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise.md": {
+    "sha256": "10a0d7d104c53db89feae7d2db5c62b7f9e83d509820c262721f71675f2e7a90",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes independent/assisted wins, losses, missing records, comprehension and behavioral evidence.",
+      "depth": "Relay Annex study protocol, synthetic records, cross-tabulations, interruptions and follow-up design.",
+      "application": "Use evidence workbench, original study brief and synthetic records; preserve incomplete observations.",
+      "examples": "A 3/6 independent, B 5/6; incomplete B 5/7 to 6/7, known 5/6; original correct understanding 2/6 versus 5/6.",
+      "verification": "Six bounded filter/dataset configurations checked in pass 198 and selected arithmetic rechecked; CI, actual participant study and rendered presentation pending.",
+      "readability": "Source headings, introductory material, example tables and recent sections reviewed; rendered readability pending.",
+      "integration": "12 wiki occurrences checked against pinned note paths, including 0 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Original instructional fixtures and internal references; no named external publication claims identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope covers practical application, examples and limitations."
     }
   }
 }
