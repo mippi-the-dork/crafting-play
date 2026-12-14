@@ -3787,6 +3787,110 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration.md",
+      "sha256": "b09ea303d2974a24e29792fe2f956b75f01b9ee22e2269926e4aa9774f431e7a",
+      "url": "/game-design/game-design-production-and-collaboration/game-design-production-and-collaboration/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Game Design in Production.md",
+      "sha256": "ac40d4d4a25868941f7e9a0e09b0d0a5837996798e663e242061cab49093efd0",
+      "url": "/game-design/game-design-production-and-collaboration/game-design-in-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production.md",
+      "sha256": "bfc92667568ff69fa65592aa7ddb9c278aaf959653d91b55b05a52c92f2ef60e",
+      "url": "/game-design/game-design-production-and-collaboration/concept-development-and-pre-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction.md",
+      "sha256": "82c3a967fbd53fabc90921020f90fa07b9cb4fcb53243c1f3242b0681c9d9ac6",
+      "url": "/game-design/game-design-production-and-collaboration/design-pillars-and-creative-direction/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making.md",
+      "sha256": "e00ea1b05dd885a87ad8c05152f41e86ef80714fe72046dbf58b811a494e729f",
+      "url": "/game-design/game-design-production-and-collaboration/feature-ownership-and-decision-making/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration.md",
+      "sha256": "e03baa1137c931d336382affcb06f2a6b2c42eccd838e1b0920f90fa16705f30",
+      "url": "/game-design/game-design-production-and-collaboration/cross-disciplinary-collaboration/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Design Reviews and Feedback.md",
+      "sha256": "03da20b2a7820dd39b2ac0ae7f30c4f3021f38b4b37d5e4bc71afe74e9c17ec9",
+      "url": "/game-design/game-design-production-and-collaboration/design-reviews-and-feedback/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers.md",
+      "sha256": "946a66bf1b5aec566328105f2776528be1d249cc797e98c1d91f3639273d366d",
+      "url": "/game-design/game-design-production-and-collaboration/design-leadership-and-developing-designers/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

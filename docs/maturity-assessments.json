@@ -8427,5 +8427,237 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope includes practical application, examples and limitations."
     }
+  },
+  "Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration.md": {
+    "sha256": "b09ea303d2974a24e29792fe2f956b75f01b9ee22e2269926e4aa9774f431e7a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes experience, implementation and delivery obligations.",
+      "depth": "Study path, responsibilities, feature commitments, workbooks and three labs.",
+      "application": "Follow a feature from concept to delivery; compare dependencies and staffing in linked exercises.",
+      "examples": "Throwable light fixture differentiates six responsibilities without prescribing studio hierarchy.",
+      "verification": "Editorial source review and illustrative reasoning only; representative production exercise, independent verification and participant evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional sections reviewed; rendered readability pending.",
+      "integration": "58 wiki occurrences checked against pinned source paths, including 12 section occurrences independently checked against exact headings in the preceding validation batch. Rendered navigation pending.",
+      "references": "Official destinations reconciled in pass 188; comprehensive claim-level review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Hub explicitly leaves studio-specific and specialized production topics open."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Game Design in Production.md": {
+    "sha256": "ac40d4d4a25868941f7e9a0e09b0d0a5837996798e663e242061cab49093efd0",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes task completion from playable evaluation and recurring maintenance.",
+      "depth": "Production stages, protected evaluation, workflow ownership and recurring cost.",
+      "application": "Record recurring failure and reproduction; agree on owner and revisit workaround.",
+      "examples": "3 × 90 minutes = 4.5 hours weekly; 18 hours across four weeks.",
+      "verification": "Editorial source review and illustrative reasoning only; representative production exercise, independent verification and participant evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional sections reviewed; rendered readability pending.",
+      "integration": "14 wiki occurrences checked against pinned source paths, including 0 section occurrences independently checked against exact headings in the preceding validation batch. Rendered navigation pending.",
+      "references": "No named external source identified in pass 188; original instructional examples and internal links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded overview includes production stages and trade-offs."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production.md": {
+    "sha256": "bfc92667568ff69fa65592aa7ddb9c278aaf959653d91b55b05a52c92f2ef60e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes concept, creative hypothesis and commitment.",
+      "depth": "Separate and combined prototypes, abandonment conditions and limits of small observations.",
+      "application": "Build two-choice bridge route; observe participation and revise hypothesis.",
+      "examples": "Bridge carrying and placement distinguish possible sources of cooperation.",
+      "verification": "Editorial source review and illustrative reasoning only; representative production exercise, independent verification and participant evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional sections reviewed; rendered readability pending.",
+      "integration": "13 wiki occurrences checked against pinned source paths, including 1 section occurrences independently checked against exact headings in the preceding validation batch. Rendered navigation pending.",
+      "references": "Official destinations reconciled in pass 188; comprehensive claim-level review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded concept investigation includes decisions and alternatives."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction.md": {
+    "sha256": "82c3a967fbd53fabc90921020f90fa07b9cb4fcb53243c1f3242b0681c9d9ac6",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes intended experience from implementation.",
+      "depth": "Pillar conflicts, observable decisions and scales of commitment.",
+      "application": "Compare fixed redirectable hazards with randomized positions against improvisation goal.",
+      "examples": "Illustrative exploration pillars identify what each supports and pushes against.",
+      "verification": "Editorial source review and illustrative reasoning only; representative production exercise, independent verification and participant evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional sections reviewed; rendered readability pending.",
+      "integration": "12 wiki occurrences checked against pinned source paths, including 2 section occurrences independently checked against exact headings in the preceding validation batch. Rendered navigation pending.",
+      "references": "No named external source identified in pass 188; original instructional examples and internal links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope includes conflicting pillars and evaluation."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making.md": {
+    "sha256": "e00ea1b05dd885a87ad8c05152f41e86ef80714fe72046dbf58b811a494e729f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates decision authority from implementation responsibility.",
+      "depth": "Delegation, escalation, cross-feature conflicts and provisional assumptions.",
+      "application": "Record climbing assumption, authorized rooms, owner and revisit condition.",
+      "examples": "Scanner and heal examples distinguish design, engineering, presentation and QA.",
+      "verification": "Editorial source review and illustrative reasoning only; representative production exercise, independent verification and participant evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional sections reviewed; rendered readability pending.",
+      "integration": "15 wiki occurrences checked against pinned source paths, including 2 section occurrences independently checked against exact headings in the preceding validation batch. Rendered navigation pending.",
+      "references": "No named external source identified in pass 188; original instructional examples and internal links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope includes temporary decisions and cross-feature ownership."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration.md": {
+    "sha256": "e03baa1137c931d336382affcb06f2a6b2c42eccd838e1b0920f90fa16705f30",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes isolated craft approval from integrated gameplay evidence.",
+      "depth": "Shared timing, interruption, information priority and complementary channels.",
+      "application": "Review same playable build and capture cue recognition and response opportunity.",
+      "examples": "Heavy door and crowded attack cue fixtures expose integration problems.",
+      "verification": "Editorial source review and illustrative reasoning only; representative production exercise, independent verification and participant evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional sections reviewed; rendered readability pending.",
+      "integration": "18 wiki occurrences checked against pinned source paths, including 4 section occurrences independently checked against exact headings in the preceding validation batch. Rendered navigation pending.",
+      "references": "No named external source identified in pass 188; original instructional examples and internal links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope includes responsibilities and integrated review."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Design Reviews and Feedback.md": {
+    "sha256": "03da20b2a7820dd39b2ac0ae7f30c4f3021f38b4b37d5e4bc71afe74e9c17ec9",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes observation, proposed solution and approved action.",
+      "depth": "Review scope, goal/evidence/interpretation disagreements and deferred alternatives.",
+      "application": "Record approved investigation, deferred alternative, revisit condition and owner.",
+      "examples": "Windup versus cue readability preserves competing hypothesis.",
+      "verification": "Editorial source review and illustrative reasoning only; representative production exercise, independent verification and participant evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional sections reviewed; rendered readability pending.",
+      "integration": "14 wiki occurrences checked against pinned source paths, including 2 section occurrences independently checked against exact headings in the preceding validation batch. Rendered navigation pending.",
+      "references": "No named external source identified in pass 188; original instructional examples and internal links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope includes action, escalation and decision record."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers.md": {
+    "sha256": "946a66bf1b5aec566328105f2776528be1d249cc797e98c1d91f3639273d366d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes lead accountability from making every design decision.",
+      "depth": "Delegated boundaries, coaching, evaluation capacity and progressive ownership.",
+      "application": "Run developmental review; expand scope when judgment is demonstrated.",
+      "examples": "Combat encounter example matches support to observed difficulty.",
+      "verification": "Editorial source review and illustrative reasoning only; representative production exercise, independent verification and participant evidence pending.",
+      "readability": "Source headings, introductory material and recent instructional sections reviewed; rendered readability pending.",
+      "integration": "8 wiki occurrences checked against pinned source paths, including 0 section occurrences independently checked against exact headings in the preceding validation batch. Rendered navigation pending.",
+      "references": "No named external source identified in pass 188; original instructional examples and internal links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded leadership scope covers development and direction; not general people management."
+    }
   }
 }
