@@ -105,3 +105,26 @@ You can construct a simple spreadsheet preview. Put grant, completion count and 
 > At hour 23.99, an eligible completion may count. At hour 24 it cannot. An already earned reward may be claimed before hour 26. At hour 26 the claim period is closed.
 
 Record why a draft failed and retain the last accepted version. Use [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility#Work through a versioned release\|the versioned release example]] to test publication separately from the draft.
+
+## Validate the proposed effective configuration, not just the edited record
+
+A fictional event has a base reward of five credits and a maximum of four completions per eligible day. A regional override changes the reward to eight credits. The approved daily budget is forty credits. Both the base and regional effective configurations satisfy that budget.
+
+An author proposes increasing the base completion limit to six. The regional override inherits that value because it specifies only reward amount.
+
+| Effective configuration | Reward | Completions | Maximum grant |
+|---|---:|---:|---:|
+| Current base | 5 | 4 | 20 |
+| Current region | 8 | 4 | 32 |
+| Proposed base | 5 | 6 | 30 |
+| Proposed region | 8 | 6 | 48 |
+
+The proposed base record is valid in isolation. Publishing it would make the inherited regional configuration exceed the approved budget by eight credits.
+
+For this exercise, resolve inheritance before validating the applicable grant limit. If an override explicitly provides its own completion limit, use that value instead. Display both the effective value and its source so the author can identify why a proposed change is held.
+
+Try restoring the regional completion cap to four, or lowering the regional reward to six while leaving the inherited limit at six. Both changes fit the daily budget, but create different player experiences. The validator should explain the conflict, not silently select an adjustment.
+
+A preview must use the same precedence rules as the supported runtime contract. Test missing overrides, explicit zero values and references to retired definitions. Zero should not automatically mean that a value was absent.
+
+Design owns the meaning and permitted combinations of editable values. Engineering establishes effective resolution and publication consistency; QA verifies the supported combinations and runtime behavior. See [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility|Feature Rollouts and Compatibility]] for publishing related changes and [[Game Design/Live Game Design and Operations/Live Economy Tuning|Live Economy Tuning]] for the economic budget.

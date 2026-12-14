@@ -105,3 +105,25 @@ Recovery and verification evidence:
 > Stopping the creation of new revision 5 matches does not undo saved rewards or end existing matches. The recovery path is separate.
 
 Compare the entitlement boundary in [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise#Extend Harbor Festival with a lost response\|the separate Harbor Festival lost-response exercise]]. Its grant key is based on an eligible day rather than a match. Use [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation#Trace the recovery ledger\|the recovery ledger]] for the delayed claim and [[Game Design/Live Game Design and Operations/Live Incident Triage#Record the decision and the evidence\|the incident decision record]] if the change needs to be contained.
+
+## Distinguish enabling entry from supporting an existing activity
+
+A fictional expedition has two rule revisions. Build A supports revision 1 only. Build B supports revisions 1 and 2. A rollout initially allows revision 2 for eligible accounts using Build B. An account can have one accepted expedition at a time.
+
+The feature flag is then disabled. For this exercise, disabling the flag stops new revision 2 expeditions but does not cancel existing ones.
+
+| Account state | Client | Expected result after disable |
+|---|---|---|
+| No expedition | A | May start revision 1 |
+| No expedition | B | May start revision 1 |
+| Active revision 1 | B | Continue revision 1 |
+| Active revision 2 | B | Continue revision 2 |
+| Active revision 2 | A | Cannot resume on this client |
+
+The last case is not permission to delete the accepted expedition. The account still has a commitment under revision 2. Provide a supported update path or an approved cancellation and recovery option. Do not open another expedition while leaving the existing one active if the rules permit only one.
+
+Suppose the normal expedition expiry is one hour after acceptance. A client incompatibility may prevent someone from returning before expiry. The team needs to decide whether ordinary expiry remains appropriate or whether an approved exception applies. Make the consequences visible before a player attempts a downgrade, where the product supports that action.
+
+Test new entry, reconnect, completion, expiry and reward settlement after disabling the flag. Also test removal of the old implementation: it should not occur while supported commitments still depend on it, unless those commitments have been explicitly recovered.
+
+These are policy expectations, not a guarantee that a flag implements them. See [[Game Design/Live Game Design and Operations/Live Event Design|Live Event Design]] for active-work boundaries and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|Rollback Recovery and Compensation]] for recovering commitments that cannot continue.

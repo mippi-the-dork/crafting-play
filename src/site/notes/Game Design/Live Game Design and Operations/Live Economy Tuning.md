@@ -115,3 +115,24 @@ Test these changes separately:
 Write down assumptions about spending, eligibility and caps. If the model permits a sink larger than available funds, add a rule for rejected or partial spending rather than allowing a negative wallet by accident.
 
 See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|Resource Sources and Sinks]] and [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|the balance modeling chapter]] for additional modeling guidance.
+
+## Model a sink that depends on available funds
+
+A fictional economy has three accounts with starting balances of 0, 10 and 50 credits. Each earns 10 credits during the day. A repeatable optional service costs 15 credits, and each account attempts to buy it once after earning its daily credits. The purchase is indivisible: an account that cannot afford the full price retains its credits. Assume no other transactions occur.
+
+| Account | Starting balance | After earning | Actual spending | Closing balance |
+|---|---:|---:|---:|---:|
+| A | 0 | 10 | 0 | 10 |
+| B | 10 | 20 | 15 | 5 |
+| C | 50 | 60 | 15 | 45 |
+| Total | 60 | 90 | 30 | 60 |
+
+The requested spending totals 45 credits, but the realized sink is only 30. Subtracting all requested spending would produce a negative wallet for A and understate the closing supply.
+
+Suppose a temporary event raises each account's daily earning by five credits. A can now afford the service. After earnings, the balances are 15, 25 and 65; after purchases they are 0, 10 and 50. Total closing supply is again 60.
+
+The additional fifteen credits have enabled an additional purchase worth fifteen credits. The unchanged aggregate closing supply hides a change in access and individual balances. This is a deterministic example with fixed purchase attempts, not a behavioral prediction. Actual demand might increase, decrease or shift to other services.
+
+When modeling a tuning change, distinguish desired spending, affordable spending and committed spending. Include the number of successful purchases and the distribution of closing balances alongside supply totals. Test the same fixture with the extra grant arriving after the purchase attempts instead of before them.
+
+See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|Resource Sources and Sinks]] for ledger modeling and [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry|Live Metrics and Telemetry]] for measuring actual purchases rather than requests.

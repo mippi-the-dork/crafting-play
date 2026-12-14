@@ -95,3 +95,25 @@ B's correction has a stable recovery identifier linked to the original entitleme
 > The balance is a result of many transactions. It cannot prove which rewards were earned, granted, traded or consumed.
 
 Test a retry before commit, after commit with lost response, and after a player spends the corrected grant. Verify both the correction and the entitlement policy. Engineering must define how a restored entitlement prevents a later ordinary claim from awarding it again. See [[Game Design/Live Game Design and Operations/Live Incident Triage#Record the decision and the evidence\|the incident decision record]] and [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry#Trace attempts and outcomes separately\|the event outcome example]].
+
+## Distinguish an entitlement correction from additional compensation
+
+A fictional expedition promises one reward crate for each eligible completion. A faulty revision fails to grant crates for two verified completions. The approved response restores each missing crate and grants a separate inconvenience token to each affected account, regardless of how many completions were affected.
+
+Both missing completions belong to account A. Account B has a verified completion and already owns its granted crate. For this fixture, B did not suffer the specified incident and is not eligible for compensation.
+
+| Operation | Identity scope | Expected new grant |
+|---|---|---|
+| Restore A's first missing crate | Original completion 1 | One crate |
+| Restore A's second missing crate | Original completion 2 | One crate |
+| Compensate A | Incident and account | One token |
+| Restore B's existing crate | Original completion 3 | None |
+| Repeat A's compensation | Same incident and account | None |
+
+After all operations settle, A owns two restored crates and one inconvenience token; B retains its existing crate. The restoration rule follows the original entitlements. The compensation rule follows the approved incident policy. They are not interchangeable.
+
+If compensation were keyed by completion, A could receive two tokens despite the stated once-per-account policy. If restoration were keyed only by account, A might receive just one crate despite having two distinct missing entitlements.
+
+Test each operation twice, including a lost response and a delayed ordinary claim for a restored crate. The original entitlement and its correction must share the once-only settlement protection. Additional compensation needs its own stable identity and approval record.
+
+Do not assume every incident warrants a bonus, or that a bonus substitutes for an owed reward. Product and support owners determine the appropriate policy with the relevant specialists. See [[Game Design/Live Game Design and Operations/Live Incident Triage|Live Incident Triage]] for affected-account evidence and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership|Social Exchange and Shared Ownership]] for transaction identity and committed ownership.

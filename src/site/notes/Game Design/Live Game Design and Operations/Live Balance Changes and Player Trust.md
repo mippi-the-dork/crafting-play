@@ -79,3 +79,23 @@ Grandfathering can be appropriate for a cosmetic entitlement, but a permanently 
 For this example, keep the original item available, apply the same combat rule to everyone and offer an optional refund of exactly the spent materials. Test a player who accepts the refund, one who keeps the weapon and one who disconnects during the refund. The refund should consume the old upgrade investment and grant its replacement once. It shouldn't leave both the upgraded weapon and the full materials unless that additional compensation is intentional.
 
 Communicate the mechanical change, the affected investments and any recovery options. See [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] for persistent entitlement recovery, and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] for atomic changes to ownership.
+
+## Compare the intended role across several encounter conditions
+
+A fictional guardian weapon interrupts an enemy when a hit lands during an exposed interval. The team wants to reduce its sustained damage without removing its usefulness as an interrupt tool. The current weapon deals ten damage every 0.2 seconds. Two proposals reduce ideal sustained damage to forty per second.
+
+| Version | Damage per hit | Hit interval | Ideal damage per second |
+|---|---:|---:|---:|
+| Current | 10 | 0.20 s | 50 |
+| Lower damage | 8 | 0.20 s | 40 |
+| Slower attacks | 10 | 0.25 s | 40 |
+
+For a controlled paper fixture, assume hits land at time zero and every hit interval thereafter. Consider an enemy that becomes interruptible from 0.35 seconds through, but not including, 0.45 seconds. Every hit during that interval interrupts regardless of its damage.
+
+The current weapon and lower-damage variant land a hit at 0.4 seconds. The slower variant lands hits at 0.25 and 0.5 seconds and misses the interval. If the interval instead spans 0.45 to 0.55 seconds, only the slower variant lands a hit within it. These are simplified timing comparisons with fixed starting phase, not estimates of actual player success.
+
+Two changes with the same sustained damage can alter the opportunities to perform a role differently. The relevant question is not merely which version produces forty damage per second. It is whether each version resolves the balance problem while preserving the intended decisions.
+
+Repeat the fixture with different attack phases, startup times and interruption rules. Include enemies where neither change affects the role. Communicate the changed attack behavior and expected role rather than describing the alternatives as mechanically equivalent. If an investment becomes unsuitable, review the available build recovery options separately.
+
+See [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails|Live Experimentation and Guardrails]] for comparable tests and [[Game Design/Live Game Design and Operations/Community Feedback and Patch Communication|Community Feedback and Patch Communication]] for communicating player-facing consequences.
