@@ -9065,5 +9065,208 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Bounded chapter scope includes practical examples, application and limitations."
     }
+  },
+  "Game Design/Advanced Systems and Economy Design/Advanced Systems and Economy Design.md": {
+    "sha256": "3f6462ddd697c54bbc79bb37b550a138a1ffabfbf0b02cbbcc89a860ee06b0bc",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes available resources, access, decisions and measured outcomes.",
+      "depth": "Study path, economy boundaries, scale, transactions, model testing and repair bottleneck diagnosis.",
+      "application": "Trace a workshop decision through linked resource models and Foundry Dispatch.",
+      "examples": "Repair-station example separates affordability, access, perceived value and actual recovery.",
+      "verification": "Integrated study-path and participant verification pending.",
+      "readability": "Source structure, examples and instructional material reviewed; rendered readability pending.",
+      "integration": "42 wiki occurrences checked against pinned note paths, including 6 section occurrences verified against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Publication destinations inventoried in pass 194; full claim-level review pending. Game Balance destination accessibility unresolved.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Specialist combat, multiplayer markets and large-scale live economies explicitly remain open."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals.md": {
+    "sha256": "e62ae36181f2c61c224e2f09ae967103ec8276fdbb8cc6728cfea9717d68d374",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes stock, flow, transfers and usable capability at a declared boundary.",
+      "depth": "Competing uses, action budgets, time scales and accessible demand.",
+      "application": "Draw a transaction boundary and trace a route unlock without changing rewards.",
+      "examples": "Two deliveries plus craft spend 10 materials and earn 8 credits; 3+16=19 combined credits after fee.",
+      "verification": "Illustrative arithmetic checked; actual playable economy and participant evidence pending.",
+      "readability": "Source structure, examples and instructional material reviewed; rendered readability pending.",
+      "integration": "8 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Publication destinations inventoried in pass 194; full claim-level review pending. ",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded introductory scope covers resources, transactions, decisions and time scales."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange.md": {
+    "sha256": "4e68c4a1bc7604014d586b409906363cfd3d501526b86539405c132a2c70a92d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes nominal and realized conversion rates, directed cycles and opportunity cost.",
+      "depth": "Fees, rounding, market prices, batch limits and purchase affordability.",
+      "application": "Trace three-resource cycles and compare split transactions.",
+      "examples": "Directed cycle returns 9 from 10 and 108 from 100; fees yield 28,26,10 in split example; new fixture yields 14 versus 12.",
+      "verification": "Selected arithmetic independently checked; spreadsheet execution and implementation coverage pending.",
+      "readability": "Source structure, examples and instructional material reviewed; rendered readability pending.",
+      "integration": "6 wiki occurrences checked against pinned note paths, including 1 section occurrences verified against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Publication destinations inventoried in pass 194; full claim-level review pending. ",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope includes currency purpose, prices and conversion risks."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation.md": {
+    "sha256": "4f7262043c88f9b9775a0efb3f34a4dc7d7612dcfb3b50eece0e92c1c23e9443",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes purchasing power, aggregate stocks and transaction mix.",
+      "depth": "Fixed baskets, cohorts, corrective feedback and clamping limitations.",
+      "application": "Compare basket and transaction mix, then vary corrective feedback.",
+      "examples": "60 to 72 basket = 20%; unchanged-price averages 16 and 34; new basket 176.",
+      "verification": "Arithmetic checked; representative economy data and direct model presentation verification pending.",
+      "readability": "Source structure, examples and instructional material reviewed; rendered readability pending.",
+      "integration": "8 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Publication destinations inventoried in pass 194; full claim-level review pending. Game Balance destination accessibility unresolved.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded diagnosis and response scope, not a full market model."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems.md": {
+    "sha256": "4765944707d75798054d1a473a45e35d2c37deeb65f7c7c14844d926dd05dc3e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes affordable inputs, feasible output storage and accepted transactions.",
+      "depth": "Recipe chains, whole batches, byproducts, reverse conversions and rejection.",
+      "application": "Use Crafting Batch Planner; compare full and partial acceptance and trace ledger.",
+      "examples": "10 ore becomes 4 after two smelts; 4 plates becomes 1 after assembly; slag limits new fixture to two batches.",
+      "verification": "800 standalone model configurations checked in pass 193; CI and rendered interaction pending.",
+      "readability": "Source structure, examples and instructional material reviewed; rendered readability pending.",
+      "integration": "6 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Publication destinations inventoried in pass 194; full claim-level review pending. ",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded crafting scope includes recipe contract, chains, storage and reversals."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Inventory and Itemization.md": {
+    "sha256": "744b626bb62c2aa154c341a2b1f55430a05703310a9e518d0feeab78ea96cb7e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes item identity, stack capacity, ownership and swap outcomes.",
+      "depth": "Roles, capacity policies, comparisons, lifecycle and atomic swaps.",
+      "application": "Test full storage swap and mixed material rewards.",
+      "examples": "Six ore, two fiber and two resin occupy four slots at stack limit five.",
+      "verification": "Arithmetic checked; representative inventory and equipment interaction verification pending.",
+      "readability": "Source structure, examples and instructional material reviewed; rendered readability pending.",
+      "integration": "10 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Publication destinations inventoried in pass 194; full claim-level review pending. Game Balance destination accessibility unresolved.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope includes item roles, capacity, lifecycle and integration."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience.md": {
+    "sha256": "7b4fb8d999ebecb49f8942d2ad291082fb20b1a10580c9afbde4864e5d1b4f84",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes allowed outcomes, rejected operations, entitlement identity and recovery.",
+      "depth": "Invariants, ownership, transaction accounting and live incident boundaries.",
+      "application": "Trace failed deposit/claim; test same entitlement using different request identities.",
+      "examples": "Five ore deposited, three consumed and two returned; one eligible claim grants at most three kits.",
+      "verification": "Ledger arithmetic checked; concurrent requests, persistence and recovery implementation evidence pending.",
+      "readability": "Source structure, examples and instructional material reviewed; rendered readability pending.",
+      "integration": "12 wiki occurrences checked against pinned note paths, including 0 section occurrences verified against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Publication destinations inventoried in pass 194; full claim-level review pending. Game Balance destination accessibility unresolved.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope covers contract and recovery responsibilities, not security architecture."
+    }
   }
 }
