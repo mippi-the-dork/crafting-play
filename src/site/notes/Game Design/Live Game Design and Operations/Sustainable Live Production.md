@@ -89,3 +89,24 @@ The sustainable response to repeated overcommitment may be reducing release freq
 - [ ] Reduce scope or frequency if there is no responsible way to deliver.
 
 Design can propose simpler event rules and better tools. Production owns staffing and scheduling with the relevant leads, and engineering owns technical operations. Use [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|the content cadence chapter]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|tool workflow testing]] when reviewing the plan.
+
+## Decide whether recurring content can justify its own tooling
+
+A small team repeatedly configures and verifies an encounter rotation. The manual workflow requires three design days and two QA days per recurrence. A proposed tool requires four design days and six engineering days to build. After release, it reduces recurring authoring to one design day and verification to one QA day. Each recurrence also consumes half an engineering day for tool maintenance.
+
+Assume these fictional estimates cover the same content scope and quality requirements. Compare the cumulative labor with the existing workflow.
+
+| Recurrences | Manual total days | Tool-assisted total days | Net days saved |
+|---:|---:|---:|---:|
+| 2 | 10 | 15 | -5 |
+| 4 | 20 | 20 | 0 |
+| 6 | 30 | 25 | 5 |
+| 8 | 40 | 30 | 10 |
+
+The aggregate break-even point is four recurrences. But the team still needs six engineering days before the tool can be used. At four recurrences, engineering has spent eight days, design has spent eight instead of twelve, and QA has spent four instead of eight. Equal total labor does not mean the same schedule is feasible.
+
+The proposed tool may be attractive when design or QA is the bottleneck and engineering has available capacity. It may be unsuitable if the engineering work would displace a critical reliability improvement. A smaller validation tool could be another option.
+
+Track actual authoring time, error frequency, verification work and tool maintenance. If the tool creates new manual steps during release, count them. Don't declare success just because its authoring interface is faster.
+
+Discuss the decision with the relevant leads using [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps|Live Content Cadence and Roadmaps]] for scheduling and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption|Tool Workflow Testing and Adoption]] for workflow evidence.

@@ -108,3 +108,24 @@ Approval status:
 ```
 
 Don't announce local play, migration or continuing access until the responsible teams have verified feasibility and the rights to provide it. Design can specify what a coherent final experience would look like. Engineering, legal, production and operations determine what can actually be supported.
+
+## Test the final supported journey after a fresh installation
+
+A fictional game stores solo mission assets locally. Its final supported build is intended to retain solo play for eligible owners, including saving and loading local progress. The previous release used a service to initialize a new character and retrieve the active mission rules.
+
+The team prepares two test environments. The first contains an existing character and a cached configuration. The second is a clean installation with no character or cached rules. Both use an approved way to establish entitlement and have no connection to the retiring gameplay services.
+
+| Player action | Existing installation | Fresh installation |
+|---|---|---|
+| Load local mission assets | Works | Works |
+| Initialize character | Existing save works | Fails if service still required |
+| Resolve mission rules | Cached rules work | Fails if no supported local rules |
+| Complete and save mission | Requires verification | Cannot reach mission until dependencies resolved |
+
+Passing the existing-installation test alone is insufficient for a product that promises supported fresh installations. Conversely, passing the fresh-installation test does not establish that an old save can be loaded without losing progress.
+
+The final build needs an approved source of initial character state and mission rules if those functions are within its intended scope. It also needs a policy for older saves that reference unavailable content. The precise implementation and entitlement mechanism require engineering and responsible legal and product review.
+
+Repeat the journey after restarting the game, creating a new character and loading an older supported save. Verify that required content is actually present and that progress persists. Confirm unavailable modes produce understandable responses rather than blocking unrelated local play.
+
+Use [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility|Feature Rollouts and Compatibility]] to establish supported saved-state transitions and [[Game Design/Technical Game Design/Game State Across Saves and Sessions|Game State Across Saves and Sessions]] to define persistent state. Do not promise fresh-installation access before the responsible teams have established distribution and entitlement feasibility.

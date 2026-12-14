@@ -100,3 +100,26 @@ Follow-up owner:
 QA can rehearse the recovery using synthetic histories. Verify legitimate rewards remain usable, repeated requests never produce another grant, and the expected migration or fallback works on supported versions. Reopening is a separate decision from merging a fix.
 
 Use [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation#Trace the recovery ledger\|the recovery ledger]] to test correction rules and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility#Specify the release boundary\|the release boundary worksheet]] for the safe rollout.
+
+## Separate confirmed affected accounts from unresolved candidates
+
+A fictional festival uses a faulty reward revision for part of the afternoon. The team identifies twelve distinct completion keys under that revision. Eight have the intended ten-credit grant, two have a fifteen-credit grant, and two have verified completion but no grant.
+
+Support also has three reports that cannot yet be matched to a completion key. Those reports might concern the same accounts or a different fault. They are not three additional confirmed affected accounts.
+
+| Evidence | Count | Next action |
+|---|---:|---|
+| Correctly settled completion keys | 8 | Preserve and regression-test |
+| Excess grants | 2 | Review approved treatment |
+| Missing grants with verified completion | 2 | Prepare authorized restoration |
+| Unmatched reports | 3 | Investigate without assuming eligibility |
+
+There are four confirmed incorrect settlement records in the identified set, not necessarily four distinct accounts. If an account has both an excess grant and a missing grant, those are separate entitlement problems. Do not cancel them out merely because they belong to the same account.
+
+The expected total for the twelve keys is 120 credits. The actual grants total 110. Restoring both missing grants while preserving the excess would bring the total to 130. A ten-credit aggregate shortage does not establish which individual corrections are necessary.
+
+Record the query scope, affected revision and evidence used to classify each record. Expand the investigation if other versions or entry points may be affected. The count remains provisional until the responsible teams establish coverage.
+
+Before reopening, test a fresh eligible completion and an already settled key through the corrected path. Test each authorized correction separately. Design provides the intended outcome; engineering, incident leadership and support establish the approved execution and communication.
+
+See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry|Live Metrics and Telemetry]] for observation quality and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|Rollback Recovery and Compensation]] for individual reconciliation.

@@ -96,3 +96,25 @@ Remaining unknowns:
 ```
 
 Design should supply the mechanical explanation and evidence. Community and support should help decide how and where to communicate it. If an issue is still being investigated, be specific about its known effects without promising a fix that hasn't been verified.
+
+## Communicate a partial fix without promising complete recovery
+
+Suppose the festival reward fault has been contained. New eligible deliveries now receive the intended ten credits, but some players who completed an earlier delivery still have a missing reward. The team has not finished establishing which completions qualify for recovery.
+
+These are different player-facing states. The repaired delivery path does not establish that historical entitlements have been reconciled.
+
+| Verified condition | Appropriate communication |
+|---|---|
+| New claims are disabled | Explain the temporary restriction and supported alternatives |
+| New claim path verified and reopened | Explain that new eligible claims use the corrected rule |
+| Historical scope under investigation | State that earlier missing rewards are being investigated |
+| Recovery policy approved | Explain eligibility and the applicable process |
+| Recovery applied and verified | Describe the confirmed outcome and remaining exceptions |
+
+A fictional patch note after reopening could read: New eligible festival deliveries now award ten credits. We're still investigating earlier completed deliveries that did not award credits. The correction to new deliveries does not yet restore those missing rewards.
+
+The example deliberately avoids a recovery date, guaranteed compensation or a claim that every affected account has been identified. Include an approved support route and the next communication commitment when those are established. Do not ask players to repeat an activity merely to prove they deserve a reward already earned.
+
+Test the explanation against three readers: someone about to start, someone who received the correct reward, and someone whose reward is missing. Each should understand whether they can play now and whether any action is required. If a player cannot distinguish the current fix from the historical recovery, revise the explanation.
+
+Use [[Game Design/Live Game Design and Operations/Live Incident Triage|Live Incident Triage]] to establish confirmed scope and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|Rollback Recovery and Compensation]] to distinguish approved recovery from proposed remedies.

@@ -100,3 +100,29 @@ The two legitimate grants increase total supply from 60 to 80. B has proof of co
 Create a ledger with account, day, completion evidence, grant key, actual reward and revision. Try a normal retry after the event has ended, then an authorized recovery with evidence. Check both the ledger and balances after every operation. Use [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] to explain why a press or missing response isn't proof of missing ownership.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Extend Harbor Festival with a suspended claim path
+
+Return to the original two-day festival and its fixed eligibility rules. In this separate variant, V1 remains active throughout. Every account starts with twenty credits. There are no other transactions.
+
+A completes on day one and receives ten credits. B completes on day one, but the claim path is suspended before B's grant commits. C is ineligible on day one. For this exercise, the suspension stops normal grants but preserves verified completion evidence. After the event ends, approved recovery may settle missing eligible entitlements.
+
+| Operation | Expected new grant |
+|---|---:|
+| A completes and claims day one | 10 |
+| B completes, grant suspended | 0 |
+| C attempts day one | 0 |
+| B retries while suspended | 0 |
+| Event closes | 0 |
+| A retries through recovery | 0 |
+| B receives verified recovery | 10 |
+| B recovery retry | 0 |
+| C requests day-two recovery without completion | 0 |
+
+A and B finish with thirty credits each; C retains twenty. The total is eighty. B's completion is not lost because settlement was suspended. C's day-two eligibility alone is not proof of completion.
+
+Now compare a suspension that also prevents new activity acceptance. It may prevent additional verified completions from arising, but must still distinguish previously accepted activities from completed entitlements. Define what the suspension controls before adding another rule to the model.
+
+For the original variant, enumerate the six account/day keys. For each, test recovery with and without verified completion, and with and without an existing grant. A new recovery grant is permitted only when the key is eligible, completion is verified and no grant exists. Assume the recovery policy is approved in every case. Exactly five of the twenty-four combinations permit a new grant. Repeat each permitted recovery and confirm the second attempt produces nothing.
+
+Record eligibility, completion evidence, grant status and the reason for every rejected request. This is a finite policy fixture, not a concurrency or service reliability test. See [[Game Design/Live Game Design and Operations/Live Event Design|Live Event Design]] for suspension contracts and [[Game Design/Live Game Design and Operations/Live Incident Triage|Live Incident Triage]] for containment decisions.
