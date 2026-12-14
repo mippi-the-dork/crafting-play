@@ -98,3 +98,24 @@ For recoverable application of configuration changes, see [[Game Design/Game UX 
 ## Further reading
 
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013).
+
+## Preserve a recoverable draft when commitment is rejected
+
+A fictional workshop lets players configure three independent machine settings before applying them together. The committed settings are A=2, B=3 and C=4. The player drafts A=5, B=3 and C=7. Applying the draft costs six credits, but the player currently owns only five.
+
+For this fixture, the application is all-or-nothing. A rejection must not change the committed settings or deduct any credits. It also should not destroy the player's valid draft just because the transaction cannot currently be afforded.
+
+| State | A | B | C | Credits |
+|---|---:|---:|---:|---:|
+| Committed before attempt | 2 | 3 | 4 | 5 |
+| Draft | 5 | 3 | 7 | Not charged |
+| Committed after rejection | 2 | 3 | 4 | 5 |
+| After obtaining one credit and successfully applying | 5 | 3 | 7 | 0 |
+
+The rejected action can explain the one-credit shortage and retain the draft. Let the player revise, cancel or return after obtaining the missing resource. If a prerequisite changes while they are away, revalidate the draft before committing it.
+
+Distinguish invalid draft values from valid values that cannot currently be applied. The former need correction; the latter may become eligible later. An interface that resets everything on either rejection imposes reconstruction work unrelated to the gameplay cost.
+
+Test duplicate Apply requests, an unknown transaction outcome and a requirement changing after the preview. Do not allow a second independent charge until an unknown result has been reconciled. The exact settlement mechanism belongs to engineering; design specifies the supported player outcomes.
+
+See [[Game Design/Game UX UI and Accessibility Design/Game Settings and Player Preferences|Game Settings and Player Preferences]] for draft and applied state, and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|Rollback Recovery and Compensation]] for committed ownership.

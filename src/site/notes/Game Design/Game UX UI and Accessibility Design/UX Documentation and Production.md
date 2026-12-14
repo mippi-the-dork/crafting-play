@@ -86,3 +86,25 @@ A player requests an equipment change, then closes the preparation menu before t
 If the request remains active, the confirmed equipment must update when it completes. Reopening the menu should show the current authoritative loadout rather than replaying an old success animation or submitting the request again.
 
 Document pending, accepted, rejected and dismissed states separately. Design and UX establish the interaction contract; engineering owns the request lifecycle and authoritative state; UI art establishes the feedback language. Use one fixture to test closure, reopening and delayed rejection.
+
+## Turn a state contract into acceptance fixtures
+
+An equipment card can represent several independent facts: whether the item is owned, whether it is equipped, whether it can currently be equipped and whether a request is pending. A single enumeration such as Locked, Available or Equipped may be insufficient to express the combinations that matter.
+
+For this fictional component, equipped implies owned. Equip is permitted only for an owned, unequipped and currently eligible item when no request is pending. Inspection is always permitted for displayed cards.
+
+| Owned | Equipped | Eligible | Pending | Equip |
+|---|---|---|---|---|
+| No | No | No | No | Unavailable |
+| Yes | No | No | No | Unavailable |
+| Yes | No | Yes | No | Available |
+| Yes | Yes | Yes | No | Unavailable |
+| Yes | No | Yes | Yes | Unavailable |
+
+Equipped and ineligible may coexist: an environmental restriction could prevent a new equipment change without removing the currently equipped item. Document this explicitly rather than allowing an art state to determine a gameplay rule.
+
+Four Boolean fields produce sixteen theoretical combinations. Four combinations violate the stated ownership invariant because Equipped is true while Owned is false. Of the twelve remaining combinations, exactly one permits Equip under the declared predicate. These counts describe the specified Boolean contract; the actual system may impose additional reachability constraints.
+
+For each supported fixture, record the visible item identity, state explanation, focus behavior, accessible action name and expected authoritative outcome. The implementation need not create twelve unique graphic treatments. It needs to communicate the relevant facts and provide the appropriate actions.
+
+Use this contract in inventory and preparation screens. A change in visual presentation should not silently change eligibility. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|Design Test Fixtures and Regression Checks]] for shared specifications and regression coverage.

@@ -102,3 +102,25 @@ For the relationship between difficulty options and adjustable demands, see [[Ga
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) and [*Gaming and Disability Player Experience Guide*](https://docs.xbox.com/build/game-principles/accessibility/gadpeg).
 
 [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion comfort and accessibility]] addresses adjustable camera behavior and movement input barriers. Test alternatives with the actual game and the people who need them.
+
+## Check whether an accommodation changes the demand or the gameplay rule
+
+A fictional relay requires two seconds of continuous repair commitment. The player must remain within range of the relay, and damage interrupts the attempt. The standard input is a sustained button hold. An alternative uses one press to begin and another press to cancel.
+
+Both modes are intended to preserve the duration, target, interruption rules and resource cost. The alternative changes the physical demand of expressing the action, not the requirement to remain exposed while repairing.
+
+| Event during repair | Hold mode | Press-to-start mode |
+|---|---|---|
+| Valid start | Begin commitment | Begin commitment |
+| Move outside range | Cancel | Cancel |
+| Take interrupting damage | Cancel | Cancel |
+| Deliberate cancellation | Release | Press cancel |
+| Two valid seconds elapse | Complete once | Complete once |
+
+Suppose the player takes damage after 1.5 seconds. Neither mode completes. A second uninterrupted attempt needs another two seconds under this fixture. The combined commitment time is 3.5 seconds, excluding any time between attempts. Do not make the alternate input resume from 1.5 seconds unless saved progress is an intentional rule.
+
+Test each mode with remapped actions, a device disconnect, menu interruption and an alternate progress cue. The player needs to know that repair remains active even when they are not physically holding a button. Make the cancellation action discoverable without requiring the player to remember which mode they selected.
+
+This comparison is a design acceptance fixture, not a determination that either mode meets every access need. Work with accessibility specialists and people who use the supported accommodations. Other players may need adjustable timing, different presentation or a different gameplay contract entirely.
+
+See [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes|Input Design and Control Schemes]] for action lifecycles and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|Feedback and State Communication]] for active, interrupted and completed states.

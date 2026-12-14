@@ -100,3 +100,22 @@ Test a comparison between resetting the map and restoring its previous location,
 Restoration must account for changed facts. If the destination is removed during the interruption, preserve the nearest useful context and explain the change rather than displaying an invalid selection.
 
 The design goal is not to eliminate every interruption. It is to preserve useful task context when interruption isn't itself the intended challenge. See [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation|menu navigation]].
+
+## Distinguish useful planning from reconstructing information the game already knows
+
+A fictional expedition asks players to choose a route using three known facts: their remaining air supply, the air cost of the route and the location of the next refill. Route selection is intended to be a resource-management decision.
+
+A player has 60 air units. Route A costs 35 before the next refill. Route B costs 50. A weather change increases Route B's cost to 65 before departure. Assume these costs are exact within the fixture.
+
+| Route | Original cost | Updated cost | Air remaining on arrival |
+|---|---:|---:|---:|
+| A | 35 | 35 | 25 |
+| B | 50 | 65 | Not reachable with current air |
+
+If the map shows the original estimate for B after the weather changes, remembering the old value is actively misleading. The important demand is deciding whether the route is worth its cost, not remembering a stale estimate.
+
+Compare two prototypes. One requires the player to close the route map, inspect air in the equipment screen and return to the map. The other shows the current air supply beside the selected route's updated cost. Both preserve the need to choose between routes and manage resources.
+
+Record whether participants recognize the updated condition, choose a feasible route and explain the trade-off. Distinguish errors caused by stale information from errors caused by misunderstanding the consumption rule. If a route cost is intentionally uncertain, represent an estimate or range rather than falsely presenting exact knowledge.
+
+Use [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games|Information Architecture for Games]] to place information where it supports the task and [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density|Visual Hierarchy and Information Density]] to decide how the relationship remains readable.

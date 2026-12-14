@@ -106,3 +106,25 @@ Apply the same record to a menu task. The player may reach the right screen afte
 When a feature passes functional tests but players still struggle, take both findings into [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|design reviews]] so the team can distinguish defects from experience problems.
 
 Use [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement playtesting]] to separate input or view problems from intentional movement challenges.
+
+## Include unfinished tasks when interpreting time and success
+
+A fictional usability session asks six participants to find and equip a repair tool within a three-minute observation window. Four complete the task in 30, 45, 60 and 105 seconds. Two do not complete it before the window closes.
+
+| Observation | Result |
+|---|---:|
+| Participants attempting task | 6 |
+| Participants completing within window | 4 |
+| Completion rate | 66.7% |
+| Median time among completers | 52.5 s |
+| Unfinished observations | 2 |
+
+The median of 52.5 seconds describes the four completed tasks. It does not describe the time all six participants would need to complete the task. The unfinished observations establish only that completion was not observed by the three-minute cutoff.
+
+Do not discard the unfinished participants from the success denominator or enter zero seconds for their completion times. Do not present 180 seconds as their measured completion time either. If you use a capped duration measure for a separate analysis, label the cap and distinguish it from time to completion.
+
+Compare a second interface using the same observation window and task starting state. Suppose all six complete, but their median completion time is 70 seconds. The larger median among completers does not establish that the second interface is worse: it also includes people who might have been unable to finish the first task.
+
+Inspect the actual paths, meaningful comparisons, assistance and rejection states. Record the task cutoff before testing and provide an appropriate stopping or assistance policy. Six fictional observations are not sufficient to establish a general population effect.
+
+See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|Metrics and Measurement Limits]] for interpreting incomplete observations and [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience|Onboarding and First-Time Player Experience]] for separating assisted from independent success.
