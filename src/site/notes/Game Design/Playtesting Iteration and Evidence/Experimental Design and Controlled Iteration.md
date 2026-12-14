@@ -110,3 +110,22 @@ See [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Pl
 During full production, changes can affect the work of several departments. [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|Iterative design in production]] describes ways to contain experiments and retest shared behavior.
 
 A controlled test with live players also needs an exposure plan and a safety stop. See [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]].
+
+## Check whether the average improvement hides an interaction
+
+A fictional experiment compares two warning presentations and two attack recovery durations. The outcome is the number of independent successful defenses among ten participants assigned to each configuration. Each participant contributes one eligible first attempt.
+
+| Warning | Short recovery | Long recovery |
+|---|---:|---:|
+| Original | 3 / 10 | 4 / 10 |
+| Revised | 4 / 10 | 8 / 10 |
+
+Under short recovery, the revised warning corresponds to an increase of ten percentage points. Under long recovery, the increase is forty points. The difference between those two contrasts is thirty percentage points in this invented dataset.
+
+If the team tests only the original/short and revised/long configurations, it observes a fifty-point difference but cannot attribute it to one change. Even with all four configurations, these small counts do not establish a reliable population effect.
+
+Define the outcome carefully: for example, a successful defense followed by a legal counterattack within the recovery opportunity. If recovery cannot influence the specified outcome, revise the measure or the experimental question before testing.
+
+Record assignment, exclusions, assistance and uncertainty. Consider whether a smaller formative study could identify the most useful next experiment without requiring all four configurations.
+
+See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|testable predictions]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].

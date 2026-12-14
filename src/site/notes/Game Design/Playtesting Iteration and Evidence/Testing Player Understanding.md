@@ -121,3 +121,23 @@ Build a second fixture where a blue switch is connected to a different gate and 
 A disagreement between prediction and explanation is useful evidence, not necessarily a failure of the player. The first environment may have unintentionally taught color as the important relationship. Compare the communicated rule before adding more instruction.
 
 See [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience|onboarding]].
+
+## Separate retained knowledge from support available at the moment
+
+A tutorial teaches that a relay activates only when two connected switches are powered. During teaching, an indicator explicitly highlights the required switches. A subsequent task uses the same rule in a different layout.
+
+Compare three assessment conditions: the original supported task, an unfamiliar task with equivalent assistance and an unfamiliar task without the teaching highlight but with ordinary gameplay information intact.
+
+| Condition | What success may support |
+|---|---|
+| Original with teaching support | Use of the taught interaction in its original context |
+| Unfamiliar with equivalent support | Application when the same assistance is available |
+| Unfamiliar without teaching highlight | Independent application using ordinary gameplay information |
+
+Do not remove information that the normal game is supposed to provide merely to make the test harder. The objective is to assess the intended mental model, not memory of arbitrary hidden facts.
+
+Record the player's prediction before action and their explanation afterward. A correct result after trial and error does not necessarily establish correct initial understanding.
+
+If the same participant sees all conditions, earlier tasks can teach the later answer. Account for that exposure or use independent groups where appropriate. Keep the claim narrow: immediate transfer does not establish retention after a long absence.
+
+See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|carryover]] and [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience|teaching design]].

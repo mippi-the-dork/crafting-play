@@ -97,3 +97,23 @@ See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Con
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
+
+## Track the difference between recruitment and observed participation
+
+A fictional study recruits eight players with prior genre experience and eight without it. Two experienced participants cancel before testing. One less experienced participant stops before the measured task begins.
+
+| Group | Recruited | Started measured task |
+|---|---:|---:|
+| Experienced | 8 | 6 |
+| Less experienced | 8 | 7 |
+| Total | 16 | 13 |
+
+The recruited sample was balanced, but the observed task sample is not. If the team reports eight participants per group, it conceals the actual denominator.
+
+Record cancellations, exclusions, withdrawals and technical interruptions using the planned categories. Do not pressure participants to remain merely to preserve a balanced table. Avoid collecting unnecessary personal explanations for withdrawal.
+
+If replacing participants is appropriate, define the replacement and assignment procedure before inspecting outcome differences. A replacement can restore a planned count without establishing that the original missing participants would have responded similarly.
+
+Report the characteristics relevant to the research question and the limits of recruitment. A convenience sample can be useful for finding a usability problem without supporting a claim about its prevalence in the target audience.
+
+See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|denominators and missing outcomes]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|assignment]].

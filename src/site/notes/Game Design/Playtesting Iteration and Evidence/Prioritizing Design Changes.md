@@ -123,3 +123,23 @@ For a small example of workflow opportunity cost, use [[Game Design/Design Tooli
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 
 When changes compete for limited staff and time, combine your evidence with [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control\|feature prioritization and scope control]].
+
+## Distinguish a blocked decision from a low-priority improvement
+
+A designer has one day available before a feature review. One proposed change improves a cosmetic animation. Another addresses a possible progression blocker, but the team has not reproduced it. A third concerns a commonly misread warning for which a small alternative already exists.
+
+The useful comparison is not simply the number of reported problems.
+
+| Finding | Immediate decision |
+|---|---|
+| Possible progression blocker, uncertain cause | Reserve time to reproduce and establish affected conditions |
+| Misread warning, testable alternative available | Compare the alternative within the existing fixture |
+| Cosmetic animation preference | Record for later review unless evidence changes its priority |
+
+For an illustrative allocation, reserve two hours for investigation, three for the warning comparison and one for recording decisions. Leave the remaining two of an eight-hour day for regression or responding to a confirmed blocker.
+
+This is a planning fixture, not a universal scoring formula. If the investigation establishes a critical release-blocking defect, the plan may change. If the report cannot be reproduced, record the conditions inspected rather than declaring the problem impossible.
+
+Keep the next evidence-producing action separate from the ultimate proposed fix. Production estimates and disciplinary ownership should constrain the decision without replacing the player-facing evidence.
+
+See [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|risk triggers]] and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes|diagnosis]].

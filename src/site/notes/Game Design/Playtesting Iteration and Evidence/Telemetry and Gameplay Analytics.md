@@ -103,3 +103,22 @@ See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|ga
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
 
 In a released game, version and observation-window differences can distort a measure. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].
+
+## Keep event completeness separate from feature completion
+
+A fictional interaction begins with an accepted request. A terminal event reports completion or cancellation. The observation window closes before every terminal event arrives.
+
+| Attempt | Accepted event | Terminal event | Classification |
+|---|---|---|---|
+| 101 | Present | Completed | Complete |
+| 102 | Present | Cancelled | Cancelled |
+| 103 | Present | Missing | Unknown |
+| 104 | Present twice, same identity | Completed | Complete |
+
+After deduplication there are four accepted attempts, two known completions, one cancellation and one unknown outcome. The recorded completion fraction among all accepted attempts is 2/4, while the known-outcome fraction is 2/3. If the unknown eventually completes, the final all-attempt fraction becomes 3/4.
+
+A dashboard should specify its observation window and how late events revise earlier summaries. An accepted attempt without a terminal record might still be active, might have ended without delivery of its event, or might represent an instrumentation defect.
+
+Do not use the missing record as evidence of a specific player decision. Use a controlled gameplay fixture and inspect the runtime state alongside emitted records before interpreting the aggregate.
+
+See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|unknown outcomes]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event identity and ordering]].

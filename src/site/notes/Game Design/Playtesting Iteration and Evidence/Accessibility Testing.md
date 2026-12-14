@@ -104,3 +104,22 @@ See [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and A
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 
 Test supported camera and movement options with the relevant users. [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion comfort and accessibility]] covers the specific interaction concerns.
+
+## Separate access to a decision from execution of that decision
+
+A timing-based defense requires the player to identify an approaching attack, select a response and execute it before impact. A supported remapping option may make the input physically accessible without making the warning understandable.
+
+Review each stage separately.
+
+| Stage | Example evidence |
+|---|---|
+| Information | Player can identify the warning using supported presentation options |
+| Decision | Player can distinguish the appropriate responses |
+| Input | Player can issue the chosen command using their configured controls |
+| Result | Player can determine whether the defense succeeded and recover from failure |
+
+Consider a fictional test with six eligible attacks. The player identifies five warnings, attempts a defense on four of those and executes three successfully. Three successful defenses do not establish that three warnings were inaccessible. One warning was not identified, one identified warning did not lead to a defense attempt, and one attempt did not succeed.
+
+Investigate these observations separately. Do not infer why a participant declined to act without further evidence. Review the supported accommodation with relevant participants and the responsible accessibility specialists.
+
+See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|opportunity records]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|accommodation design]].

@@ -107,3 +107,22 @@ Use [[Game Design/Game Design Production and Collaboration/Design Reviews and Fe
 [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Regression checks]] establish whether a rule meets specified expectations. Use actual player observation to evaluate whether the rule works for the intended experience.
 
 The [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing exercise]] gives you a small prototype with separate rule checks and player observation tasks.
+
+## Build a chain from a research question to a production decision
+
+A team notices that players frequently abandon a repair interaction. The first proposed fix is to shorten the interaction. Before changing the rule, establish which uncertainty the team needs to resolve.
+
+| Step | Example artifact |
+|---|---|
+| Question | Can a player distinguish a cancelled repair from a completed one? |
+| Prediction | Players who misread the result attempt to leave before repair completes |
+| Observation | Ordered input, interaction state and participant prediction |
+| Interpretation | Candidate communication problem; timing explanation remains possible |
+| Decision | Compare a clearer completion cue with the original |
+| Verification | Recheck the targeted behavior and any affected interruption rules |
+
+These artifacts serve different purposes. The observation is not the hypothesis, the chosen change is not the finding and a passing implementation test is not automatically evidence of improved comprehension.
+
+A useful review preserves the link between them. If a new build changes the repair duration as well as the cue, record that difference and reconsider which claims the comparison can support.
+
+Start with [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|research questions]], then use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled comparisons]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes|decision records]]. The responsible feature owner makes the production decision with the relevant specialists.

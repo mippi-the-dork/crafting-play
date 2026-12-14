@@ -121,3 +121,17 @@ See [[Game Design/Narrative and Quest Design/Consequences Without Branching|cons
 - Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://doi.org/10.26503/dl.v2007i1.325). DiGRA, 2007.
 - [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]]
 - [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]]
+
+## Test whether information changes the choice before the consequence occurs
+
+Two routes are available in a fictional expedition. The short route spends two supplies and risks losing a cargo item. The long route spends four supplies and preserves cargo. Both are legal and the implemented outcomes match their rules.
+
+If the player cannot distinguish the risk before selecting a route, the existence of two legal choices does not establish an informed trade-off.
+
+Compare three observations: the player's prediction before commitment, their selected route and their interpretation after the outcome. A player who knowingly accepts the risk has made a different decision from one who expected the short route to preserve cargo, even if their actions are identical.
+
+Use a contrasting starting state with only three supplies. The long route is now unaffordable. Test whether the player can identify that restriction and whether another supported recovery decision exists.
+
+Do not classify every constrained choice as a loss of agency. The design may deliberately make resource availability affect the options. Evaluate the intended scope of player influence, the information available and the consequences that remain relevant.
+
+See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|resource constraints]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|prediction and explanation]].

@@ -145,3 +145,23 @@ Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|agenc
 - Mirweis Sangin, [*Observing the player experience: The art and craft of observing and documenting Games User Research*](https://academic.oup.com/book/26677/chapter-abstract/195456889) (2018), in *Games User Research*.
 - Tom Knoll, [*The think-aloud protocol*](https://academic.oup.com/book/26677/chapter-abstract/195457270) (2018), in *Games User Research*.
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
+
+## Preserve disagreement between observers
+
+Two observers review the same recording of a player crossing a room. One marks a pause at a junction as hesitation; the other marks it as planning. Both agree that the player stopped moving for four seconds and looked toward two exits.
+
+Keep the shared observation distinct from the disputed interpretation. If the recording shows camera movement, record that too; it does not establish where the player's eyes were looking unless an appropriate measurement supports that claim.
+
+| Field | Example |
+|---|---|
+| Observable behavior | Movement stopped for four seconds; camera turned toward each exit |
+| Observer A interpretation | Uncertain about the route |
+| Observer B interpretation | Comparing possible routes |
+| Additional evidence | Participant's prediction or explanation, subsequent route choice |
+| Current conclusion | Reason for pause unresolved |
+
+Before coding a larger set of recordings, agree on observable categories and inspect a small shared set. For instance, if observers agree on seven of ten eligible event classifications, raw agreement is 70%. That figure alone does not establish reliability, especially if one category dominates.
+
+Do not resolve every disagreement by voting for the most experienced designer. Clarify the definitions, preserve uncertain observations and identify which differences matter to the design decision.
+
+See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback|participant accounts]] and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes|competing explanations]].

@@ -118,3 +118,24 @@ See [[Game Design/Game Design Production and Collaboration/Prototypes and Vertic
 Match the prototype to the decision being made. [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and vertical slices]] distinguishes experience questions from production readiness questions.
 
 The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard exercise]] illustrates separating known mathematical motion from what a player can actually see and do.
+
+## Compare a prototype result against its supported conditions
+
+A paper combat prototype tests whether a player prefers spending a limited charge on offense or defense. The paper version allows unlimited thinking time between actions. A later real-time prototype preserves the same costs and outcomes but requires decisions under pressure.
+
+The paper result can support a claim about the trade-off under deliberate decision conditions. It cannot establish that players can recognize and execute the same alternatives during combat.
+
+Create a small fidelity record before carrying evidence forward.
+
+| Relationship | Paper fixture | Real-time question |
+|---|---|---|
+| Resource cost | Exact and visible | Is the cost readable at the decision moment? |
+| Threat information | Presented before choice | Can the player recognize it in time? |
+| Execution | Declared action | Can the player perform the intended response? |
+| Outcome | Deterministic resolution | Does integration preserve the same rule? |
+
+If the real-time version also changes charge regeneration, the comparison no longer isolates timing pressure. Preserve a baseline with the original economy where possible.
+
+A failed transfer does not necessarily invalidate the paper prototype. It may expose a new risk introduced by the next fidelity level. Record which earlier claims remain supported and which need new evidence.
+
+See [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|available decisions]] and [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices|prototype scope]].

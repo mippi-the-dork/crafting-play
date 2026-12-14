@@ -161,3 +161,22 @@ Inspect P02, who wins independently despite an incorrect explanation. The partic
 - [ ] Test transfer to a new layout with the same underlying rule.
 
 The follow-up would require new observations; do not invent them to resolve the synthetic example. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|understanding tests]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to interpret the resulting evidence.
+
+## Extension: define the handling of interrupted observations
+
+Return to the invented twelve-participant comparison. Preserve every original row and its recorded outcomes. Now design a follow-up study in which a recording may end before the participant finishes the task.
+
+For a separate fictional cohort of six starts, suppose three independent completions are observed, one assisted completion is observed, one participant reaches the declared limit without completing, and one recording is interrupted before the outcome is known.
+
+| Classification | Count |
+|---|---:|
+| Independent completion | 3 |
+| Assisted completion | 1 |
+| Observed non-completion | 1 |
+| Unknown outcome | 1 |
+
+Independent completion among all starts is at least 3/6 and at most 4/6 if the missing outcome could have been independent success. Among the five known outcomes it is 3/5. Those summaries describe different quantities; none supplies the missing observation.
+
+Write a study handling rule before collecting new data. Identify whether a technical interruption permits a fresh attempt and how prior exposure will affect its classification. Keep the original attempt rather than silently replacing it with a successful retry.
+
+Do not merge this separate six-start exercise with the original twelve fictional records. Compare your proposed report against [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|missing outcomes]] and [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters|participant selection]].

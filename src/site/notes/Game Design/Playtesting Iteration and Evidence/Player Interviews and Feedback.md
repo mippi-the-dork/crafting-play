@@ -104,3 +104,24 @@ A contradiction can be a useful finding even when you cannot resolve it within t
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 - Steve Bromley, [*Interviewing players*](https://academic.oup.com/book/26677/chapter-abstract/195456659) (2018), in *Games User Research*.
 - Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman, [*User Experience in Digital Games*](https://www.intechopen.com/chapters/5728) (2008), in *Human Computer Interaction*.
+
+## Compare spontaneous feedback with prompted feedback
+
+A participant finishes a combat encounter and mentions difficulty finding the target. Later, the moderator asks about sound, camera motion and attack feedback. The participant then reports that a warning sound was difficult to distinguish.
+
+Both observations may be useful, but they arose under different conditions. The second response should not be recorded as though the participant raised the sound issue independently.
+
+Suppose four of twelve participants mention a warning problem before a specific prompt. After the prompt, five more mention it, two report no difficulty and one gives an unclear response.
+
+| Response context | Count |
+|---|---:|
+| Spontaneous report | 4 |
+| Additional prompted report | 5 |
+| No difficulty reported | 2 |
+| Unclear response | 1 |
+
+Nine participants report the problem at some point, but only four do so spontaneously. Neither count directly measures the number who actually failed to recognize the warning in play.
+
+Keep the prompt wording and its position in the session. Compare reported experience with the relevant actions, not with a preferred solution. If an interview introduces the correct rule, do not subsequently classify the participant's use of that rule as independent learning.
+
+See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|learning evidence]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|observation records]].

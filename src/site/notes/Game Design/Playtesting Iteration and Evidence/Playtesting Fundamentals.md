@@ -91,3 +91,24 @@ Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Lim
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 - Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005).
+
+## Preserve the evidence when a session needs intervention
+
+A participant is unable to leave a tutorial room. The moderator must decide whether to keep observing, provide assistance or end the task. Leaving the participant stuck indefinitely may serve no useful research purpose.
+
+Define an intervention policy before the test. A fictional study might allow a neutral restatement of the task after two minutes, a specific hint after four and an end to the attempt after six. These timings are illustrative, not a recommended universal protocol.
+
+| Outcome | What it establishes |
+|---|---|
+| Independent completion | Task completed before assistance |
+| Completion after neutral restatement | Task completed after a defined intervention |
+| Completion after specific hint | Task completed with additional information |
+| Task ended without completion | No completion observed within the allowed conditions |
+
+If eight participants complete independently, two complete after a specific hint and two reach the time limit, ten of twelve complete under the full procedure, while eight of twelve complete independently.
+
+Neither summary replaces the other. The independent result may answer the onboarding question, whereas assisted completion may help establish whether later gameplay can be evaluated.
+
+Respect participant requests to stop regardless of the planned time limit. Record technical interruptions separately and avoid treating them as failures of player ability.
+
+See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|recording assistance]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise|the practice study]].

@@ -142,3 +142,24 @@ Use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Roo
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
+
+## Define an inconclusive result before testing
+
+A team expects a revised objective marker to help players find a required exit. They plan to compare two otherwise equivalent tutorial builds. The decision is whether to keep the revised marker for the next iteration, not whether to approve the entire tutorial.
+
+A useful plan describes several possible results.
+
+| Observed pattern | Next decision |
+|---|---|
+| Players identify the exit sooner and navigate independently | Retain candidate for further testing |
+| Players identify the exit but cannot reach it | Investigate route access separately |
+| Players follow the marker without understanding the objective | Investigate transfer to an unmarked situation |
+| Technical interruptions prevent meaningful comparison | Repair the study and repeat the affected observation |
+
+Define what qualifies as identifying the exit and what counts as moderator assistance. A faster arrival time alone cannot distinguish recognition from a lucky route or prior knowledge.
+
+The final row matters. Not every study produces evidence strong enough to choose between alternatives. An inconclusive comparison should not automatically favor the current build or the proposed change.
+
+Record the decision owner, relevant constraints and conditions for another test. If the team needs to proceed despite uncertainty, label that choice as a production decision rather than a confirmed research finding.
+
+See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|transfer evidence]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes|decision records]].
