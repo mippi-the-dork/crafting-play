@@ -101,3 +101,22 @@ Run the same encounter with both layouts. Rotate the order between groups. Recor
 > Check the same collision at larger text scales, supported aspect ratios and against bright effects. Protect the underlying gameplay cue even when a notice wraps or several eligible prompts compete.
 
 Use [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]] to distinguish a meaningful prioritization decision from an avoidable presentation conflict. The archived [Xbox Accessibility Guidelines for additional cues](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) provide guidance on conveying information through more than one channel.
+
+## Evaluate whether an action-critical notice arrives in time
+
+A fictional encounter requires a player to interrupt a guardian before its charge completes. The charge lasts two seconds. The HUD can display a notice immediately, or queue it behind a noncritical objective update that occupies the notice area for another 1.2 seconds.
+
+In a simplified timing fixture, detecting and interpreting the interrupt cue takes 0.5 seconds and executing the response takes 0.4 seconds. Assume these costs occur sequentially. These are invented test values, not universal human reaction times.
+
+| Notice policy | Time remaining after cue appears | Remaining after interpretation and response |
+|---|---:|---:|
+| Immediate | 2.0 s | 1.1 s |
+| Queued | 0.8 s | -0.1 s |
+
+Under these assumptions the queued notice arrives too late to support the required response. It can still appear visually prominent and remain on screen long enough to read, yet fail its gameplay purpose.
+
+The appropriate solution may be to interrupt the optional notice, preserve the guardian's world-space cue, or dedicate a separate area to the urgent state. The choice depends on what information is competing and whether the player can act on it. Do not make every notification urgent.
+
+Test the fixture with larger text, multiple simultaneous warnings and an interrupted objective notice. A queued optional notice should remain retrievable after the immediate threat passes. If a warning is conveyed through audio or color, verify that appropriate alternative cues convey the same required fact.
+
+Evaluate response success and recognition in the actual encounter rather than treating the timing model as a measured player limit. See [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention|Cognitive Load and Attention]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|Accessibility Design and Accommodations]].

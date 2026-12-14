@@ -78,3 +78,24 @@ Test critical depletion during the obscured state, not only while the character 
 ## Further reading
 
 - Erik Fagerholt and Magnus Lorentzon, *Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games* (2009), master's thesis.
+
+## Keep equivalent presentations tied to the same gameplay fact
+
+A fictional diving game displays remaining air on an instrument attached to the character. An optional screen overlay and an audible warning communicate the same underlying air supply. The critical warning begins at twenty units or less.
+
+Suppose air decreases from twenty-five units to fifteen while the instrument is hidden by a climbing animation. The overlay becomes visible, and the character's warning plays. When the climbing animation ends, the instrument becomes visible again.
+
+| Air supply | Instrument when visible | Overlay when enabled | Critical warning state |
+|---:|---|---|---|
+| 25 | 25 | 25 | Inactive |
+| 20 | 20 | 20 | Active |
+| 15 | 15 | 15 | Active |
+| 21 after refill | 21 | 21 | Inactive |
+
+This fixture defines a shared threshold, not a requirement that all presentations use identical graphics or remain visible at all times. The sound may occur once when entering the critical state rather than repeating continuously. Its trigger and reset behavior need their own explicit contract.
+
+Changing presentation settings must not refill air, reset the warning condition or show a cached amount that conflicts with the current supply. If the optional overlay is enabled while air is already critical, it should immediately represent that state rather than waiting for another threshold crossing.
+
+Test changing the presentation during depletion, after a refill and while the instrument is obscured. Verify the same gameplay information is available through the supported alternatives without forcing a camera change or an inspection animation that prevents the intended action.
+
+The designer establishes the meaning and urgency of the underlying fact. UI, audio and accessibility specialists determine appropriate representations. Engineering establishes the shared state and update behavior. See [[Game Design/Game UX UI and Accessibility Design/HUD Design|HUD Design]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|Feedback and State Communication]].

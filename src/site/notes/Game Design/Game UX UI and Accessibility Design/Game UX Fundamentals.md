@@ -86,3 +86,25 @@ Use [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow]] 
 - Celia Hodent, *The Gamer's Brain* (2017).
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013).
 - Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman, *User Experience in Digital Games* (2008).
+
+## Separate knowing what to do from being able to do it
+
+A fictional exploration game asks the player to cross a flooded passage using an inflatable platform. The player must identify the hazard, choose an appropriate tool, deploy it and traverse the resulting platform. Each step introduces a different opportunity for failure.
+
+Observe a player who selects the correct tool and tries to deploy it, but the game rejects the action because their character is standing on an unsuitable surface. Adding another explanation of which tool crosses water would not address the observed problem.
+
+| Observation | Investigation |
+|---|---|
+| Chooses a tool that cannot cross water | Capability recognition and mental model |
+| Chooses correctly but cannot find deployment control | Interaction and input discovery |
+| Uses correct control on unsuitable ground | Placement rule and feedback |
+| Successfully deploys but cannot traverse | Traversal execution or access |
+| Crosses and cannot explain why it worked | Learning and transfer |
+
+The same incomplete objective can arise from any of these conditions. Avoid treating all failures as a tutorial problem.
+
+Design a small test with two suitable deployment locations and one unsuitable location. Let participants attempt the task without coaching. Record the selected tool, attempted placement, actual eligibility and observed response. If you provide assistance, record what it changes. Assistance that explains the correct tool is not equivalent to assistance that points out a valid placement surface.
+
+A meaningful challenge might involve choosing where to deploy a limited platform. That challenge can remain intact when the game makes valid surfaces recognizable and explains rejected placements.
+
+Use [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|Feedback and State Communication]] to specify the response and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing|Game Usability Testing]] to investigate the failure without assuming its cause.

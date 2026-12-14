@@ -118,3 +118,25 @@ When the player selects a wrong branch, verify that returning leads to the previ
 If the player equips successfully, check whether the resulting loadout is visible from the lobby. The task doesn't end at the click. It ends when the player can verify the desired ability is active and return to the intended activity.
 
 See [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
+
+## Provide multiple routes to the same underlying decision
+
+A fictional expedition game lets players equip a tool from their loadout screen. Players can also inspect a blocked mission and discover which tool is required. A shortcut from the mission requirement opens the corresponding loadout entry.
+
+The shortcut does not create a second equipment system. Both paths use the same ownership, eligibility and equip rules.
+
+| Entry path | Information to preserve |
+|---|---|
+| Loadout screen | Selected tool and previous loadout context |
+| Mission requirement | Required capability and originating mission |
+| Comparison from inventory | Compared items and previous selection |
+
+After equipping from the mission shortcut, returning should restore the mission context and refresh its eligibility. If the player instead cancels, their original loadout and mission selection remain intact.
+
+Suppose the ordinary path requires four forward navigation transitions from the mission to the tool and four transitions back. The contextual shortcut requires one transition each way. That is eight versus two navigation transitions under the stated routes. It does not establish that the shortcut is faster to discover or easier to understand.
+
+Test an owned and eligible tool, an owned but unavailable tool, and a tool the player has not acquired. The shortcut should not bypass requirements or imply that an unowned item can be equipped. If acquisition is possible, provide a meaningful next action with an appropriate return path.
+
+Use a small screen-flow prototype to verify the routes. Ensure the same tool has a consistent identity, explanation and effect regardless of entry point. Multiple paths are useful when they reflect different player intentions, not when they produce conflicting versions of the same decision.
+
+See [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation|Menu Design and Navigation]] for return behavior and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|Feedback and State Communication]] for the updated mission state.

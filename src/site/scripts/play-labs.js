@@ -648,7 +648,7 @@
 function festivalRenderer(root,id){
  const body=header(root,id),controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output"),actions=el("div",body,undefined,"cp-lab-actions"),footer=el("div",body,undefined,"cp-lab-footer");
  let s=M.festivalStart(),message="Choose an action.";
- const makeSelect=(name,values)=>{const label=el("label",controls,name,"cp-lab-control"),input=el("select",label);for(const [value,text] of values){const opt=el("option",input,text);opt.value=value;}return input;};
+ const makeSelect=(name,values)=>{const label=el("label",controls,name,"cp-lab-control"),input=el("select",label);input.setAttribute("aria-label",name);for(const [value,text] of values){const opt=el("option",input,text);opt.value=value;}return input;};
  const account=makeSelect("Account",[["0","A"],["1","B"],["2","C"]]),day=makeSelect("Entitlement day",[["1","Day 1"],["2","Day 2"]]);
  const operations=[["Record completion","complete"],["Claim reward","claim"],["Recover missing reward","recover"],["Activate faulty V2","v2"],["Restore V1","v1"],["Suspend claims","suspend"],["Resume claims","resume"],["Advance to day 2","advance"],["Close event","close"]];
  for(const [name,action] of operations)button(actions,name,()=>act(action));

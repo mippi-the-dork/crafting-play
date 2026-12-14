@@ -85,3 +85,25 @@ Use [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013).
 
 For traversal and real-time navigation, [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] connects the action to available information and resolved movement.
+
+## Separate a selected target from an accepted interaction
+
+A fictional repair tool requires the player to hold an input for two seconds to repair a machine. Two machines are within range. Machine A is selected when the hold begins, but moving the reticle causes machine B to become the most desirable target after one second.
+
+For this example, the accepted repair attempt retains A as its target. It can continue while A remains eligible and the input remains held. Selecting B for a future interaction does not transfer the existing repair progress.
+
+| Event | Expected result |
+|---|---|
+| Begin hold with A eligible | Accept attempt against A |
+| Reticle moves toward B | Retain A as active repair target |
+| A becomes ineligible | Cancel attempt and explain why |
+| Input released before completion | Cancel under the stated contract |
+| Two valid seconds completed | Repair A once |
+
+This is one possible interaction contract, not a universal rule for hold interactions. A scanning tool that intentionally sweeps across several objects would have a different contract.
+
+Show the active repair target distinctly from the prospective target. If the game cannot communicate both clearly, suppress prospective selection during the accepted attempt. The player should not see a progress indicator attached to B while the rules are still repairing A.
+
+Test eligibility loss just before completion and a replacement target becoming available during the hold. Also test an alternative input mode that starts and cancels the same repair without requiring sustained input. Its target and completion rules should remain consistent unless the design explicitly changes them.
+
+The designer specifies the commitment, interruption conditions and required feedback. Engineering determines authoritative action ordering; UX and UI establish recognizable presentation. See [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes|Input Design and Control Schemes]] and [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery|Error Prevention and Recovery]].
