@@ -52,7 +52,7 @@ In this example, new damage requests are queued. They can't alter the current hi
 
 Write a trace with two shield breaks and a triggered effect. Check that each event is emitted once, no target receives duplicate damage from one operation and the chain terminates under the intended rules.
 
-Robert Nystrom's *Game Programming Patterns* includes a chapter on Event Queue. Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] and [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|workload at scale]] when a listener can trigger more work.
+Robert Nystrom's *Game Programming Patterns* includes a chapter on [Event Queue](https://github.com/munificent/game-programming-patterns/blob/master/book/event-queue.markdown) (author's public manuscript), which discusses deferred processing and the risk that the world changes before a queued event is handled. Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] and [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|workload at scale]] when a listener can trigger more work.
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 

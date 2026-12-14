@@ -21,7 +21,7 @@ For the poison example, specify no initial tick, ticks at elapsed simulation sec
 
 A fixed timestep uses a regular simulation interval. It can help make step sizes consistent, but it doesn't guarantee determinism, meaning identical outcomes from identical initial conditions and inputs, across every machine or engine. Rendering can happen at a different rate from simulation.
 
-Glenn Fiedler's *Fix Your Timestep!* is further reading on the engineering issues of simulation step sizes. [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|rates and frame independence]] explains the designer-facing arithmetic. [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|input buffering]] and [[Game Design/Combat Design/Attack Timing and Commitment\|combat timing]] are examples where the boundaries change how play feels.
+Glenn Fiedler's [*Fix Your Timestep!*](https://gafferongames.com/post/fix_your_timestep/) is further reading on the engineering issues of simulation step sizes. [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|rates and frame independence]] explains the designer-facing arithmetic. [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|input buffering]] and [[Game Design/Combat Design/Attack Timing and Commitment\|combat timing]] are examples where the boundaries change how play feels.
 
 ## Test the final tick explicitly
 

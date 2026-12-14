@@ -21,7 +21,7 @@ Name functions and variables after what they mean, not their current visual posi
 
 Don't move everything into native code just because visual graphs look busy. And don't keep performance-sensitive or complex shared systems in script just because designers can access them. The right boundary depends on profiling, team skills, debugging needs and the stability of the interface. Engineers should own decisions about runtime architecture with informed input from technical designers.
 
-For an engine-specific historical discussion, see Epic Games' *Balancing Blueprint and C++* in the Unreal Engine documentation. The general trade-off is useful beyond Unreal. [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|reusable components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|data-driven definitions]] help you make the same choice for your feature.
+For an engine-specific historical discussion, see Epic Games' [*Balancing Blueprint and C++*](https://dev.epicgames.com/documentation/en-us/unreal-engine/balancing-blueprint-and-cplusplus?application_version=4.27) in the Unreal Engine 4.27 documentation. For modern UE5 guidance, see [Coding in Unreal Engine: Blueprint vs. C++](https://dev.epicgames.com/documentation/unreal-engine/coding-in-unreal-engine-blueprint-vs-cplusplus). The general trade-off is useful beyond Unreal. [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|reusable components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|data-driven definitions]] help you make the same choice for your feature.
 
 ## Make a graph readable by making its responsibilities clear
 
@@ -41,7 +41,7 @@ flowchart TD
 
 The graph is a conceptual flow, not an engine-specific Blueprint. Use functions for repeated decisions with clear inputs and outputs. Keep temporary experimental wiring isolated. When a task needs more complex shared runtime behavior, discuss the boundary with engineering instead of assuming a bigger graph is the only solution.
 
-Epic's Blueprint Best Practices documentation is relevant for Unreal projects. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|Debugging Gameplay Behavior]].
+Epic's [Blueprint Best Practices](https://dev.epicgames.com/documentation/unreal-engine/blueprint-best-practices-in-unreal-engine?lang=en-US) documentation is relevant for Unreal projects. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|Debugging Gameplay Behavior]].
 
 ## Keep delayed actions tied to their original request
 

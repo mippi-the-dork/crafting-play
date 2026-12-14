@@ -178,3 +178,5 @@ Specify the difference between the outcome of an operation and the current eligi
 A crossing request must still be validated against the appropriate current state. A receipt can instead use the recorded repair outcome. If the bridge can be repaired more than once, distinguish the identity of the bridge from the identity of each operation.
 
 Test repair, destruction and delayed receipt in that order. Repeat the receipt and inspect material expenditure. This fixture establishes the behavioral guarantee, not a transport protocol. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|message ordering]].
+
+For an engineering example of retry safety, Microsoft's [Retry pattern](https://learn.microsoft.com/azure/architecture/patterns/retry) discusses operations that may have succeeded even when their response was lost, and the importance of idempotency. It concerns remote services; the gameplay examples above specify their own acceptance and cancellation rules.

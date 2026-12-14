@@ -55,7 +55,7 @@ Consider this fictional policy: check immunity, then resolve shields, then commi
 
 Expose supported combinations and reject unsupported ones before content is placed across dozens of levels. The damage owner should coordinate those rules rather than having each component independently subtract health.
 
-Robert Nystrom's *Game Programming Patterns*, particularly the Component chapter, is useful background on separating responsibilities across reusable objects.
+Robert Nystrom's *Game Programming Patterns*, particularly the [Component chapter](https://github.com/munificent/game-programming-patterns/blob/master/book/component.markdown) (author's public manuscript), is useful background on separating responsibilities across reusable objects.
 
 See [[Game Design/Combat Design/Damage Health and Survivability\|damage rules]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|authoring validation]].
 

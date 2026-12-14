@@ -136,3 +136,5 @@ save-consistency
 Choose a write policy, then interrupt between writes. With the atomic snapshot policy the old committed state remains visible until both facts commit. Key first exposes a missing key and closed gate; gate first exposes an open gate and unspent key. Before and after the operation all three policies yield valid snapshots in this model.
 
 Predict the restored facts before selecting each boundary. The nine combinations illustrate the consistency contract, not the mechanics of a filesystem, database transaction or crash recovery. Use the compound operation table above if the tool is unavailable.
+
+For an implementation-specific example of atomicity, SQLite's [Atomic Commit](https://www.sqlite.org/atomiccommit.html) documentation explains how a database transaction can present a single committed result despite multiple physical writes. The article describes rollback-journal mode and its assumptions. It is not a recommendation to use SQLite for game saves; the gate exercise defines a consistency requirement independent of storage technology.

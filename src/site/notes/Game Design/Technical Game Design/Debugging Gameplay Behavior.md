@@ -120,3 +120,5 @@ Record the smallest sequence that produces the fault, including the starting sta
 The final total alone is insufficient: two hits during A and none during B could produce the same number. Capture the activation identity with each hit.
 
 Keep the original level reproduction and a reduced fixture. The reduced fixture makes the rule easier to inspect; the original guards against losing a necessary interaction during simplification. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]].
+
+Epic's [Blueprint Debugging Example](https://dev.epicgames.com/documentation/unreal-engine/blueprint-debugging-example-in-unreal-engine) demonstrates inspecting execution during editor play sessions. This is an engine-specific tool example; a breakpoint alone does not establish the first incorrect gameplay fact or reproduce a timing-sensitive fault.

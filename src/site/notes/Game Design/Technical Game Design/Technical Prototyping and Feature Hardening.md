@@ -107,3 +107,5 @@ Record the supported contract and the proposed extension separately. Test a stat
 A useful handoff records the intended player outcome if teleportation fails, including whether a charge is spent and whether the original position remains safe. Do not advertise arbitrary destination support because one moving target happened to work.
 
 Keep the original stationary fixture as a regression. The decision to broaden the contract belongs to the feature's owners, informed by content demand and implementation cost. See [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns|reusable components]].
+
+For an implementation example of repeatable testing, Epic's [Automation Test Framework](https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine) describes automated unit, feature and content stress tests. These complement rather than replace the reference play experience and integrated encounter checks described above.

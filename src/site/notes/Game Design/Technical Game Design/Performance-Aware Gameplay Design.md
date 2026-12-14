@@ -111,3 +111,5 @@ Assume a 60-tick-per-second simulation and evenly staggered groups across each 1
 These are counts of work, not measured milliseconds. Staggering can change the relative time at which nearby sensors observe the same event, so the designer must decide whether those observations need a shared snapshot.
 
 Use a representative encounter with a simultaneous activation, not just an idle room. Ask engineering to profile the actual processing path and distinguish scheduling improvements from changes to the gameplay rule. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|timing boundaries]].
+
+For Unreal projects, Epic's [Introduction to Performance Profiling and Configuration](https://dev.epicgames.com/documentation/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine) introduces profiling tools and their limitations. The sensor counts above are illustrative workload estimates; use captured execution measurements to evaluate actual costs.

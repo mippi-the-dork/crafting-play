@@ -130,3 +130,19 @@ All 22 chapter sources inventoried for external reference-bearing lines. Eight c
 | The Level Design Book, Circulation | https://book.leveldesignbook.com/process/layout/flow/circulation | Public text supports connectivity and circulation types. |
 
 12 newly linked citation occurrences. Original fictional exercises remain clearly separate from cited examples. Full recording/chapter review not claimed; retain Pending where full source review is required by maturity policy.
+
+## Technical Game Design, pass 181
+
+Inventoried all 13 chapters. Four initially contained five named external attributions, none linked. Linked those five, added a current UE5 companion to the explicitly historical UE4.27 Blueprint reference and five scoped implementation examples in previously uncited chapters. Nine chapters changed; four retain original instructional material without forced citations. Eleven distinct destinations. Nystrom's own public manuscript repository was used because direct book chapter pages could not be opened by the review tool. Fiedler, Epic Blueprint guides, SQLite and Microsoft Retry documentation were inspected in public HTML; Epic profiling, debugging and automation examples and Nystrom manuscript destinations were checked against indexed primary-source excerpts. Full source-claim audit, engine implementation testing and presentation approval remain pending. Original fictional examples are not attributed to these external sources.
+
+- https://github.com/munificent/game-programming-patterns/blob/master/book/event-queue.markdown
+- https://github.com/munificent/game-programming-patterns/blob/master/book/component.markdown
+- https://gafferongames.com/post/fix_your_timestep/
+- https://dev.epicgames.com/documentation/en-us/unreal-engine/balancing-blueprint-and-cplusplus?application_version=4.27
+- https://dev.epicgames.com/documentation/unreal-engine/coding-in-unreal-engine-blueprint-vs-cplusplus
+- https://dev.epicgames.com/documentation/unreal-engine/blueprint-best-practices-in-unreal-engine?lang=en-US
+- https://learn.microsoft.com/azure/architecture/patterns/retry
+- https://www.sqlite.org/atomiccommit.html
+- https://dev.epicgames.com/documentation/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine
+- https://dev.epicgames.com/documentation/unreal-engine/blueprint-debugging-example-in-unreal-engine
+- https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
