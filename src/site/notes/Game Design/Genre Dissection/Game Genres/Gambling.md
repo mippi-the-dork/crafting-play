@@ -20,7 +20,7 @@ This page examines these mechanics as game design references, not ways to gamble
 | Exit | Can the player stop without pressure or punishment? |
 | Audience | Are age, accessibility, protection and appropriate disclosures considered? |
 
-Build a prototype using fictional, non-purchasable points with no cash-out or real-world prize value. Let players inspect the rules, leave freely and understand every result. Real-money products require specialist compliance and safeguarding review. The US Federal Trade Commission's *Video Game Loot Box Workshop Staff Perspective* (2020) discusses concerns about spending pressure and unclear costs. See [[Game Design/Theory/Game Theory\|Game Theory]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
+Build a prototype using fictional, non-purchasable points with no cash-out or real-world prize value. Let players inspect the rules, leave freely and understand every result. Real-money products require specialist compliance and safeguarding review. The US Federal Trade Commission's [*Staff Perspective Paper on Loot Box Workshop*](https://www.ftc.gov/reports/staff-perspective-paper-loot-box-workshop) (2020) discusses concerns about spending pressure and unclear costs. See [[Game Design/Theory/Game Theory\|Game Theory]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 **Games and related examples to study**
 

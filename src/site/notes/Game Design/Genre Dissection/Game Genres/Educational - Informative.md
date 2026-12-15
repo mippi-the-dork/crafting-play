@@ -211,7 +211,7 @@ Work with qualified subject experts and make the limits of the experience clear.
 
 Advergames are games created to promote a brand, product or campaign. Advertising is their purpose, not their genre. A game can be entertaining while also containing a commercial message.
 
-Make sponsorship and the advertising purpose clear, particularly for young audiences. Avoid hiding purchases, making commercial choices mandatory for progress or presenting promotions as educational facts. Review privacy, consent and applicable rules with qualified specialists. The Federal Trade Commission's guidance on advertising to children provides a starting point for consumer protection review.
+Make sponsorship and the advertising purpose clear, particularly for young audiences. Avoid hiding purchases, making commercial choices mandatory for progress or presenting promotions as educational facts. Review privacy, consent and applicable rules with qualified specialists. The Federal Trade Commission's [2023 staff recommendations concerning blurred advertising and children](https://www.ftc.gov/news-events/news/press-releases/2023/09/ftc-staff-paper-details-potential-harms-kids-blurred-advertising-recommends-marketers-steer-clear) provide a starting point for consumer protection review, not a complete compliance checklist.
 
 **Games and related examples to study**
 
@@ -223,11 +223,11 @@ Make sponsorship and the advertising purpose clear, particularly for young audie
 
 ## Test conceptual change separately from game progress
 
-Gauthier and Jenkinson compared a molecular biology serious game with a similar interactive simulation in a randomized trial. Their 2018 analysis found different patterns of exploration and productive negative experiences. Their result is specific to the activity and controlled study conditions. It doesn't establish that every game mechanic improves learning.
+Gauthier and Jenkinson compared a molecular biology serious game with a similar interactive simulation in a randomized trial. Their 2018 analysis reported that the game version enhanced productive negative experiences and limited exploratory interactions relative to the comparison simulation. Their result is specific to the activity and controlled study conditions. It doesn't establish that every game mechanic improves learning.
 
 For an educational game, test the intended subject knowledge independently of the score. If the lesson is a capacity constraint, give learners an unfamiliar allocation problem where the correct reasoning is needed, not another picture of the same room. A subject expert can help judge whether the new task measures the desired knowledge. See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] and [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]].
 
-Reference: Gauthier, Andrea and Jodie Jenkinson. *Designing productively negative experiences with serious game mechanics: Qualitative analysis of game-play and game design in a randomized trial*. Computers & Education, 127, 2018.
+Reference: Gauthier, Andrea and Jodie Jenkinson. [*Designing productively negative experiences with serious game mechanics: Qualitative analysis of game-play and game design in a randomized trial*](https://doi.org/10.1016/j.compedu.2018.08.017). Computers & Education, 127, 2018.
 
 
 ## Verify transfer without repeating the teaching example

@@ -111,7 +111,7 @@ Write questions with clear, verifiable answers. Consider alternate spellings and
 
 **Trivia Crack (2013)**: Categories and short questions illustrate a compact competitive quiz structure.
 
-**The Jackbox Party Pack (series)**: Various titles mix trivia with humorous prompts, deception or audience interaction. Specify the minigame under study.
+**The Jackbox Party Pack (series)**: Various titles mix trivia with humorous prompts, deception or audience interaction. Specify the minigame under study. The [official joining instructions](https://www.jackboxgames.com/how-to-play) and [player-count reference](https://support.jackboxgames.com/hc/en-us/articles/15794756085015-How-many-players-can-join-each-game) distinguish joining a lobby from game-specific participation limits and audience support. These are living service references.
 
 # Mini-games Compilation
 

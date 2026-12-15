@@ -26,7 +26,7 @@ Further reading: Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fu
 
 **Games and related examples to study**
 
-**Pandemic (2008)**: Cooperative roles and escalating infection create shared priorities on a map.
+**Pandemic (2008)**: Cooperative roles and escalating infection create shared priorities on a map. [Z-Man Games' official Pandemic page](https://www.zmangames.com/game/pandemic/) provides the current product description and links to its rulebook and variants; check the relevant edition before comparing exact rules.
 
 **Ticket to Ride (2004 tabletop release)**: Route goals and card collection connect private objectives with competition for shared routes.
 

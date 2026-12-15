@@ -28,7 +28,7 @@ Build a small system with one intervention and one automated process. Compare ac
 
 **AdVenture Capitalist (2014 original launch)**: Automated businesses and reinvestment illustrate an incremental economy with periods of low input.
 
-**Rusty's Retirement (2024)**: A small desktop farming experience combines automation and optional intervention rather than demanding continuous attention.
+**Rusty's Retirement (2024)**: A small desktop farming experience combines automation and optional intervention rather than demanding continuous attention. The [developer-published description](https://store.steampowered.com/app/2666510/Rustys_Retirement/) explicitly describes its desktop idle-farming format. This documents intended use, not evidence of reduced stress or improved productivity.
 
 ## Design a return that does not demand constant attention
 

@@ -201,7 +201,7 @@ Define the measurable gesture and acceptable variation in its performance. Test 
 
 **Elite Beat Agents (2006)**: Touch targets, traces and timing rings adapt musical cues to stylus actions.
 
-**Beat Saber (2018)**: Beat Saber uses directional cuts and tracked motion.
+**Beat Saber (2018)**: Beat Saber uses directional cuts and tracked motion. Its [official beatmap terminology](https://beatsaber.com/documentation/terminology/index.html) documents directional blocks, map types and song offsets. Use it to distinguish chart structure from device tracking and scoring.
 
 **Lanota (2016)**: Notes around a changing circular field make spatial reading and gesture timing central.
 

@@ -150,7 +150,7 @@ Decide which simulated changes must be consistent across clients and which are l
 
 **TruckersMP (2014, multiplayer modification for Euro Truck Simulator 2 and American Truck Simulator)**: Shared roads and community driving rules provide an adjacent large-scale transport simulation.
 
-**Foxhole (2017 early access, 2022 full release)**: Persistent wars, logistics, construction and player-run supply link individual work with shared strategic outcomes.
+**Foxhole (2017 early access, 2022 full release)**: Persistent wars, logistics, construction and player-run supply link individual work with shared strategic outcomes. The [developer-published game description](https://store.steampowered.com/app/505460/Foxhole/) and [official FAQ](https://www.foxholegame.com/faq) describe the persistent war and player roles. These living sources do not establish the exact mechanics of the early-access build.
 
 # MMOTCG
 
