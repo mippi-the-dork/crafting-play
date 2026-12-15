@@ -112,3 +112,24 @@ Build the smallest room where these relationships can be experienced. First esta
 Use [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State|rules and state]] to describe the actual consequences, [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|trade-offs]] to inspect the alternatives and [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence|systemic composition]] to test their interactions.
 
 The objective isn't to maximize the number of possible interactions. It's to create situations where a player has a reason to consider the interactions available to them.
+
+## Trace the consequence across the boundaries of a feature
+
+A designer introduces a dash that spends stamina to cross a gap. In a movement test room, the action works exactly as intended. In a combat encounter, the same dash consumes the resource needed to dodge the next attack. In an exploration route, a checkpoint restores stamina so frequently that its cost rarely matters.
+
+The mechanic hasn't changed between these situations. The surrounding rules have changed its practical value.
+
+| Test context | Question |
+|---|---|
+| Isolated action | Does the dash obey its timing, movement and cost contract? |
+| Traversal route | Does its range create or bypass intended routes? |
+| Combat encounter | What other actions compete for the same stamina? |
+| Recovery checkpoint | Does recovery erase the intended commitment? |
+
+Start with the action contract, then follow its dependencies outward. Identify which system owns the resource, which situations consume it and when the player receives another opportunity to recover. A feature that passes its isolated tests may still undermine another feature's purpose.
+
+This is also a useful way to decide who needs to participate in a design review. Movement design can establish the dash behavior, but encounter design must help establish the spaces in which it matters. Systems design should establish the shared resource policy. Engineering and QA need to understand the resulting integration contract.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic specifications]] to establish the local rules and [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise|Signal Station]] to practice tracing resource consequences before introducing spatial complexity.
+
+A useful review asks not only whether the new mechanic works, but which existing decisions become easier, harder or unnecessary because it exists.

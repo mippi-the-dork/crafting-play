@@ -180,3 +180,27 @@ Start with eight units in A and two in B. B can hold five. Request a transfer of
 Specify invariants alongside the policy. Test zero quantity, insufficient stock, insufficient capacity and a repeated request. A conservation check catches duplication even when the UI looks correct; it cannot tell you whether partial transfer is desirable.
 
 See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource accounting]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].
+
+## Specify which outcomes a rule change is allowed to affect
+
+A designer reduces the duration of an interaction from two seconds to one. The intended improvement is faster interaction with a supply terminal. But the terminal also participates in a shared resource transaction, an interruption rule and a tutorial objective.
+
+A small tuning request needs to identify which behavior is meant to change and which behavior must remain stable.
+
+| Contract element | Expected after change |
+|---|---|
+| Time until completion | One second instead of two |
+| Resource grant | Same amount, once per accepted completion |
+| Interruption | Existing cancellation policy retained |
+| Tutorial progress | Same qualifying completion event |
+| Presentation | Feedback synchronized to the new duration |
+
+Now consider a player interrupted at 1.5 seconds. Under the original duration the interaction would still be underway. Under the revised duration it has already completed. This is an intended consequence of the timing change, not necessarily a regression.
+
+Write assertions relative to the new completion boundary rather than copying every old result unchanged. Test just before completion, at completion and just afterward. If interruption and completion can occur at the same simulation step, define which takes precedence.
+
+The designer owns the intended behavioral difference and its impact on the player. Engineering determines how that contract is implemented. QA and design establish which neighboring features need regression coverage.
+
+Keep a short change record containing the old contract, new contract, preserved invariants and intentionally changed outcomes. This helps distinguish a defect from a legitimate consequence of the revision.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics|mechanic tuning]] for complementary methods.

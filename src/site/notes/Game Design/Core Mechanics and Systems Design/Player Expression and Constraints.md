@@ -94,3 +94,26 @@ Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|agenc
 - Jerrett, Adam, Peter Howell and Neil Dansey. [*Creating Meaningful Games through Values-Driven Design Principles*](https://doi.org/10.26503/dl.v2020i1.1158). DiGRA, 2020, Consolidated Design Principles.
 - [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]]
 - [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]]
+
+## Recognize the player's priorities without prescribing their value
+
+Harbor Relay allows the player to protect a workshop, open a shelter or guide an incoming crew. Its departure scene is shared, but the optional task outcomes differ. If the game shows only that the ferry departed, much of the player's chosen expression is lost from the presented result.
+
+A consequence can be acknowledged without turning it into a score.
+
+| Completed optional work | Possible observable evidence |
+|---|---|
+| Pump | Workshop equipment remains dry |
+| Shelter | Waiting residents move under cover |
+| Beacon | Incoming crew receives a visible guide |
+| None | Ferry departs; optional work remains incomplete |
+
+Keep these consequences consistent with the original deterministic rules. Don't claim the beacon guarantees another rescue or that the shelter guarantees everyone's safety if those outcomes have not been defined.
+
+Compare a shared departure scene with a shared scene that reflects the completed work through environmental state and dialogue. The underlying task budget and ending conditions remain identical. Ask players whether the result reflects what they were trying to accomplish.
+
+An additional distinction matters in repeated play. If the game rewards all optional work through one shared progression currency, the player may optimize that currency instead of pursuing the priorities the original exercise was meant to support. That may be appropriate for the game, but it's a different incentive structure.
+
+Test a version without the aggregate reward before adding one. Record intended priorities, selected tasks, actual effects and the player's interpretation. A player can make the same choice for several reasons, so don't assign a personality or real-world value judgment from the outcome alone.
+
+See [[Game Design/Narrative and Quest Design/Consequences Without Branching|consequences without branching]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|agency testing]] for practical methods of recognizing and evaluating the result.

@@ -178,3 +178,26 @@ For a designer-facing audio handoff and cue timing example, see [[Game Design/Ga
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
 
 [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation and smoothing]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|frame independence]] support consistent motion and feedback, but they still need playtesting.
+
+## Separate responsiveness from commitment at the boundary between actions
+
+An attack has a recovery period because choosing when to attack is meant to matter. A player presses dodge before recovery ends. Delaying the dodge until it is eligible may preserve the intended commitment, but ignoring the input entirely may make the controls feel unreliable.
+
+Consider a fictional action that becomes eligible at 400 ms, with an input buffer lasting 100 ms. The buffer retains a request through its inclusive expiry boundary. Assume no other eligibility restrictions.
+
+| Dodge input time | Buffer expiry | Expected outcome |
+|---:|---:|---|
+| 280 ms | 380 ms | Expires before eligibility |
+| 300 ms | 400 ms | Accepted at 400 ms |
+| 350 ms | 450 ms | Accepted at 400 ms |
+| 410 ms | 510 ms | Accepted immediately at 410 ms |
+
+This is a simulation-time example, not a recommended universal buffer duration. A real implementation also needs to establish how input sampling, simultaneous events, held inputs and interruptions affect eligibility.
+
+Compare a buffered version with an unbuffered version while keeping attack recovery and dodge movement unchanged. Record whether the player requested a dodge, whether it was retained and when it was accepted. Ask whether players can deliberately perform the transition when they intend to.
+
+A longer buffer may help someone anticipate an opening, but it can also execute an action the player no longer wants. Establish whether new input replaces a pending request, whether cancellation is available and which transitions clear pending intent.
+
+The goal is not to remove all commitment. It's to distinguish the cost of choosing an action from the cost of communicating that choice to the game.
+
+Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise|Signal Bench]] for controlled timing experiments and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic contracts]] to document the boundary policy.

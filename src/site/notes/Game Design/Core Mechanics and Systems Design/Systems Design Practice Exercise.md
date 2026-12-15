@@ -153,3 +153,29 @@ Ask which behavior each scoring rule encourages before running a player test. A 
 - [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|Core Gameplay Loops and Progression]]
 - [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|Resource Flows and Feedback Loops]]
 - [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]]
+
+## Variant: price recovery without changing the initial objective
+
+Start a separate run of Signal Station using the original rules, including the six-energy maximum, five starting time and six-salvage exit requirement. Change only the energy restored by Recharge. It remains a one-use action costing one time.
+
+Before enumerating the routes, predict whether the recharge will create a new winning route, improve an existing route's ending reserves or have no useful effect.
+
+| Energy restored | Winning ordered sequences |
+|---:|---:|
+| 0 | 10 |
+| 1 | 10 |
+| 2 (original) | 10 |
+| 3 | 10 |
+
+The set of winning sequences remains the same in these configurations. The original B and C combination can already pay for Exit without recharging. Recharge can improve its reserves, but it cannot make A and C with Recharge fit into the available time. Collecting all three caches still leaves no time for Exit.
+
+Compare B, C, Recharge, Exit under each recovery value. It finishes with zero, one, two or three energy respectively and zero time, with seven salvage. If Recharge is used first, its benefit is lost because the suit starts full.
+
+Now change the energy cost of B to four while retaining the other original rules. Predict how many winning sequences remain for each recharge amount. Check the result against the actual action eligibility rules, not just the total cost of the planned route. A recharge taken too early can be wasted.
+
+> [!EXAMPLE]- Check the second experiment
+> With zero recovery, only the two A/C orders win. With recovery of one, two or three, four permutations of B, C and Recharge also win: B-Recharge-C, C-Recharge-B, B-C-Recharge and C-B-Recharge, each followed by Exit. The two recharge-first permutations fail because recovery is wasted at full capacity. The totals are therefore 2, 6, 6 and 6.
+
+This experiment distinguishes a change to ending resources from a change to the feasible route set. If the intended experience is reconsidering a plan under pressure, count the available continuations as well as the final score.
+
+Use [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops|resource flows]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics|tuning]] to explain why increasing recovery alone can have little effect when time is the binding constraint.

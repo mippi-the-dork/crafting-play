@@ -98,3 +98,27 @@ For changing the functional demands while retaining intended decisions, see [[Ga
 
 - Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://gala.gre.ac.uk/id/eprint/36658/). CHI PLAY, 2015, Discussion and Future Work.
 - Mekler, Elisa, Stefan Rank, Sharon Steinemann, Max Birk and Ioanna Iacovides. [*Designing for Emotional Complexity in Games: The Interplay of Positive and Negative Affect*](https://eprints.whiterose.ac.uk/id/eprint/130555/). CHI PLAY workshop paper, 2016.
+
+## Test the information boundary of a difficult decision
+
+Return to Last Ferry. The operator's ability to guide a later rescue crew may affect the player's judgment, but it only becomes a usable consideration if the player knows about it before committing.
+
+Compare three fictional presentations of the same boarding decision.
+
+| Condition | Information available |
+|---|---|
+| Before choice | Operator explains their role before boarding |
+| After choice | Role is revealed after departure is committed |
+| Unclear | Role is mentioned but its relevance is ambiguous |
+
+Hold the two valid boarding pairs, shelter, boarding capacity and execution requirements constant. The difference is the timing and clarity of one piece of information.
+
+In the first condition the player can deliberately consider the operator's role. In the second, the revelation may change how they interpret the consequence, but it cannot inform the earlier decision. In the third, investigate what the player actually understood instead of assuming the information was communicated successfully.
+
+This is not a recommendation to remove uncertainty. A design may deliberately ask the player to decide without knowing everything. Distinguish uncertainty that belongs to the situation from missing communication that prevents the player from understanding the available choice.
+
+Record the intended boarding pair, the facts the player recalls before committing, and their interpretation after the outcome. Don't use the selected pair as a proxy for compassion, moral reasoning or emotional intensity.
+
+For a separate test, hold information constant and vary the boarding interaction's execution demand. Mixing both changes in one comparison makes it harder to explain why players respond differently.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|understanding tests]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] to distinguish these questions.
