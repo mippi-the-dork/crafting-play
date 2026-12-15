@@ -5516,6 +5516,84 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Racing.md",
+      "sha256": "23a778293cbb5308d8d9d950b0b1ebe2584a7e45279413ff60491aab844ef3d0",
+      "url": "/game-design/genre-dissection/game-genres/racing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Sports.md",
+      "sha256": "e98cfd08d3a89ac24565c16403b0d2aed076d6341866574c7538030701e4b5e3",
+      "url": "/game-design/genre-dissection/game-genres/sports/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Strategy.md",
+      "sha256": "0d4986d4426ef701ecf8e5ede528c33d34346f0fa4ea13145f2df575ab254c94",
+      "url": "/game-design/genre-dissection/game-genres/strategy/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Role-playing.md",
+      "sha256": "a1800242d7cc1c312666e2d3c339f4c414575f5e2e0ce5263208c026459ff956",
+      "url": "/game-design/genre-dissection/game-genres/role-playing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Simulation.md",
+      "sha256": "0395305aa32844428081145af535f72becc0c7825998e7867fdf4f05127f5f2d",
+      "url": "/game-design/genre-dissection/game-genres/simulation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Sandbox - Open World.md",
+      "sha256": "69283e6372b619c08673f79f90c2b3f9015b58baa13fd86f6b3ae341664d909d",
+      "url": "/game-design/genre-dissection/game-genres/sandbox-open-world/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
