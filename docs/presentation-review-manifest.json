@@ -4788,6 +4788,71 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/MDA Framework/MDA Framework.md",
+      "sha256": "a380cc04da9d9b6c80f13bdee7c50a9de62b15eedf68144071793b2e4528c195",
+      "url": "/game-design/frameworks-and-models/mda-framework/mda-framework/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/AGE Framework/AGE framework.md",
+      "sha256": "b3fd2048e09e8991049ab7d619139ff74ef2f2fd24bf1e1d07d1900a081dd89a",
+      "url": "/game-design/frameworks-and-models/age-framework/age-framework/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/RMDA Framework/RMDA Framework.md",
+      "sha256": "3df0180e8e58830d8b63b1eb93603f98a012f93d02a88ff3ee662b33b49e2a3b",
+      "url": "/game-design/frameworks-and-models/rmda-framework/rmda-framework/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/DDE Model/DDE Model.md",
+      "sha256": "9ded8d574c07e0b3530ffbf65082aa25037d349b28412414517e3f26874f4286",
+      "url": "/game-design/frameworks-and-models/dde-model/dde-model/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model.md",
+      "sha256": "143abc6eba18d9a8319f275041868b530d9ecd1d75cf9b2df5d9ca7c12fed676",
+      "url": "/game-design/frameworks-and-models/elemental-tetrad-model/elemental-tetrad-model/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

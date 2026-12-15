@@ -10660,5 +10660,150 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Comprehensive applied workflow, but full taxonomy boundary and supporting article reconciliation pending."
     }
+  },
+  "Game Design/Frameworks & Models/MDA Framework/MDA Framework.md": {
+    "sha256": "a380cc04da9d9b6c80f13bdee7c50a9de62b15eedf68144071793b2e4528c195",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Original three layers distinguished from Crafting Play extensions; sampled rules, dynamics and aesthetics consistent; full original source review pending.",
+      "depth": "Mechanics, dynamics, experience, iteration, genre applications and contextual interactions.",
+      "application": "Dodge diagnosis, six-turn guard exercise, weapon comparison and rule-change record.",
+      "examples": "Floodline Rescue, guard and weapon examples distinguish arithmetic from predicted behavior.",
+      "verification": "Selected rescue margins, six-turn guard totals, damage rates, hits, defeat times and nominal interruption fractions independently reproduced; no player validation.",
+      "readability": "Sampled definitions, headings, comparative sections and practical examples reviewed; complete line edit and rendered review pending.",
+      "integration": "All 40 qualified wiki occurrences resolve to existing source paths; all 5 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Large chapter with further full example and genre-claim review required."
+    }
+  },
+  "Game Design/Frameworks & Models/AGE Framework/AGE framework.md": {
+    "sha256": "b3fd2048e09e8991049ab7d619139ff74ef2f2fd24bf1e1d07d1900a081dd89a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Actions, gameplay and experience distinguished from rules and goals as links; original formal grammar claims await full publication review.",
+      "depth": "Layer-specific analysis, mastery, onboarding, diagnostic workflows and comparative integrations.",
+      "application": "Action sequence trace, carrying variant and greybox review.",
+      "examples": "Shared rescue and hypothetical carrying variant explicitly separated.",
+      "verification": "Selected route margins and carrying overhead reproduced; actual action sequence and movement implementation not tested.",
+      "readability": "Sampled definitions, headings, comparative sections and practical examples reviewed; complete line edit and rendered review pending.",
+      "integration": "All 23 qualified wiki occurrences resolve to existing source paths; all 2 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Core applied scope covered, but complete formal grammar and industry examples remain to reconcile."
+    }
+  },
+  "Game Design/Frameworks & Models/RMDA Framework/RMDA Framework.md": {
+    "sha256": "3df0180e8e58830d8b63b1eb93603f98a012f93d02a88ff3ee662b33b49e2a3b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Entity data and operations distinguished; implied/core/extra mechanics and simple/complex dynamics are proposal-specific; full ontology review pending.",
+      "depth": "Published taxonomy, creative alternatives, experience goals and production vocabulary.",
+      "application": "Feature classification, loot economy and shared rescue specification.",
+      "examples": "Lift example distinguishes data, responsibility, runtime behavior and desired emotion.",
+      "verification": "Conceptual trace checked against sampled chapter definitions; empirical handoff and full original-paper comparison pending.",
+      "readability": "Sampled definitions, headings, comparative sections and practical examples reviewed; complete line edit and rendered review pending.",
+      "integration": "All 20 qualified wiki occurrences resolve to existing source paths; all 3 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Published categories and practical applications covered; exhaustive ontology and cross-framework claim review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DDE Model/DDE Model.md": {
+    "sha256": "9ded8d574c07e0b3530ffbf65082aa25037d349b28412414517e3f26874f4286",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Design, Dynamics and Experience distinguished; blueprint, mechanics and interface treated as authored design categories rather than departments; full chapter verification pending.",
+      "depth": "Authored contributions, experience over time, adaptation, accessibility and collaboration.",
+      "application": "Gate diagnosis, whole-sequence recording and first-versus-later-use comparisons.",
+      "examples": "Rescue example distinguishes later resource availability from communication before choice.",
+      "verification": "Selected shared rescue rules agree with hub; actual sequence review and source-claim verification pending.",
+      "readability": "Sampled definitions, headings, comparative sections and practical examples reviewed; complete line edit and rendered review pending.",
+      "integration": "All 19 qualified wiki occurrences resolve to existing source paths; all 3 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied extensions are labeled; full original chapter and long-form examples remain to verify."
+    }
+  },
+  "Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model.md": {
+    "sha256": "143abc6eba18d9a8319f275041868b530d9ecd1d75cf9b2df5d9ca7c12fed676",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Four interdependent elements and sensory meaning of aesthetics distinguished from MDA; primary book and industry details require further verification.",
+      "depth": "Six pairwise relationships, dependencies, alignment, greybox audit and cross-framework applications.",
+      "application": "Bridge discrepancy review, interdependent feature specification and vertical slice review.",
+      "examples": "Separates danger-looking route from impassability and avoids assuming reward fixes presentation.",
+      "verification": "Six unique pair relationships and baseline route rules checked; representative cross-discipline prototype and industry examples not independently verified.",
+      "readability": "Sampled definitions, headings, comparative sections and practical examples reviewed; complete line edit and rendered review pending.",
+      "integration": "All 27 qualified wiki occurrences resolve to existing source paths; all 2 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Further case studies planned; full source and example coverage pending."
+    }
   }
 }
