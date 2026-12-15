@@ -29,7 +29,7 @@ Start with [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fu
 
 [[Game Design/Technical Game Design/Technical Game Design\|technical game design]] establishes behavior and integration contracts. [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|procedural authoring tools]] covers generation-specific controls. [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design\|game UX]] applies to the authoring experience too. [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|mathematics]] provides ways to inspect the numbers flowing through a tool.
 
-For further reading, Katharine Neil's *Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough* (GDC 2017) discusses tool selection and design workflow. Epic Games' *Data Driven Gameplay Elements* documentation describes one engine's support for authored data and curves.
+For further reading, Katharine Neil's [*Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough*](https://www.gdcvault.com/play/1023975/Game-Design-Tools-For-When) (GDC 2017) discusses tool selection and design workflow. Epic Games' [*Data Driven Gameplay Elements*](https://dev.epicgames.com/documentation/unreal-engine/data-driven-gameplay-elements-in-unreal-engine) documentation describes one engine's support for authored data and curves.
 
 For tools that support recurring live content, see [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]].
 

@@ -69,7 +69,7 @@ Capture a short history around the hit with the attack instance ID, simulation t
 
 Use a small bounded history rather than retaining every query forever. Allow selection by actor, attack or timestamp. Include an explicit legend and text labels so the result isn't encoded solely in red and green.
 
-Unreal Engine's *Using the Gameplay Debugger* documentation shows how teams can expose gameplay data in a development view. The same approach works in a smaller custom test tool.
+Epic Games' [*Using the Gameplay Debugger*](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-gameplay-debugger-in-unreal-engine) documentation illustrates runtime inspection and custom diagnostic data. Some of its code examples use older engine interfaces; consult the API documentation for your engine version before implementing them. The same principle works in a smaller custom test tool.
 
 See [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|first divergence]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|simulation timing]] to establish which state to capture.
 

@@ -167,3 +167,15 @@ Inventoried all 16 chapters. Existing publication links and 7 previously unlinke
 ## Playtesting Iteration and Evidence, pass 199
 
 Inventoried all 16 chapters. Two inline attributions linked to verified original publication landing pages: Takatalo et al., User Experience in Digital Games (IntechOpen, 2008), and Jonathan Frome, Eight Ways Videogames Generate Emotion (DiGRA, 2007). Clarified Houde and Hill's prototype dimensions using the original publication terminology (role, look and feel, implementation); ScienceDirect chapter record confirms authors/title/year. Oxford Academic's Games User Research table of contents confirms editors and the five cited chapter titles/authors (Bromley, Sangin, Knoll, Mirza-Babaei, Drachen and Connor). Microsoft Learn confirms both accessibility guidance titles; Cambridge University Press confirms Kohavi, Tang and Xu's controlled experiments book. Bromley's author publication index confirms book title. This is a publication inventory and selected landing-page review, not a full-text claim audit. Existing NIST, GameFlow DOI and individual chapter deep links were inventoried but not independently opened in this pass; accessibility remains unconfirmed. Existing assessed chapters unchanged. No unauthorized copies linked.
+
+## Design Tooling and Data-Driven Design, pass 204
+
+Inventoried all 13 chapters. Four initially contained five named attribution occurrences, one already linked. Confirmed GDC Vault title, speaker, event and free-content listing (recording not played); Epic's data-driven gameplay and debugger documentation opened. Added four missing inline links and four new scoped references across six unassessed chapters, for nine link occurrences across seven unique destinations in seven chapters. PostgreSQL transactions and Nielsen heuristics checked against official indexed excerpts; AWS retry article and Epic automation guide opened. Debugger documentation includes older code interfaces despite current version labeling; explicitly cautioned readers. New references illustrate specific implementation or usability concepts rather than attributing original fictional exercises. Existing assessed sources unchanged; six original-material chapters retain no named external references. No full talk review, full source-claim audit, engine implementation verification or public maturity changes. Pass 203 workflow 49427631453 in progress at inspection.
+
+- https://www.gdcvault.com/play/1023975/Game-Design-Tools-For-When
+- https://dev.epicgames.com/documentation/unreal-engine/data-driven-gameplay-elements-in-unreal-engine
+- https://dev.epicgames.com/documentation/en-us/unreal-engine/using-the-gameplay-debugger-in-unreal-engine
+- https://www.postgresql.org/docs/current/tutorial-transactions.html
+- https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/
+- https://www.nngroup.com/articles/ten-usability-heuristics/
+- https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine

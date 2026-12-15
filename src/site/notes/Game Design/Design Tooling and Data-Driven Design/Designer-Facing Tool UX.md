@@ -111,6 +111,8 @@ An author should be able to abandon the preview without altering content. If the
 
 Test this workflow with a keyboard user and a mouse user. Change selection, undo an unrelated operation, delete a target and close the editor with an unapplied preview. Establish which state is restored on reopening.
 
+Jakob Nielsen's [*10 Usability Heuristics for User Interface Design*](https://www.nngroup.com/articles/ten-usability-heuristics/) provides a general UX reference for visible system status, error prevention and user control. Apply those principles to the actual authoring task; they do not determine the correct selection contract on their own.
+
 Do not confuse a persistent preference, such as the chosen display unit, with an uncommitted edit to gameplay data. Their recovery requirements differ.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|revision-aware workflows]] for related conflict handling.

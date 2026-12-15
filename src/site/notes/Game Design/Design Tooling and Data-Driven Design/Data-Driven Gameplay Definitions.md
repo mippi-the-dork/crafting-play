@@ -39,7 +39,7 @@ If both rifles suddenly have 17 rounds, investigate whether the firing logic mod
 
 Likewise, an approved weapon tuning change from capacity 18 to 12 doesn't automatically specify what happens to a currently loaded magazine with 17 rounds. It might clamp to 12, retain the excess until spent or defer the definition change to a safe boundary.
 
-Unreal Engine's Data Driven Gameplay Elements documentation is a useful implementation reference for tables and curves. The separation between authored data and instance state applies regardless of engine.
+Epic Games' [*Data Driven Gameplay Elements*](https://dev.epicgames.com/documentation/unreal-engine/data-driven-gameplay-elements-in-unreal-engine) documentation is a useful implementation reference for tables and curves. The separation between authored data and instance state applies regardless of engine.
 
 See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] and [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]].
 

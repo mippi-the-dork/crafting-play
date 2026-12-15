@@ -112,6 +112,8 @@ For an atomic import, define the accepted state as either the original complete 
 
 The last case matters because the author may see an error even though publication succeeded. Retrying blindly can repeat side effects or overwrite newer work. Associate the operation with a unique request identity and expose the accepted revision so the author can determine what happened.
 
+For an implementation example, see the PostgreSQL documentation on [transactions](https://www.postgresql.org/docs/current/tutorial-transactions.html), which explains atomic changes within a database transaction. Malcolm Featonby's Amazon Builders' Library article [*Making retries safe with idempotent APIs*](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) discusses explicit request identities and duplicate requests. Neither guarantees atomicity across unrelated storage systems.
+
 Ask engineering to exercise failures at the actual persistence boundary, not just simulate an invalid spreadsheet. Design should specify the intended authoring outcome: no partially accepted table, an understandable error and a clear recovery route.
 
 Extend the [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise|Workshop Ledger exercise]] with a simulated publication failure before connecting it to production storage.

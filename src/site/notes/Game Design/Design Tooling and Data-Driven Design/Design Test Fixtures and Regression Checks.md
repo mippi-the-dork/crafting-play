@@ -138,6 +138,8 @@ Keep a fixed resolved fixture for the failing composition as well as the generat
 
 If a failure depends on timing, concurrency or another uncontrolled condition, record that limitation. A reproducible logical model and a nondeterministic runtime defect require different investigation methods.
 
+Epic Games' [*Automation Test Framework*](https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine) documents engine-specific automation and recommends tests that do not assume a particular starting editor or game state. This supports the fixture isolation principle, not a guarantee of deterministic runtime execution.
+
 A retry that passes should not erase the original failing evidence. Report the instability separately, then determine whether the fixture, the implementation or the execution environment is responsible.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|diagnostic recording]] for evidence that can help isolate the failure.
