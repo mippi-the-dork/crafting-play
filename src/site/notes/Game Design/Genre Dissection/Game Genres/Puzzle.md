@@ -66,7 +66,7 @@ Write out the constraints independently of the visual presentation. Check for co
 
 **The Witness (2016)**: The Witness introduces symbol rules through clusters of panels, making recognition of the rule part of the challenge.
 
-**Baba Is You (2019)**: Baba Is You lets players move words that change game rules. Test a similar prototype for interactions that create unintended states, not just the intended solution.
+**Baba Is You (2019)**: The [developer-published description of Baba Is You](https://store.steampowered.com/app/736260/Baba_Is_You) describes movable rule blocks that change how the game works. Test a similar prototype for interactions that create unintended states, not just the intended solution.
 
 # Match-3 Puzzles
 

@@ -24,7 +24,7 @@ Don't balance from damage values alone. Test what an attack lets the player do a
 
 Begin with two characters, a basic strike, a slower long-range strike, a defense and a throw. Run a repeated matchup and record which attacks each player uses at different distances. An attack that is both safe and dominant at every range is a candidate for tuning. Check the defensive options before changing its damage.
 
-For further study, Capcom's Street Fighter 6 online manual describes Classic and Modern control types and training tools. It is useful for comparing input complexity with decision-making. See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] and [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] when evaluating changes to established fighting conventions.
+For further study, Capcom's [Street Fighter 6 online manual](https://game.capcom.com/manual/SF6/en/ps5/page/2/3) describes Classic and Modern controls, as well as Dynamic controls, which are restricted to certain offline modes. The manual's control descriptions provide a starting point for studying input accessibility; training tools should be examined separately. It is useful for comparing input complexity with decision-making. See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] and [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] when evaluating changes to established fighting conventions.
 
 **Games to study**
 

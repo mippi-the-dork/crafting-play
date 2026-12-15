@@ -603,7 +603,7 @@ Use [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and A
 
 ## Further Reading
 
-Fabricatore, Carlo, Miguel Nussbaum, and Ricardo Rosas (2002). *Playability in Action Videogames: A Qualitative Design Model*. Human-Computer Interaction, 17, 311-368.
+Fabricatore, Carlo, Miguel Nussbaum, and Ricardo Rosas (2002). [*Playability in Action Videogames: A Qualitative Design Model*](https://doi.org/10.1207/S15327051HCI1704_1). Human-Computer Interaction, 17, 311-368.
 
 This qualitative study uses player data to examine the design of entities, scenarios and goals in single-player action games of the period. Its results are a different kind of evidence from the illustrative genre comparisons above. It does not establish a universal definition of action games.
 
@@ -612,12 +612,12 @@ Selected developer and publisher material for the game examples:
 - Bandai Namco Entertainment. *PAC-MAN* official character guide and history.
 - Terry Cavanagh. *Super Hexagon*. Official game site.
 - Hipster Whale. *Crossy Road* classic press kit.
-- PlatinumGames (2017). *Get up to speed with our VANQUISH crash course!* Official developer blog.
+- PlatinumGames (2017). [*Get up to speed with our VANQUISH crash course!*](https://www.platinumgames.com/official-blog/article/9334) Official developer blog.
 - Bethesda Softworks (2020). *DOOM Eternal: Demon Slaying 101*. Slayer's Club.
 - Araujo, Yuri (2020). *Keep it Stylish with Devil May Cry 3 Special Edition's new Free Style mode for the Nintendo Switch version*. Capcom News.
 - Supergiant Games (2020). *Hades: Latest Updates*. Official update notes.
 - IO Interactive. *Game Features*. HITMAN World of Assassination official site.
-- Maddy Makes Games / Celeste development team. *Celeste Changelog*, including version 1.4.1.0.
+- Maddy Makes Games / Celeste development team. [*Celeste Changelog*](https://www.celestegame.com/changelog.html), including version 1.4.1.0.
 - Proletariat (2022). *On the Future of Spellbreak*. Official game announcement.
 - Epic Games. *Fortnite Zero Build*. Fortnite documentation.
 - poncle. *Vampire Survivors*. Official game description, and *Operation Guns FAQ* (2024).
