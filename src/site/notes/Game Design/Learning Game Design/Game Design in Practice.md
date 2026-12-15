@@ -105,3 +105,19 @@ For a small portfolio exercise, keep the original interaction, your first explan
 A solo developer can practice the same separation by writing the behavioral question before opening the editor. The goal is to understand which decision you are making, not to create unnecessary approval steps.
 
 See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic specifications]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback|design reviews]] for ways to communicate the proposed change to a team.
+
+## Copy-ready change handoff
+
+```
+Feature and current build:
+Observed behavior and reproduction:
+Player-facing problem:
+Intended change:
+Rules and outcomes that must remain unchanged:
+Expected new result and boundary cases:
+Affected disciplines and their decisions:
+Evidence that would reject the proposal:
+Next review:
+```
+
+Practice with the relay duration change. Send the behavioral question to engineering and the feedback synchronization question to presentation disciplines. Do not specify an implementation architecture or final asset unless the design depends on it. Compare the resulting handoff with [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Interactive exercise: Restoration Change Contract|Restoration Change Contract]].

@@ -138,3 +138,18 @@ If the new task is too difficult to complete, reduce its scope rather than retur
 Keep a short record of what you transferred, where the analogy broke and what you would test next. This provides a more useful basis for selecting your next assignment than the number of chapters you have finished.
 
 Use [[Game Design/Learning Game Design/Interactive Design Tools|interactive design tools]] for bounded practice and [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise|Signal Crossing]] when you are ready to investigate several connected disciplines.
+
+## Copy-ready practice record
+
+```
+Skill to practice:
+Small task and starting conditions:
+Prediction before testing:
+What I changed:
+Observed result:
+What the result does and does not establish:
+Transfer task in a different context:
+Next question:
+```
+
+Fill in the prediction before revealing a solution. If the result differs, explain which assumption failed rather than replacing the original prediction. Reuse the record on a second exercise and compare the underlying principle. Start with [[Game Design/Learning Game Design/Interactive Design Tools#Turn an interactive exercise into a useful experiment|guided practice routes]].

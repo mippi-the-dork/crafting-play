@@ -239,3 +239,11 @@ Test the gameplay result before judging the presentation. A progress cue that fi
 For a player test, compare the two builds with equivalent rules and feedback apart from the duration and its necessary synchronization. Observe abandonment, repeated requests and comprehension separately from completion time. A shorter interaction is not automatically a better experience.
 
 Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|change contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] to document the experiment.
+
+## Interactive exercise: Restoration Change Contract
+
+```play-lab
+restoration-comparison
+```
+
+Compare the original 1200 ms duration with the proposed 900 ms duration. Move the observation time across both thresholds, then schedule a cancellation. Each configuration begins with an eligible attempt and two charge. This comparison uses integer milliseconds and assumes completion wins a same-time cancellation; the original written production variant does not prescribe that ordering. At 900 ms, a cancellation therefore cancels the original attempt but not the proposed one. The exercise is a snapshot model, not a real-time input or animation simulation. It does not modify either existing interactive tool.

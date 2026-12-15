@@ -103,3 +103,7 @@ If you can predict all the outcomes but cannot explain which version better serv
 Keep one question and one piece of evidence for each session. This makes it possible to resume a learning project without having to remember everything you previously read.
 
 Use [[Game Design/Learning Game Design/Beginner Study Path|the beginner study path]] when you want a sequence of assignments, and [[Game Design/Learning Game Design/Game Design Critique|critique]] when you need help identifying the next problem worth investigating.
+
+## Keep one record for a complete practice cycle
+
+Use the [[Game Design/Learning Game Design/Beginner Study Path#Copy-ready practice record|practice record]] when starting an exercise. Follow it with the [[Game Design/Learning Game Design/Reading Game Design Research#Copy-ready evidence record|evidence record]] if a publication motivates the change, or the [[Game Design/Learning Game Design/Game Design in Practice#Copy-ready change handoff|change handoff]] if another developer needs to implement it. You do not need all three for every task. Use only the record that answers a real question.

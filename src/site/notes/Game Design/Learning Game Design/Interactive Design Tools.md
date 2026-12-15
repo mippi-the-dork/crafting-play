@@ -166,3 +166,10 @@ Reset before comparing another configuration. If the tool has a solution reveal 
 Finally, identify something the model cannot establish. A winning sequence count cannot establish which route players enjoy. A successful simulated import cannot establish that a real database transaction is atomic. A synthetic playtest dataset cannot establish how actual players behave.
 
 Use [[Game Design/Learning Game Design/Reading Game Design Research|evidence interpretation]] and [[Game Design/Learning Game Design/Beginner Study Path|transfer practice]] to turn the result into a question for your own prototype.
+
+## Practice communicating a change
+
+- [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Interactive exercise: Restoration Change Contract|Restoration Change Contract]]: compare a changed completion threshold with preserved commitment rules.
+- [[Game Design/Learning Game Design/Game Design in Practice#Copy-ready change handoff|Change handoff]]: record the changed and preserved outcomes.
+- [[Game Design/Learning Game Design/Beginner Study Path#Copy-ready practice record|Practice record]]: retain your prediction and identify a transfer task.
+- [[Game Design/Learning Game Design/Reading Game Design Research#Copy-ready evidence record|Evidence record]]: distinguish the result from the proposed implication.

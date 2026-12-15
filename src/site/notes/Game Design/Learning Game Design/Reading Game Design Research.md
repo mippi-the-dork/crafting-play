@@ -125,3 +125,19 @@ Write a short evidence record before proposing a feature: source and locator; re
 The same process applies to a framework or a developer talk, but the evidence record should identify the source type. A useful production account may suggest an approach without providing a controlled comparison.
 
 See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] for ways to establish evidence that is specific to your own design.
+
+## Copy-ready evidence record
+
+```
+Source and exact locator:
+Source type and method:
+Reported result:
+What was measured:
+Relevant population, conditions and limitations:
+My interpretation:
+Proposed design change:
+A test that could contradict my interpretation:
+Unmeasured outcomes:
+```
+
+Use a real publication when practicing source inspection. If you cannot inspect its method, identify the information you lack rather than filling it in from a secondary summary. Keep hypothetical examples labeled as such. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] when constructing the follow-up test.
