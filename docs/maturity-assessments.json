@@ -10544,5 +10544,121 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Directory completeness pending until registry-to-directory coverage is reconciled."
     }
+  },
+  "Game Design/Frameworks & Models/Frameworks and Models.md": {
+    "sha256": "7d395b8b0b6f2aeafc1157642d0dfe25a477ca170fec09f23efdcd015be7fdf7",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Model selection, provenance and distinct meanings of aesthetics are explicitly distinguished; full source-claim reconciliation pending.",
+      "depth": "Navigation by question and artifact, terminology, thirteen-model shared example plus GameFlow.",
+      "application": "Floodline Rescue and model-selection prompts lead to applied exercises and workbooks.",
+      "examples": "Original scenario uses consistent 24/12/18-second timing and battery cost in sampled cross-model examples.",
+      "verification": "Illustrative timing and route feasibility checked; complete study-path use and all example claims remain pending.",
+      "readability": "Reviewed structure, sampled core definitions, shared example and recent additions; long-form line edit and direct rendered review pending.",
+      "integration": "All 75 wiki occurrences have existing qualified page paths; all 14 section occurrences checked against exact headings in pinned sources. Rendered navigation and fragment resolution remain presentation obligations.",
+      "references": "Pass 219 reconciled selected publication records. Full primary-source claims, legacy source access and industry-specific assertions remain pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Hub is deliberately evolving; full comparative coverage and reader navigation evidence pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/DORK Model.md": {
+    "sha256": "f20db2b765a564ec98f874512a2875ec2a1c4291e563ea1474ad6ee6831aea41",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Four original lenses and their relationship to design judgment preserved; sampled definitions and applied examples consistent.",
+      "depth": "Purpose, integration, reliability, timing, team practices and trade-offs are covered with linked supporting articles.",
+      "application": "Four-lens review, shared shortcut change, Floodline Rescue and trust exercise.",
+      "examples": "Battery value and checkpoint timing examples distinguish a hypothesis from proof and avoid composite scores.",
+      "verification": "Selected shared rescue arithmetic and conceptual consistency checked; representative feature reviews and full long-form example audit pending.",
+      "readability": "Reviewed structure, sampled core definitions, shared example and recent additions; long-form line edit and direct rendered review pending.",
+      "integration": "All 59 wiki occurrences have existing qualified page paths; all 3 section occurrences checked against exact headings in pinned sources. Rendered navigation and fragment resolution remain presentation obligations.",
+      "references": "Original Crafting Play model with no directly cited external publication; no invented attribution required.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Broad original model with four principles; exhaustive review of supporting article coverage still pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Clarity Framework/Clarity Model.md": {
+    "sha256": "43e73e1505e20cc921966d17ca9da2031c8d6019d7fddf34cd6ac6adde649e2f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Five principles, four overlapping information channels and four analytical pillars distinguish design-system adaptation from original external guidance; comprehensive claim review pending.",
+      "depth": "Shared semantic patterns, intentional information denial, density, cognitive load, authoring and diagnostic workflows.",
+      "application": "Reusable route-state pattern, greybox audits, cross-feature contract diagnosis and communication loop.",
+      "examples": "Damaged-but-traversable route example distinguishes actual state, available signals and player interpretation.",
+      "verification": "No representative rendered pattern-transfer test, authoring validation or full industry example audit performed.",
+      "readability": "Reviewed structure, sampled core definitions, shared example and recent additions; long-form line edit and direct rendered review pending.",
+      "integration": "All 64 wiki occurrences have existing qualified page paths; all 15 section occurrences checked against exact headings in pinned sources. Rendered navigation and fragment resolution remain presentation obligations.",
+      "references": "Pass 219 reconciled selected publication records. Full primary-source claims, legacy source access and industry-specific assertions remain pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Extensive applied guide; remaining pattern and cross-framework mapping reconciliation pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model.md": {
+    "sha256": "649ba3da3f68c064c1480dab5846c3d0f9780a3528f58189821b3743be8f00fc",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Freeman's original techniques distinguished from Crafting Play's ten-part applied workflow; primary book claims pending complete text review.",
+      "depth": "Emotional objectives, audience, narrative, mechanics, feedback, UX, evaluation and live operations.",
+      "application": "Original rival rescue comparison, journey map, checklists and separate observation/self-report records.",
+      "examples": "Same decision may have different motives and reported meaning; authored opportunity does not establish feeling.",
+      "verification": "No representative player comparison or complete primary-source claim review; hypothetical examples are not empirical data.",
+      "readability": "Reviewed structure, sampled core definitions, shared example and recent additions; long-form line edit and direct rendered review pending.",
+      "integration": "All 48 wiki occurrences have existing qualified page paths; all 3 section occurrences checked against exact headings in pinned sources. Rendered navigation and fragment resolution remain presentation obligations.",
+      "references": "Pass 219 reconciled selected publication records. Full primary-source claims, legacy source access and industry-specific assertions remain pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Comprehensive applied workflow, but full taxonomy boundary and supporting article reconciliation pending."
+    }
   }
 }

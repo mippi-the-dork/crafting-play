@@ -4736,6 +4736,58 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Frameworks and Models.md",
+      "sha256": "7d395b8b0b6f2aeafc1157642d0dfe25a477ca170fec09f23efdcd015be7fdf7",
+      "url": "/game-design/frameworks-and-models/frameworks-and-models/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/DORK Model/DORK Model.md",
+      "sha256": "f20db2b765a564ec98f874512a2875ec2a1c4291e563ea1474ad6ee6831aea41",
+      "url": "/game-design/frameworks-and-models/dork-model/dork-model/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Clarity Framework/Clarity Model.md",
+      "sha256": "43e73e1505e20cc921966d17ca9da2031c8d6019d7fddf34cd6ac6adde649e2f",
+      "url": "/game-design/frameworks-and-models/clarity-framework/clarity-model/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model.md",
+      "sha256": "649ba3da3f68c064c1480dab5846c3d0f9780a3528f58189821b3743be8f00fc",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/emotioneering-model/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
