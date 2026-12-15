@@ -12,6 +12,20 @@ Suppose players keep dying while managing their inventory during combat. [[Game 
 
 [[Game Design/Learning Game Design/Reading Game Design Research\|Reading Game Design Research]] explains the difference between a proposed model, a research finding and an original Crafting Play exercise.
 
+## Identify what kind of claim the model makes
+
+A published framework, an original design lens, an adaptation of another discipline's practices and a measurement instrument are different things. They can inform the same decision without carrying the same kind of evidence.
+
+| Source | What the handbook provides | What to verify separately |
+|---|---|---|
+| [[Game Design/Frameworks & Models/DORK Model/DORK Model|DORK]] | Mippi's original four design lenses | Whether a proposed decision serves the intended experience |
+| [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model|Clarity]] | Crafting Play's adaptation of design-system thinking to games | Whether players interpret a signal and transfer that understanding |
+| [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model|Emotioneering]] | An applied guide informed by Freeman's work | Whether the situation supports the intended emotional opportunity |
+
+In each case, the original definition, the handbook's interpretation and the results of testing your own game should remain distinguishable. A useful framework does not have to be a validated measurement instrument. Conversely, a checklist derived from published research does not inherit the validation of a research instrument.
+
+The comparative Floodline Rescue example below is an original exercise shared across these pages. Use its fixed rules to compare the questions the models ask, not to rank the models.
+
 ## Choose a lens by the decision you need to make
 
 You rarely need to run every framework over the same feature. Start with the uncertainty that blocks your next design decision. These are Crafting Play navigation prompts, not a claim that any model exclusively owns a particular problem.

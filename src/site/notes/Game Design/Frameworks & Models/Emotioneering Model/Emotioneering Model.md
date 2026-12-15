@@ -39,6 +39,24 @@ The linked section headings lead to more detailed chapters. Use the explanations
 
 For example, if the player already cares about a character but can't predict what a dialogue choice will do, start with the expectation and agency articles. Rewriting the character's backstory may add work without addressing the problem.
 
+### Distinguish emotional intent, opportunity and evidence
+
+Use the workflow to design conditions in which a player might experience something meaningful, not to prescribe how they must respond.
+
+| Record | Example from the rival rescue exercise |
+|---|---|
+| Intended emotional opportunity | Weigh a prior relationship against an immediate cost |
+| Authored conditions | The rival previously helped and harmed the player; medical supplies are limited |
+| Observed behavior | The player chooses to keep the medical kit |
+| Player's reported interpretation | The player explains why preserving the kit mattered |
+| Unresolved question | Was the relationship understood, and did it influence the choice? |
+
+The observed choice alone does not answer the unresolved question. A player might preserve supplies because of a tactical constraint, distrust, concern for another character or a misunderstanding of the rules. Do not assign a feeling or personality from the action.
+
+If the proposed change concerns the relationship, keep essential costs and information equivalent between comparison conditions. If you change the mechanic, describe which emotional opportunity that change is intended to create or remove.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics|success metrics]] to choose evidence appropriate to the question and [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge|emotional and functional challenge]] to distinguish the demands of performing a task from those of interpreting the situation. These are Crafting Play applications, not additional named techniques attributed to Freeman.
+
 ## 1. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Define Emotional Objectives]]:
 
 Write down the intended experience before choosing the dramatic scene or the mechanic that will carry it.

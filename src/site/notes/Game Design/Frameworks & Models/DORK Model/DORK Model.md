@@ -32,6 +32,23 @@ flowchart TD
 
 The linked headings throughout this chapter lead to dedicated articles. Read the short explanations here to understand their place in DORK, then follow the heading when you need implementation considerations, examples or a way to test that principle. You don't need to read every article before applying the model.
 
+### Keep the four principles distinct during a review
+
+The four principles describe different reasons to investigate the same design decision. They do not divide the work into four separate departments.
+
+| Principle | Review artifact | Evidence to seek |
+|---|---|---|
+| Deliberate Design | Intent and proposed behavior | Whether the decision serves its stated purpose |
+| Organic Integration | Dependency and interaction record | Whether the feature works with surrounding rules and production constraints |
+| Reliable Consistency | Shared behavior and expectation contract | Whether comparable situations behave predictably for players and the team |
+| Kairos Moments | Sequence and opportunity record | Whether the event occurs at a useful moment for the intended experience |
+
+For example, in Floodline Rescue, communicating the future value of a battery addresses a deliberate choice; using that battery in another encounter concerns integration; communicating its availability consistently concerns reliability; and introducing the future opportunity before the route decision concerns timing. A single feature may require all four.
+
+A review can conclude that a proposal serves its purpose but introduces an integration problem. Retain both findings rather than averaging them into a score. The next action is to resolve the conflict or revise the proposal, not to invent a numerical rating for DORK.
+
+Use [[Game Design/Learning Game Design/Game Design in Practice#Copy-ready change handoff|the change handoff]] to record the decision and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|research questions]] to establish what evidence would change your mind.
+
 ### Choose a lens before you revise the mechanic
 
 Consider a door that takes two seconds to open in a stealth game. A tester says that opening it feels bad. Four designers might propose four different fixes, all based on the same complaint.

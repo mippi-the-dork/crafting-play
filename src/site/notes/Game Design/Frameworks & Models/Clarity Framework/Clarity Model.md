@@ -27,6 +27,22 @@ flowchart TD
 
 Test the interpretation rather than assuming a cue is readable. That applies to world interactions as well as menus.
 
+## Navigate the model by the kind of problem
+
+The five foundational principles, four information channels and four pillars serve different purposes. The principles describe how a team develops and maintains a shared language. The channels identify where information comes from. The pillars provide perspectives for reviewing what the player needs to understand.
+
+| If you are investigating... | Start here |
+|---|---|
+| A recurring inconsistency in authored content | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Five Foundational Design Principles|Foundational principles]] |
+| A signal that is absent or difficult to perceive | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#The Four Primary Information Channels|Information channels]] |
+| A player's understanding of space, rules, affordances or feedback | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#The Four Pillars of Game Clarity|Four pillars]] |
+| A solution that must work across multiple features | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Designing a Clarity Pattern|Pattern design]] |
+| A discrepancy in a playable build | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Systemic Audit Workflows and Grey-Box Diagnostics|Audit workflow]] |
+
+A powered lift can communicate its conditional availability through a world object, an interface indicator and sound. Those are channels. Whether the player understands the resource requirement is a mechanical and systemic clarity question; whether they know where to interact is also an affordance question. Establishing one reusable convention for lifts and powered doors is a foundational pattern decision.
+
+These categories overlap. Do not count the same signal several times and interpret the result as greater clarity. Instead, record what the player needs to know, which signals communicate it and how you will verify interpretation.
+
 ## Where the Clarity Model Comes From
 
 The inspiration comes from the Clarity Design System, originally developed at VMware for complex enterprise software. It brings design guidance and reusable implementation together so developers can solve recurring interaction problems consistently. Its documentation also emphasizes inclusion, research, collaboration and improvement as product needs change.
