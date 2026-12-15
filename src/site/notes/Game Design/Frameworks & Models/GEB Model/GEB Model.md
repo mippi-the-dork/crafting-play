@@ -56,6 +56,16 @@ The score tells you where to investigate, not whether people learned something. 
 
 The sections below are Crafting Play's applied design guidance. They retain the original subjects of this page, but they are not presented as Martinez and colleagues' published rubric or a prescribed development process.
 
+### Keep product evaluation and evidence of transfer separate
+
+The published rubric allocates 40 points to game overview, 40 to educational content and 20 to balance. A product evaluation using the rubric and a learner assessment answer different questions. Do not interpret the total as a percentage of knowledge gained.
+
+For an original transfer task based on Floodline Rescue, remove the familiar route names. A learner has 20 seconds and one charge. Route A takes 11 seconds and spends the charge; Route B takes 16 seconds and preserves it. A later mandatory task requires that charge, with no opportunity to replenish it. Both routes meet the immediate time constraint, but only B preserves the resource needed for the later task.
+
+Ask the learner to explain both constraints before choosing. Then vary the deadline to 14 seconds without changing the later requirement. Neither route now satisfies both conditions. A learner who recognizes that infeasibility demonstrates something different from one who simply memorizes the slower route.
+
+This is a fictional learning task, not a new rubric item or an assessment validated by the GEB authors. See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|testing player understanding]] and [[Game Design/Learning Game Design/Reading Game Design Research|research interpretation]] before generalizing from the result.
+
 ## 1. Overview:
 
 Before choosing mechanics, define what the player ought to be able to do or explain after playing.

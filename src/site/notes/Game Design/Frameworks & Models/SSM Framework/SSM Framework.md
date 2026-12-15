@@ -26,6 +26,16 @@ Story in SSM means more than plot. It includes what players see and hear, and th
 
 For the next practical step, see [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|Player Learning and Mental Models]]. This short review method is a Crafting Play application, not an additional component of the published model.
 
+### Distinguish what is true, visible and believed
+
+Use the original Floodline Rescue junction, where both routes are passable. In one hypothetical test, the player says the bridge is unusable, yet crosses successfully after following another character. In another, the player correctly predicts that the bridge is available but chooses the lift.
+
+The first outcome does not establish understanding just because traversal succeeds. The second does not establish misunderstanding just because the bridge was not selected.
+
+Record the authoritative route state, the information available before the choice, the player's prediction and the observed result. A prediction collected after the outcome cannot establish what the player understood beforehand. In a later unfamiliar location, test whether the same rule is recognized without coaching.
+
+[[Game Design/Frameworks & Models/Clarity Framework/Clarity Model|Clarity]] helps establish a reusable signal pattern. SSM helps investigate the relationship between the simulation, its presentation and the player's interpretation. This diagnostic record is a Crafting Play application, not a fourth space in Grip's model.
+
 ## 1. System
 
 ### 1.1 Mechanics

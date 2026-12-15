@@ -18,6 +18,21 @@ Penelope Sweetser and Peta Wyeth proposed GameFlow in 2005 as a way to evaluate 
 
 For the next practical step, see [[Game Design/Core Mechanics and Systems Design/Difficulty Settings and Adaptive Challenge|Difficulty Settings and Adaptive Challenge]]. This short review method is a Crafting Play application, not an additional component of the published model.
 
+### Choose evidence for a criterion before rating the build
+
+In the rescue encounter, a player hesitates at the junction. This might involve unclear goals, difficulty interpreting feedback, an intentional planning decision or a control problem. A single hesitation does not establish which GameFlow criterion needs attention.
+
+| Candidate problem | Comparison |
+|---|---|
+| Clear goals | Check whether the player can state the rescue objective before choosing |
+| Feedback | Compare prediction and interpretation of the route-state signals |
+| Control | Check whether intended actions are accepted and produce understandable results |
+| Challenge | Compare the player's plan and execution with the available time |
+
+These are original review prompts, not the published criteria reproduced as a questionnaire. Avoid combining their results into an enjoyment score. A successful control test can eliminate one explanation without establishing that the player enjoyed the encounter.
+
+Use [[Game Design/Frameworks & Models/SSM Framework/SSM Framework|SSM]] to investigate a misunderstanding and [[Game Design/Frameworks & Models/PENS Model/PENS Model|PENS]] for questions about need satisfaction. GameFlow provides a complementary review lens rather than a substitute for those constructs.
+
 ## The eight elements
 
 | Element | What to look for in a build |

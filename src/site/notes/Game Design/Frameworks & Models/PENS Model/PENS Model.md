@@ -22,6 +22,20 @@ Use PENS alongside the [[Game Design/Frameworks & Models/MDA Framework/MDA Frame
 
 For the next practical step, see [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|Testing Player Agency]]. This short review method is a Crafting Play application, not an additional component of the published model.
 
+### Separate a design opportunity from its reported effect
+
+In the shared rescue, a choice between two feasible routes creates an opportunity for autonomy. It does not establish that the player experiences autonomy. A player might believe one route is mandatory, prefer assistance with the decision or endorse a prescribed route because it fits their own goals.
+
+| Design opportunity | Observation to retain | Experience question |
+|---|---|---|
+| Route choice | Which options the player recognized | Did the player feel able to act in accordance with their own intentions? |
+| Learnable traversal | Whether a plan worked as expected | Did the player feel effective in carrying it out? |
+| Meaningful cooperation | How the survivor or teammate responded | Did the player experience a meaningful connection? |
+
+These are informal prompts, not PENS questionnaire items or a numerical scale. A failure to observe a behavior is also not evidence of need frustration. Use an appropriate measure if you intend to compare psychological constructs, and report its scope.
+
+[[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model|GameFlow]] can help review conditions for enjoyment in the build, while [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|agency testing]] can investigate the specific choice. Neither replaces the assessment of experienced need satisfaction.
+
 ## Need satisfaction and need frustration
 
 A useful distinction from later SDT research is that a need can be poorly satisfied without being actively frustrated. A quiet single-player puzzle might offer very little social connection. That's different from a team game where teammates routinely humiliate the player.

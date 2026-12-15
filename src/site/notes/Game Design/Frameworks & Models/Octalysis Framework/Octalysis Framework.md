@@ -20,6 +20,20 @@ Although Octalysis was developed for gamification and behavioral design, it can 
 
 For the next practical step, see [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement|Retention and Healthy Engagement]]. This short review method is a Crafting Play application, not an additional component of the published model.
 
+### Evaluate an incentive and the cost of declining it separately
+
+Imagine adding an optional rescue mastery challenge to Floodline Rescue. Compare it with a second proposal that removes an earned bonus when a player declines to repeat the encounter. Both might change participation, but they create different consequences for stopping.
+
+| Proposal | Opportunity | Cost of declining |
+|---|---|---|
+| Original rescue | Make a meaningful route decision | No additional penalty beyond the encounter rules |
+| Optional mastery | Demonstrate successful use of both routes across attempts | Forego the optional achievement |
+| Repeat-or-lose bonus | Preserve an already earned bonus through repeated play | Lose the specified bonus |
+
+This is an original incentive comparison, not a claim that Chou's drives predict the participation rate. Record what players report valuing, whether they understand the conditions and whether they can stop without unwanted pressure. Keep earned rewards and prospective rewards distinct when describing the cost.
+
+Use [[Game Design/Frameworks & Models/PENS Model/PENS Model|PENS]] for questions about experienced need satisfaction and [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement|healthy engagement]] for evaluating whether return behavior serves the intended experience.
+
 ## The eight core drives
 
 Chou arranges the drives around an octagon. Each drive has a number, which is useful shorthand when discussing systems with the team.

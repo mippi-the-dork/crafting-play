@@ -34,6 +34,16 @@ Dillon uses this vocabulary to investigate experience in [[Game Design/Framework
 
 For the next practical step, see [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge|Emotional and Functional Challenge]]. This short review method is a Crafting Play application, not an additional component of the published model.
 
+### Compare a motive with the emotional response it may support
+
+In Floodline Rescue, two players may both spend the battery to take the 12-second lift. One may be concerned about the survivor; another may simply want to complete the encounter efficiently. Neither the route nor the time saved identifies the motive.
+
+Keep the route rules constant and ask each player what mattered before the decision and what they experienced afterward. A player might act to protect the survivor and subsequently feel relief, frustration or nothing particularly strong. The motive and emotional response are separate observations or hypotheses.
+
+Use [[Game Design/Frameworks & Models/PENS Model/PENS Model|PENS]] if the question concerns experienced autonomy, competence or relatedness. Use [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework|Octalysis]] if you need to examine how a proposed incentive changes reasons to participate. These lenses are not equivalent psychological classifications.
+
+The comparison is a Crafting Play review technique, not an additional category of Dillon's framework or an application of the validated GIMS questionnaire.
+
 ## The Core 6 Emotions
 
 These are the six emotions used in Dillon's model. They are proposed categories for game analysis, not a claim that psychology recognizes exactly six universal emotions. For each one, consider the situation, the possible player response and a way to test it.
