@@ -14,7 +14,7 @@ Genre dissection is the process of separating those characteristics so you can m
 
 A genre is a recognizable grouping of games based on shared patterns. Depending on the context, people may group games by interaction, structure, theme, experience, audience or platform conventions. The boundaries overlap and change over time.
 
-Thomas H. Apperley's *Genre and Game Studies: Toward a Critical Approach to Video Game Genres* (2006) examines how genre categories based on visuals and narrative can obscure shared gameplay structures. Dominic Arsenault's *Video Game Genre, Evolution and Innovation* (2009) argues that shared experiences matter to genre, not just technical implementation. Both are useful reminders that genre is more than a fixed list of mechanics.
+Thomas H. Apperley's [*Genre and Game Studies: Toward a Critical Approach to Video Game Genres*](https://doi.org/10.1177/1046878105282278) (2006) examines how genre categories based on visuals and narrative can obscure shared gameplay structures. Dominic Arsenault's [*Video Game Genre, Evolution and Innovation*](https://eludamos.org/index.php/eludamos/article/view/vol3no2-3) (2009) argues that shared experiences matter to genre, not just technical implementation. Both are useful reminders that genre is more than a fixed list of mechanics.
 
 | Lens | What you're describing | Example |
 |---|---|---|
@@ -269,8 +269,8 @@ Before committing to a genre label, prototype one delivery and observe where pla
 
 ## Further reading
 
-- Thomas H. Apperley, *Genre and Game Studies: Toward a Critical Approach to Video Game Genres* (2006), *Simulation & Gaming*.
-- Dominic Arsenault, *Video Game Genre, Evolution and Innovation* (2009), *Eludamos*.
+- Thomas H. Apperley, [*Genre and Game Studies: Toward a Critical Approach to Video Game Genres*](https://doi.org/10.1177/1046878105282278) (2006), *Simulation & Gaming*.
+- Dominic Arsenault, [*Video Game Genre, Evolution and Innovation*](https://eludamos.org/index.php/eludamos/article/view/vol3no2-3) (2009), *Eludamos*.
 - Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059).
 - Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).
-- Supergiant Games, *Hades FAQ* and *Hades: Now Out of Early Access!* (2020). Mega Crit, *Slay the Spire* press kit. SUPERHOT Team, official game description.
+- Supergiant Games, [*Hades FAQ*](https://www.supergiantgames.com/blog/hades-faq/) and [*Hades: Now Out of Early Access!*](https://www.supergiantgames.com/blog/hades-now-out-of-early-access/) (2020). Mega Crit, [*Slay the Spire* press kit](https://www.megacrit.com/press-kits/slay-the-spire/). SUPERHOT Team, [official game description](https://store.steampowered.com/app/322500/SUPERHOT/).

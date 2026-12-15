@@ -18,7 +18,7 @@ A few distinctions are especially useful.
 | Theme | The subject, fiction or tone, such as historical or science fiction |
 | Purpose | What the experience is intended to accomplish, such as education |
 
-A store's tag system may use all these categories together. That's useful for discovery, but it doesn't tell you what a developer must build. See Thomas H. Apperley (2006), *Genre and Game Studies: Toward a Critical Approach to Video Game Genres*, and Dominic Arsenault (2009), [*Video Game Genre, Evolution and Innovation*](https://eludamos.org/index.php/eludamos/article/view/vol3no2-3), for different research perspectives on classification.
+A store's tag system may use all these categories together. That's useful for discovery, but it doesn't tell you what a developer must build. See Thomas H. Apperley (2006), [*Genre and Game Studies: Toward a Critical Approach to Video Game Genres*](https://doi.org/10.1177/1046878105282278), and Dominic Arsenault (2009), [*Video Game Genre, Evolution and Innovation*](https://eludamos.org/index.php/eludamos/article/view/vol3no2-3), for different research perspectives on classification.
 
 ### Use more than one kind of label when needed
 

@@ -256,7 +256,7 @@ Use [[Game Design/Game Design Production and Collaboration/Feature Scoping and F
 
 ## Further reading
 
-- Tony Cannon and contributors, GGPO networking SDK documentation, for one implementation of rollback.
+- Tony Cannon and contributors, [GGPO networking SDK documentation](https://github.com/pond3r/ggpo), for one implementation of rollback.
 
 - Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059).
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).

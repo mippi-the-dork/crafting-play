@@ -405,7 +405,7 @@ Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#
 
 A player might love the idea of being a field specialist and still dislike spending every expedition sorting equipment. Ask what draws them to the role, then observe the activities they actually repeat. The [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow Model]] is useful for reviewing the conditions under which those activities take place. Check whether the task requires a relevant skill, gives useful feedback and leaves the player in control. A poor task doesn't automatically mean the larger fantasy is wrong.
 
-Gordon Calleja's *Emotional involvement in digital games* (2011) distinguishes involvement during play from longer-term involvement, including thinking about the game while away from it. In Marsh Warden, a player might plan an expedition between sessions but struggle to read creature behavior once they return. The two problems call for different tests. The distinction doesn't let us infer involvement from session length alone.
+Gordon Calleja's [*Emotional involvement in digital games*](https://www.inderscience.com/info/e_inarticle.php?artid=37767) (2011) distinguishes involvement during play from longer-term involvement, including thinking about the game while away from it. In Marsh Warden, a player might plan an expedition between sessions but struggle to read creature behavior once they return. The two problems call for different tests. The distinction doesn't let us infer involvement from session length alone.
 
 ## Identify the choices that express the role
 
@@ -438,6 +438,6 @@ Use [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Ag
 - Nick Yee, [*Motivations for Play in Online Games*](https://doi.org/10.1089/cpb.2006.9.772) (2006).
 - Quantic Foundry, *Gamer Motivation Model* and [*How We Developed the Gamer Motivation Profile v2*](https://quanticfoundry.com/2015/07/20/how-we-developed-the-gamer-motivation-profile-v2/) (2015).
 - Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005).
-- Mihaly Csikszentmihalyi, *Flow: The Psychology of Optimal Experience* (1990).
+- Mihaly Csikszentmihalyi, [*Flow: The Psychology of Optimal Experience*](https://openlibrary.org/books/OL9230188M/Flow_the_Psychology_of_Optimal_Experience) (1990).
 
 Translate the player fantasy into [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction\|design pillars]] that help the team choose between competing mechanics and content.
