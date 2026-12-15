@@ -179,3 +179,9 @@ Inventoried all 13 chapters. Four initially contained five named attribution occ
 - https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/
 - https://www.nngroup.com/articles/ten-usability-heuristics/
 - https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
+
+## Design Tooling reference correction, pass 205
+
+Linked previously missed Microsoft PlayFab ETags and concurrency control in Economy v2 attribution in Versioned Data and Import Workflows. Eight identified distinct destinations and ten link occurrences across seven chapters. Prior source review identified the official documentation; comprehensive source-claim verification remains pending.
+
+- https://learn.microsoft.com/en-us/xbox/playfab/economy-monetization/economy-v2/tutorials/etags-and-concurrency-control

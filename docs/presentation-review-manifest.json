@@ -4437,6 +4437,84 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design.md",
+      "sha256": "dca8d1341a4bed7a873b0e73dc4451eeb4f3df9e0d1b2f0c38c496ee2c5e7951",
+      "url": "/game-design/design-tooling-and-data-driven-design/design-tooling-and-data-driven-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions.md",
+      "sha256": "456cd79d2acd97e26cc912eafd7a829ae845e8f80d194b3d1ae02bc6e81e8f46",
+      "url": "/game-design/design-tooling-and-data-driven-design/data-driven-gameplay-definitions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges.md",
+      "sha256": "ac113e893f6295705275478e787793bfe4109d86fd0e5292125e59db5673b102",
+      "url": "/game-design/design-tooling-and-data-driven-design/parameters-units-and-tuning-ranges/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration.md",
+      "sha256": "7eab3a379c97c25a11f5ca8788bad99b568dadc0688684baa8cf236a99dd1b88",
+      "url": "/game-design/design-tooling-and-data-driven-design/data-identity-references-and-migration/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models.md",
+      "sha256": "0bb9d6132c85d58a9392c6dd52b6dd99d93d89646656d5893cb2b2789a9a28cb",
+      "url": "/game-design/design-tooling-and-data-driven-design/spreadsheets-and-balance-models/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows.md",
+      "sha256": "4ab9eeb55166cf3c34d108b6a75a5a4b4edaf0b594eb9441415e550c88c34cd3",
+      "url": "/game-design/design-tooling-and-data-driven-design/versioned-data-and-import-workflows/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

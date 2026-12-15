@@ -9877,5 +9877,179 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Bounded chapter scope covers practical application, examples and limitations."
     }
+  },
+  "Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design.md": {
+    "sha256": "dca8d1341a4bed7a873b0e73dc4451eeb4f3df9e0d1b2f0c38c496ee2c5e7951",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes authoring, validation, runtime inspection and playtest evidence.",
+      "depth": "Workflow cost, ownership and staged feedback loops.",
+      "application": "Patrol variant and invalid reference exercise; four interactive tools linked.",
+      "examples": "Original patrol and cooldown scenarios distinguish authoring success from runtime resolution.",
+      "verification": "Integrated representative workflow not executed.",
+      "readability": "Source headings, introductory sections, selected examples and recent additions inspected; rendered review pending.",
+      "integration": "Inventoried 40 wiki occurrences; four interactive section headings directly checked against pinned source; full destination verification pending after tool-call limit.",
+      "references": "Official destinations identified in pass 204 and recovery; comprehensive source-claim review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Advanced study path coverage remains incomplete."
+    }
+  },
+  "Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions.md": {
+    "sha256": "456cd79d2acd97e26cc912eafd7a829ae845e8f80d194b3d1ae02bc6e81e8f46",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates shared definitions from mutable instances and omitted overrides from zero.",
+      "depth": "Inheritance, capacity migration, state lifecycle and explicit update timing.",
+      "application": "Definition Update Explorer and save/load comparison.",
+      "examples": "100 to 80 maximum with 60 remaining gives 60/100, 60/80, 48/80, 40/80.",
+      "verification": "Prior bounded model checks; actual runtime and persistence not tested.",
+      "readability": "Source headings, introductory sections, selected examples and recent additions inspected; rendered review pending.",
+      "integration": "Inventoried 12 wiki occurrences; full destination verification pending after tool-call limit.",
+      "references": "Official destinations identified in pass 204 and recovery; comprehensive source-claim review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded definition and instance scope covered."
+    }
+  },
+  "Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges.md": {
+    "sha256": "ac113e893f6295705275478e787793bfe4109d86fd0e5292125e59db5673b102",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates units, hard/soft ranges, derived values and dependent constraints.",
+      "depth": "Constant acceleration, stacking, logarithmic controls and burst timing.",
+      "application": "Tuning worksheet and Burst Timing Contract.",
+      "examples": "Jump 8 m/s² and 4 m/s at 1 m and 0.5 s; stacking 7 vs 7.2; burst duration 0.4 s, gap -0.1 or 0.3 s.",
+      "verification": "Prior bounded burst model checks; workbook and runtime not executed here.",
+      "readability": "Source headings, introductory sections, selected examples and recent additions inspected; rendered review pending.",
+      "integration": "Inventoried 17 wiki occurrences; full destination verification pending after tool-call limit.",
+      "references": "Original instructional examples and internal links; no named external source identified in reviewed material.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Scope covers parameter design, limits and practical checks."
+    }
+  },
+  "Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration.md": {
+    "sha256": "7eab3a379c97c25a11f5ca8788bad99b568dadc0688684baa8cf236a99dd1b88",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes identity, labels, duplication and replacement.",
+      "depth": "Save compatibility, entitlement preservation and migration evidence.",
+      "application": "Compatibility mapping audit with three fictional saves.",
+      "examples": "Claimed entitlement remains claimed through equivalent identity migration; unknown IDs unresolved.",
+      "verification": "Representative save migration not executed.",
+      "readability": "Source headings, introductory sections, selected examples and recent additions inspected; rendered review pending.",
+      "integration": "Inventoried 10 wiki occurrences; full destination verification pending after tool-call limit.",
+      "references": "Original instructional examples and internal links; no named external source identified in reviewed material.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded identity and migration scope covered."
+    }
+  },
+  "Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models.md": {
+    "sha256": "0bb9d6132c85d58a9392c6dd52b6dd99d93d89646656d5893cb2b2789a9a28cb",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes modeled outcomes from player behavior and explicit rounding.",
+      "depth": "Breakpoints, sensitivity, rounding and worksheet assumptions.",
+      "application": "Progression Sensitivity and downloadable worksheet collection.",
+      "examples": "20+4*(35-10)=120; 48 and 50 DPS; 41 health defeat times 1 and 1.2 s; rounded totals 91 and 87; six runs at net 20.",
+      "verification": "Prior bounded sensitivity checks; downloadable formulas not rerun.",
+      "readability": "Source headings, introductory sections, selected examples and recent additions inspected; rendered review pending.",
+      "integration": "Inventoried 12 wiki occurrences; full destination verification pending after tool-call limit.",
+      "references": "Original instructional examples and internal links; no named external source identified in reviewed material.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Scope covers model construction, checks and interpretation."
+    }
+  },
+  "Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows.md": {
+    "sha256": "4ab9eeb55166cf3c34d108b6a75a5a4b4edaf0b594eb9441415e550c88c34cd3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates schema versions, base revisions, atomic publication and acknowledgement.",
+      "depth": "Three-way merges, patch vs replacement, retry identity and recovery.",
+      "application": "Workshop Ledger and simulated persistence failure.",
+      "examples": "Independent changes merge to coil 30 and beacon 60; lamp conflict retained; full replacement fails dependency validation.",
+      "verification": "Real persistence and concurrency not tested.",
+      "readability": "Source headings, introductory sections, selected examples and recent additions inspected; rendered review pending.",
+      "integration": "Inventoried 14 wiki occurrences; full destination verification pending after tool-call limit.",
+      "references": "Official destinations identified in pass 204 and recovery; comprehensive source-claim review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded import and conflict handling scope covered."
+    }
   }
 }

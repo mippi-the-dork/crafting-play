@@ -64,7 +64,7 @@ If your tool supports merging independent changes, the first two can become 30 a
 
 Once the merge is complete, validate the whole result again. Individually acceptable edits can create an invalid relationship when combined. Commit against the current revision, not the original base.
 
-Microsoft's *ETags and concurrency control in Economy v2* describes a related version-checking approach for service writes. See [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|Workshop Ledger]] for a smaller local exercise and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable identities]] for matching records.
+Microsoft's [*ETags and concurrency control in Economy v2*](https://learn.microsoft.com/en-us/xbox/playfab/economy-monetization/economy-v2/tutorials/etags-and-concurrency-control) describes a related version-checking approach for service writes. See [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|Workshop Ledger]] for a smaller local exercise and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable identities]] for matching records.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
 
