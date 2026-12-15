@@ -78,3 +78,18 @@ In a tactical encounter, let an enemy select one of two clearly telegraphed atta
 Now make the same telegraph sometimes resolve into the opposite attack with no further information. The player can no longer reliably choose the response they learned. That might serve a specific deception mechanic if the game establishes how deception works, but it also risks making both observations useless.
 
 Compare the two versions without changing the enemy's damage or attack frequency. Ask players what they expected before acting and how they would respond next time. If they can explain a new rule after the deception, it may have expanded their understanding. If they say the cue can't be trusted at all, investigate whether you've removed the basis for a meaningful decision. See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]].
+
+
+## Decide which uncertainty belongs to the decision
+
+Imagine two routes through a fictional archive. One contains a known obstacle; the other contains a hazard selected from two possible types. Before entering either route, the player can inspect which protective tools are available.
+
+| Information | Established before the choice | Revealed later |
+|---|---|---|
+| Tool behavior | Which hazard each tool counters | Whether the player executes the response correctly |
+| Route rule | The unknown route contains one of two hazards | Which hazard is present |
+| Consequence | Entering commits the player to the route | The resulting time and resource cost |
+
+The player does not need to know the selected hazard beforehand to make a meaningful choice. They do need to understand what uncertainty they are accepting. If the protective tool sometimes fails against its designated hazard without an established exception, the uncertainty has moved from the situation into the rule itself.
+
+Compare predictions before entering and after encountering the hazard. Ask whether the result gives the player a useful basis for a later decision. Use [[Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions|genre conventions]] when prior experience supplies expectations, and [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust|player trust]] when the game contradicts an established commitment.

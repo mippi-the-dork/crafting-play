@@ -4,16 +4,30 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '37 8 * * 1'
 jobs:
   build:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Classify audit scope
+        id: scope
+        env:
+          CP_BEFORE: ${{ github.event.before }}
+        run: |
+          node --test scripts/ci-audit-policy.test.cjs
+          node scripts/ci-audit-policy.cjs
       - uses: actions/setup-node@v4
         with:
           node-version: '22.x'
           cache: npm
+        if: steps.scope.outputs.mode != 'metadata'
       - run: npm ci
+        if: steps.scope.outputs.mode != 'metadata'
       - run: node scripts/audit-content.cjs > content-audit.json
       - uses: actions/upload-artifact@v4
         with:
@@ -27,42 +41,51 @@ jobs:
             maturity-register.csv
             maturity-register.json
       - run: npm test
+        if: steps.scope.outputs.mode != 'metadata'
       - run: npm run build
+        if: steps.scope.outputs.mode != 'metadata'
       - run: node scripts/audit-rendered-links.cjs > rendered-link-audit.json
+        if: steps.scope.outputs.mode != 'metadata'
       - uses: actions/upload-artifact@v4
+        if: steps.scope.outputs.mode != 'metadata'
         with:
           name: rendered-link-audit
           path: rendered-link-audit.json
       - name: Install isolated browser test tooling
+        if: steps.scope.outputs.mode != 'metadata'
         run: |
           mkdir -p "$RUNNER_TEMP/crafting-play-browser"
           printf '%s\n' '{"private":true}' > "$RUNNER_TEMP/crafting-play-browser/package.json"
           npm install --prefix "$RUNNER_TEMP/crafting-play-browser" --no-audit --no-fund playwright@1.56.1
       - run: node "$RUNNER_TEMP/crafting-play-browser/node_modules/playwright/cli.js" install --with-deps chromium
+        if: steps.scope.outputs.mode != 'metadata'
       - name: Browser smoke audit
+        if: steps.scope.outputs.mode != 'metadata'
         run: node scripts/audit-browser.cjs
         env:
           NODE_PATH: ${{ runner.temp }}/crafting-play-browser/node_modules
+          CP_AUDIT_SELECTION: ${{ runner.temp }}/cp-audit-selection.json
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.scope.outputs.mode != 'metadata'
         with:
           name: browser-audit
           path: browser-audit.json
           if-no-files-found: error
       - name: Slice captured presentation images
-        if: always()
+        if: always() && steps.scope.outputs.capture == 'true'
         run: |
           python -m pip install Pillow==11.3.0
           python scripts/test_slice_presentation.py
           python scripts/slice_presentation.py
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.scope.outputs.capture == 'true'
         with:
           name: presentation-review
           path: presentation-review/
+          retention-days: 14
           if-no-files-found: error
       - name: Package selective presentation evidence
-        if: always()
+        if: always() && steps.scope.outputs.capture == 'true'
         run: |
           python - <<'PY'
           import json
@@ -74,29 +97,33 @@ jobs:
               shutil.make_archive(str(root / item["folder"]), "zip", folder)
           PY
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.scope.outputs.capture == 'true'
         with:
           name: presentation-review-index
           path: presentation-review-groups/index.json
+          retention-days: 14
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.scope.outputs.capture == 'true'
         with:
           name: presentation-review-390
           path: presentation-review-groups/*-390.zip
           compression-level: 0
+          retention-days: 14
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.scope.outputs.capture == 'true'
         with:
           name: presentation-review-768
           path: presentation-review-groups/*-768.zip
           compression-level: 0
+          retention-days: 14
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.scope.outputs.capture == 'true'
         with:
           name: presentation-review-1440
           path: presentation-review-groups/*-1440.zip
           compression-level: 0
+          retention-days: 14
           if-no-files-found: error

@@ -1,0 +1,15 @@
+"use strict";
+const {test}=require("node:test");
+const assert=require("node:assert/strict");
+const {classify}=require("./ci-audit-policy.cjs");
+const entry={note:"Game Design/A.md",sha256:"a",url:"/a/index.html",checks:["table"]};
+const old={viewports:[390,768,1440],pages:[entry]};
+const newer={...old,pages:[entry,{...entry,note:"Game Design/B.md",sha256:"b",url:"/b/index.html"}]};
+test("metadata only",()=>assert.deepEqual(classify("push",["docs/maturity-assessments.json"],old,old),{mode:"metadata",notes:[]}));
+test("content keeps browser smoke",()=>assert.deepEqual(classify("push",["src/site/notes/Game Design/A.md"],old,old),{mode:"incremental",notes:[]}));
+test("new presentation request",()=>assert.deepEqual(classify("push",["docs/presentation-review-manifest.json"],old,newer),{mode:"incremental",notes:["Game Design/B.md"]}));
+test("changed request",()=>assert.deepEqual(classify("push",["docs/presentation-review-manifest.json"],old,{...old,pages:[{...entry,sha256:"c"}]}),{mode:"incremental",notes:[entry.note]}));
+test("global rendering changes",()=>assert.equal(classify("push",["src/site/styles/main.scss"],old,old).mode,"full"));
+test("unknown docs path fails open",()=>assert.equal(classify("push",["docs/unknown.md"],old,old).mode,"full"));
+test("viewport changes",()=>assert.equal(classify("push",["docs/presentation-review-manifest.json"],old,{...old,viewports:[390]}).mode,"full"));
+test("manual schedule PR and missing history",()=>{for(const event of ["workflow_dispatch","schedule","pull_request"])assert.equal(classify(event,[],old,old).mode,"full");assert.equal(classify("push",null,null,old).mode,"full");});

@@ -108,6 +108,16 @@ Consider the opposite case: the arch blocks a vehicle route. Show the clearance 
 
 Test whether players understand which constraints are mandatory and which aspects are theirs to decide. For an explicit design of action results, see [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|clear action feedback]].
 
+## Preserve the result without adding a new scoring category
+
+Imagine a construction challenge with a budget of six pieces and a requirement to connect two platforms. A player builds a valid connection with four pieces. Another builds a valid connection with six pieces and a decorative extension. Both meet the mandatory objective.
+
+If the scoring rule rewards unused pieces, the first build earns a higher efficiency score. The second player's decorative choice still deserves an accurate representation in the world. Do not invent a creativity multiplier merely because the second structure looks unusual.
+
+Separate the objective result, the scoring result and the persistent authored outcome. A player should be able to see that their extension exists, understand the efficiency cost and decide whether the trade-off serves their own goal.
+
+Use [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints|player expression and constraints]] to establish the permitted design space and [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback|action feedback]] for the actual placement response. A successful expression system does not have to identify a winning preference.
+
 ## Further reading
 
 - Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009), DiGRA.

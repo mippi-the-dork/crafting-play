@@ -151,6 +151,16 @@ These are proposed rules for the prototype, not a universal interaction standard
 
 See [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|input design]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]].
 
+## Test a context change without remapping the player's intent
+
+A fictional third-person game uses a directional input to move relative to the camera. A lock-on mode instead makes movement relative to the target. Both mappings can be useful, but transitioning between them while the player holds a direction can introduce an unintended movement change.
+
+Specify the transition policy rather than only documenting each mode. For example, a prototype may retain the current world-space movement direction until the stick returns to neutral, then interpret the next input using the new reference frame. A different prototype may immediately adopt the new frame.
+
+Test held input, neutral input and a new input after the transition. Keep movement speed, camera position and obstacle placement equivalent. Record the intended direction, actual direction and the player's ability to explain the change. Don't assume the more familiar mapping is automatically better for the intended combat activity.
+
+Use [[Game Design/Camera Movement and Traversal Design/Control Design for Play|control design for play]] to specify reference frames and [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback|action feedback]] to communicate the transition. Engineering should implement the agreed policy and QA should verify its boundary conditions.
+
 ## Further reading
 
 - Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.

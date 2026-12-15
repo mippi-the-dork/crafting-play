@@ -84,6 +84,16 @@ Bring the prototypes together once the critical assumptions hold. An implementat
 
 Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|the concept test card]] to define the next question. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|prototype validation]] to decide what evidence would justify expanding the prototype.
 
+## Establish the expectation before comparing prototypes
+
+Imagine testing a salvage crane. One prototype automatically attaches to the nearest eligible object; another attaches to the object under the aiming marker. Before either version executes, ask the player which object they expect to attach to and why.
+
+Keep the objects, camera, attachment distance and objective equivalent. Record the expected object, selected object and actual result separately. A player can complete the task by correcting an unexpected attachment without the controls ever matching their initial expectation.
+
+If both versions regularly surprise the player, investigate the available information before choosing an attachment rule. If one version matches expectations but makes the task less interesting, the question has shifted from predictability to the intended activity.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach|intuitive controls]] to specify the chosen behavior and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] to preserve the comparison. The prototype answers a bounded question; it does not establish production readiness.
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997), in *Handbook of Human-Computer Interaction*. The three prototype purposes come from this chapter.

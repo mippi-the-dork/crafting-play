@@ -66,3 +66,14 @@ Before deciding to break a convention, distinguish what the audience brings from
 If experienced players initially predict the wrong behavior but both groups learn the intended rule after the demonstration, the issue may be onboarding rather than the convention itself. If predictions become less accurate after the demonstration, inspect the signals your game uses.
 
 Use the [[Game Design/Genre Dissection/The Convention Subversion Framework|subversion framework]] for the larger trust review; this exercise focuses specifically on the source of an expectation.
+
+
+## Test a convention against the task it supports
+
+A fictional racing game uses the familiar distinction between steering and braking. A proposed variant automatically brakes on sharp corners. It retains the player's steering input but changes the task of managing speed.
+
+Compare the two variants with the same course and vehicle capability. Ask experienced and inexperienced players what they expect the brake control to do, then observe whether the altered rule supports the intended driving activity. A convention can be familiar without being essential to this game's intended challenge.
+
+If the goal is route planning rather than precise vehicle handling, automatic braking may remove a distraction. If the goal is mastering corner entry, the same change may remove an important decision. Record the intended task before deciding whether the deviation is useful.
+
+Use [[Game Design/Genre Dissection/The Convention Subversion Framework|convention subversion]] for the larger review and [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance|predictability and surprise]] to decide which expectations the game should establish reliably.

@@ -151,6 +151,16 @@ Choose which task must work for the intended audience and the current milestone.
 
 Use [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|intuitive controls]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|usability testing]] for the actual interaction evaluation.
 
+## Compare the cost of the problem before counting requests
+
+Suppose eight players request an additional equipment shortcut and two players report that they cannot finish the tutorial because they cannot find the existing equipment control. These are fictional observations from a small test, not population estimates.
+
+The shortcut request may improve expert efficiency. The tutorial problem blocks participation for the affected players. Neither count establishes the priority without knowing the intended audience, milestone and severity of the problem.
+
+Record the blocked task, the consequence of failure, the relevant audience and the cost of a candidate change. If the current milestone requires new players to complete onboarding independently, test discoverability first. If the game already satisfies that requirement and expert execution is the current risk, the shortcut may become the more useful investigation.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping|iterative prototyping]] to compare candidate changes and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to avoid treating a small preference sample as a market-wide conclusion.
+
 ## Further reading
 
 - Stephen Boyd Davis and Christina Carini, *Constructing a Player-Centred Definition of Fun for Video Games Design*, HCI 2004 proceedings.

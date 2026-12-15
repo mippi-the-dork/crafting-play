@@ -157,6 +157,23 @@ Define what happens if a player revisits the rescue site after taking the shortc
 
 Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states and dependencies]] to specify these conditions rather than adding another narrative branch to solve each exception.
 
+## Test the order of events when branches reconnect
+
+Extend the repair bay example with a fictional rule: the repair is available only when the rescued mechanic has arrived and the player has supplied one spare part. These facts can become true in either order.
+
+| Mechanic present | Part supplied | Repair available |
+|---|---|---|
+| No | No | No |
+| Yes | No | No |
+| No | Yes | No |
+| Yes | Yes | Yes |
+
+Assume both facts persist once established. Supplying the part early must not discard it simply because the mechanic is absent. Arrival must not grant the repair twice if the part was already supplied. Specify a separate consumed or claimed state for the repair result.
+
+Test both event orders, repeated arrival notifications and loading a save after either condition is met. The shared repair bay should react to the relevant facts, not require a separate narrative branch for each order of events.
+
+Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest dependencies]] to specify the state and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] to define which system commits the reward. The fictional example illustrates a state contract, not a requirement to use a particular narrative tool.
+
 ## Further reading
 
 - Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009), DiGRA.
