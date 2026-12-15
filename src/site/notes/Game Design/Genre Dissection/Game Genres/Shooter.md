@@ -279,3 +279,19 @@ Persistent inventories connect matches to a larger economy. Test starting player
 **ARC Raiders (2025)**: PvPvE extraction combines threats from other players and machines with resource recovery. Study how competing threat types affect the choice to leave.
 
 [[Game Design/Camera Movement and Traversal Design/First-Person Camera Design\|First-person camera design]] and [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|third-person camera design]] explore view and input relationships that affect aiming and combat.
+
+
+## Evaluate target priority rather than only damage output
+
+A fictional arena encounter presents two target types. A support unit restores four health per second to a nearby defender; the defender attacks the player. Assume the defender begins at 20 health, the player's weapon delivers six damage per second continuously, and the support effect remains active while the support unit survives.
+
+| Condition | Net defender health loss per second | Idealized time to defeat |
+|---|---:|---:|
+| Support effect active | 2 | 10 seconds |
+| Support effect removed | 6 | 3.33 seconds |
+
+If defeating the support unit takes three seconds, the second approach takes approximately 6.33 seconds in total under these assumptions. It may be preferable even before considering incoming damage. However, if reaching the support unit requires exposure to a different threat, the time comparison alone cannot establish the best tactic.
+
+Prototype the encounter with both targets readable before increasing their health or damage. Observe whether players notice the relationship and choose targets deliberately. If players attack the defender indefinitely because they cannot identify the restoration effect, investigate feedback before changing the numbers.
+
+Use [[Game Design/Combat Design/Combat Loops and Decision Making|combat decision making]] and [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback|action feedback]] to communicate the relationship between target choice and consequence.

@@ -262,3 +262,20 @@ Keep patrol behavior and hiding permissions constant. Record whether players rec
 The first version can support tension through an unknown threat. The second may add confusion about the player's own capabilities. Both can produce hesitation, so hesitation alone does not establish which experience you created.
 
 See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|AI knowledge]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics|emotional measurement]].
+
+
+## Distinguish a safe state from a temporary absence of danger
+
+A fictional horror encounter has a locked refuge and an ordinary alcove. The creature cannot enter the locked refuge under the stated rules, but it can search the alcove. Both spaces might be quiet at the moment the player enters.
+
+| Location | Current threat visible? | Threat can enter? |
+|---|---|---|
+| Locked refuge | No | No |
+| Ordinary alcove | No | Yes |
+| Exposed corridor | Possibly | Yes |
+
+If the intended experience requires recovery, the refuge needs a dependable state that the player can learn. Silence alone should not promise safety. If the design later introduces an exception, establish what changed rather than making every earlier cue meaningless.
+
+Test entry, retreat, a creature searching nearby and a checkpoint reload. Record whether the player understands the distinction before relying on it. A player may remain anxious in a refuge despite recognizing its rules; their emotional report is distinct from whether the state contract worked.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences|emotional pacing]] to plan recovery opportunities and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search|stealth detection and search]] to specify the creature's permitted behavior.

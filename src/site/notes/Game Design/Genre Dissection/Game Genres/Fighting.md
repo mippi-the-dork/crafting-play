@@ -229,3 +229,20 @@ For this simplified example, the first active frame occurs at the stated startup
 
 > [!EXAMPLE]- Why doesn't the quick strike punish?
 > If the blocked attack pushes the defender outside the quick strike's reach, the timing can be favorable without a successful punish. Test the available response at the actual spacing.
+
+
+## Compare the decision before balancing the damage
+
+A fictional fighter has a quick strike and a slower advancing strike. The opponent can block or retreat. The quick strike starts in four simulation frames and reaches one unit; the advancing strike starts in eight frames and reaches two units. Assume fixed opponent spacing until the attack connects for this isolated comparison.
+
+| Starting distance | Quick strike in reach? | Advancing strike in reach? |
+|---|---|---|
+| 0.8 units | Yes | Yes |
+| 1.5 units | No | Yes |
+| 2.5 units | No | No |
+
+Suppose the opponent has a six-frame recovery window. The quick strike can punish at 0.8 units under the simplified timing assumptions. At 1.5 units, the advancing strike reaches but does not fit the window. Increasing its damage does not resolve that timing problem.
+
+Test spacing and timing independently before changing damage, meter cost or other rewards. Then add actual movement, collision, active frames and opponent responses. The useful decision may be whether to punish immediately or reposition for a later exchange.
+
+Use [[Game Design/Combat Design/Combat Design Fundamentals|combat fundamentals]] and [[Game Design/Genre Dissection/The Convention Subversion Framework|convention subversion]] to distinguish deliberate departures from familiar defensive rules from inconsistent response windows.

@@ -207,3 +207,22 @@ Presenting more instances of 2, 4, 8 won't resolve that ambiguity. A fourth valu
 
 > [!TIP] Write the competing interpretation
 > Before testing, record one plausible incorrect rule that the existing clues support. Choose a clue that separates it from the intended rule. Observe whether players revise their reasoning, rather than simply whether they finish.
+
+
+## Verify that a hint preserves the remaining reasoning
+
+A fictional logic puzzle contains three switches, A, B and C. Exactly two must be on. A separate clue establishes that A and B cannot both be on.
+
+| Candidate pair | Exactly two on? | A and B not both on? |
+|---|---|---|
+| A and B | Yes | No |
+| A and C | Yes | Yes |
+| B and C | Yes | Yes |
+
+The clues leave two valid candidates. If the author intends A and C as the unique answer, another constraint is necessary. A hint that says C must be on is logically implied by the existing clues and does not distinguish the remaining candidates. A clue that B must be off resolves the ambiguity but also reveals the final distinction directly.
+
+Decide whether the puzzle needs a unique solution or can accept either valid arrangement. If it requires another inference, design evidence that lets the player derive the missing distinction rather than simply stating the answer.
+
+Test the hint at the point where the player is stuck. Record which candidates they have eliminated and why. A hint that helps a player who has not understood the first constraint may be redundant for someone who has already narrowed the possibilities.
+
+Use [[Game Design/Puzzle Design/Puzzle Design|puzzle design]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|observing player behavior]] to distinguish progress in reasoning from completion alone.

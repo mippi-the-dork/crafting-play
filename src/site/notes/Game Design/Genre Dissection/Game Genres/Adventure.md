@@ -170,3 +170,21 @@ Budget route-specific writing, voice work, art and localization. Reusing scenes 
 [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|Traversal mechanics]] and [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|environmental communication]] help connect exploration to character capabilities.
 
 [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|Exploration loops]] and [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|landmarks]] support discovery across a connected world.
+
+
+## Separate discovery from authorization
+
+A fictional investigation asks the player to enter a maintenance room. A note identifies which cabinet contains the access card; a second clue explains why the cabinet was moved. The player might find the card by searching before reading either clue.
+
+| Player state | Proposed access rule |
+|---|---|
+| Neither clue read, card absent | Cannot open the room |
+| Both clues read, card absent | Cannot open the room |
+| Card acquired before clues | Can open the room |
+| Card acquired after clues | Can open the room |
+
+In this version the access card authorizes entry. The clues support discovery but are not mandatory flags. If the quest instead requires both clues to establish that the player understands a particular fact, document that different requirement and make it readable.
+
+Test all four states, then revisit the clue locations after opening the room. Check that the quest does not regress or grant duplicate rewards. A player who finds a solution early has not necessarily bypassed the intended experience; they may have explored successfully. Conversely, finding the card does not prove they understood the story.
+
+Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest states and dependencies]] for the progression contract and [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery|exploration loops]] to decide whether the clues support meaningful investigation.

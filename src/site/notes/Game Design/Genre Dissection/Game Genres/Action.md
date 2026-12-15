@@ -584,6 +584,23 @@ Blobfish uses short arena waves separated by shops. The game entered Early Acces
 | Halls of Torment | Horde survival and retro RPG associations | Quests, traits and class differences | Presentation and long-term progression can support a distinct player fantasy. |
 | Brotato | Short wave-based arena combat | Multiple weapons and interval shops | Separating combat and build decisions changes pacing and attention. |
 
+
+## Preserve the action challenge as mastery improves
+
+A fictional platforming encounter requires a player to cross three moving platforms. Each crossing uses the same jump, but the timing demands differ. The first platform pauses at the departure point, the second moves continuously and the third changes direction midway through its path.
+
+| Crossing | What the player must learn | What should stay dependable |
+|---|---|---|
+| First | Judge the jump's reach | Jump height and input response |
+| Second | Anticipate a moving landing point | Air control and collision rules |
+| Third | Account for a change in platform velocity | The same jump and landing rules |
+
+Suppose the second crossing offers a 0.4-second departure window every two seconds. The third offers a 0.2-second window every two seconds. Narrowing the window increases timing precision, but does not necessarily introduce another decision. Changing the movement pattern may instead require the player to interpret a different situation.
+
+Test a version that only narrows the departure window and another that retains the wider window while changing the platform behavior. Record what players observe, when they commit and why they miss. If a player understands the pattern but consistently misses the input, that is a different problem from failing to understand where the platform will be.
+
+Use [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities|traversal mechanics]] to establish the movement contract and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework|the fantasy framework]] to determine whether increased execution demands support the intended experience.
+
 ## Further Reading
 
 Fabricatore, Carlo, Miguel Nussbaum, and Ricardo Rosas (2002). *Playability in Action Videogames: A Qualitative Design Model*. Human-Computer Interaction, 17, 311-368.
