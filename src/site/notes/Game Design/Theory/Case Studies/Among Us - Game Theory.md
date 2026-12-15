@@ -218,6 +218,26 @@ But two players repeating the same observation don't provide two independent obs
 
 Use the same fictional hidden roles when comparing these variants, and don't introduce actual misconduct into the session. Change what the players can know rather than changing who is guilty. Measure correct and incorrect identifications, participation and whether players can explain their reasoning.
 
+## Test whether the same clue means the same thing under different rules
+
+Return to the fictional four-suspect example with one hostile player. The prior probability that a particular suspect is hostile is 25%. A hostile player produces the clue 80% of the time.
+
+Now compare three rule configurations that change how often an innocent player can produce that same clue. The observed action itself has not changed.
+
+| Clue probability for an innocent player | Chance the clue appears | Chance the suspect is hostile given the clue |
+|---:|---:|---:|
+| 10% | 27.5% | 72.7% |
+| 20% | 35% | 57.1% |
+| 40% | 50% | 40% |
+
+The last configuration makes the clue less diagnostic, even though hostile players produce it just as frequently. A player who learned its meaning in the first configuration may draw an unjustifiably strong conclusion in the third.
+
+These are invented probabilities, not measurements of Among Us roles or settings. The design problem applies to a hidden-role prototype in which a new legitimate ability makes a formerly unusual action more common.
+
+Define which actions each role can perform, communicate the enabled rules before play and preserve the intended secrecy of individual assignments. Test experienced players switching between configurations as well as newcomers learning each configuration. Record the observed action, the applicable rule, the player's interpretation and the eventual identification. A correct guess doesn't establish that the player understood the evidence.
+
+For a controlled paper exercise, use 40 fictional cases per configuration: 10 hostile and 30 innocent. In each, eight hostile cases produce the clue, while three, six or twelve innocent cases do. Give learners the cases and ask them to explain why the same clue supports different conclusions. See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|testing player understanding]].
+
 ### References
 
 Innersloth, [*Among Us* official game overview](https://www.innersloth.com/games/among-us/) and [*FAQ*](https://www.innersloth.com/faq/). John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] for further study of repeated interactions.

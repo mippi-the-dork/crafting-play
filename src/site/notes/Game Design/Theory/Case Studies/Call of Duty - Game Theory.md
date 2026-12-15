@@ -199,6 +199,29 @@ The player who leaves immediately might surrender useful time on the old point; 
 
 Greybox two routes with different exposure and travel times. Run the same objective configuration twice, changing only the travel time of one route. Ask whether the team can still split its attention between finishing the old objective and preparing the new one.
 
+## Compare readiness probability rather than average travel time
+
+Extend the earlier fictional objective rotation. The next point activates in 12 seconds, and positioning takes three seconds after arrival. Two routes offer different travel-time distributions.
+
+| Route | Possible travel times | Probability of each time |
+|---|---|---|
+| Direct | 6 or 12 seconds | 50% each |
+| Covered | 9 seconds | 100% |
+
+Both routes average nine seconds of travel, so both average twelve seconds including preparation. If the player leaves immediately, however, the direct route produces readiness at either nine or fifteen seconds. The covered route produces readiness at exactly twelve seconds.
+
+| Leave after | Direct: ready by activation | Covered: ready by activation |
+|---:|---:|---:|
+| 0 seconds | 50% | 100% |
+| 2 seconds | 50% | 0% |
+| 4 seconds | 0% | 0% |
+
+The covered route has greater modeled reliability when the player leaves immediately. Two seconds later it no longer meets the deadline, while the direct route retains a chance of arriving in time. The same average travel time can therefore support different choices depending on the remaining time.
+
+This does not establish that a route is safer, produces more score or is the best choice overall. The probabilities are fictional and fixed for this exercise. Opponent decisions, teammate coverage, available recovery options and the value of the old objective can alter the result.
+
+In a greybox, hold objective timing constant while varying travel-time uncertainty. Record departure, arrival, readiness and actual scoring separately. A player arriving on time but unable to influence the objective has a different problem from a player who misread the deadline. Compare how clearly the game communicates route commitments and remaining time. See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|outcome distributions]] and [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|traversal networks]].
+
 ### References
 
 Activision, official Modern Warfare III (2023) guides: [Multiplayer: How to Play](https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-III-training-multiplayer-how-to-play), [Hardpoint](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-hardpoint), [Domination](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-domination), [Search & Destroy](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-guides-modes-search-destroy), [Weapons and Loadouts](https://www.callofduty.com/guides/multiplayer-pre-game/call-of-duty-modern-warfare-III-campaign-play-guides-weapons-loadouts), and [In-Game Terms](https://www.callofduty.com/guides/getting-started/call-of-duty-modern-warfare-iii-play-guides-getting-started-in-game-terms). These describe specific player-facing rules rather than internal algorithms.

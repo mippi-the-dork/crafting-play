@@ -305,6 +305,26 @@ When fewer than 12 trees remain, the harvest rule must change or the attempt fai
 
 See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|Scarcity and Resource Management]] for resource conservation and recovery.
 
+## Specify who receives resources when demand exceeds supply
+
+Return to the fictional renewable pool with a capacity of 12, four units of regeneration after each round and two players requesting four units each. After two unrestricted rounds, four units remain at the start of the third round.
+
+Consider three allocation policies for that third round, assuming requests arrive in A-then-B order.
+
+| Policy | A receives | B receives | Stock after regeneration |
+|---|---:|---:|---:|
+| First accepted request has priority | 4 | 0 | 4 |
+| Equal share of available stock | 2 | 2 | 4 |
+| Reserve two units for each participant | 2 | 2 | 4 |
+
+The policies produce the same closing stock but different access guarantees. Equal sharing in this example assumes requests can be collected before settlement. A reservation rule instead establishes an entitlement in advance. Specify whether unused reservations can be claimed by someone else.
+
+Now consider a round with opening stock of four in which A requests only one unit and B requests four. A reservation rule with no redistribution allocates one to A and two to B, leaving one unused before regeneration and five afterward. A work-conserving rule that releases unused reservations to unmet requests allocates one to A and three to B, leaving four after regeneration. Neither rule creates extra resources; the difference is how much of the available stock is used.
+
+For the prototype, track requested quantities, accepted quantities, unused reservations and opening and closing stock. Specify whether allocation occurs simultaneously or in an ordered transaction, how partial requests are handled and what happens if a participant leaves before settlement. Test repeated rounds and new participants rather than judging a policy from one distribution alone.
+
+These are hypothetical server rules, not vanilla Minecraft behavior. The design team owns the allocation policy and communication of resource access; engineering determines how to enforce settlement reliably. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|scarcity and resource management]].
+
 ### References
 
 Mojang Studios, [*All Game Modes in Minecraft*](https://help.minecraft.net/hc/en-us/articles/360058743992-Minecraft-Differences-Between-Creative-Survival) and [*Spawning and Dying in Minecraft*](https://www.minecraft.net/en-us/article/spawning-and-dying). Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Robert Axelrod and William D. Hamilton (1981), [*The Evolution of Cooperation*](https://doi.org/10.1126/science.7466396). John Maynard Smith and George R. Price (1973), [*The Logic of Animal Conflict*](https://www.nature.com/articles/246015a0). Daniel Kahneman and Amos Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*. The server scenarios and numerical payoffs are original illustrative models.
