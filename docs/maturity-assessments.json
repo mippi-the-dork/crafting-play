@@ -11936,5 +11936,179 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied guidance and comparisons present; complete editorial, reference and representative practical review pending."
     }
+  },
+  "Game Design/Genre Dissection/Genre Dissection.md": {
+    "sha256": "33d1274c91af450b633c619f1a6d74b63a02064f4d38a0e1dc17e0079499fbad",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused review of distinctions and recent instructional additions; comprehensive historical, research and commercial claims remain pending.",
+      "depth": "Distinguishes genre families, activity, experience, structure and central learning problems.",
+      "application": "Prototype a complete delivery and compare traversal versus route planning; identify the principal learning demand.",
+      "examples": "Lighthouse premise mapped to different core loops; courier versions share setting and differ in learning demand.",
+      "verification": "Illustrative comparisons reviewed; representative implementation and learner evidence pending.",
+      "readability": "Source structure and recent examples reviewed; direct rendered review and full line edit pending.",
+      "integration": "All 85 wiki occurrences matched to 464-path inventory; 35/35 exact heading occurrences checked against pinned target sources in bounded batches. Rendered navigation not independently rechecked.",
+      "references": "10 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; comprehensive editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/Genre Glossary.md": {
+    "sha256": "6aa431a93e614047fd714e6947af181038014b1950cad37ce32362065d53330a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused review of distinctions and recent instructional additions; comprehensive historical, research and commercial claims remain pending.",
+      "depth": "Distinguishes genre, mechanic, theme, purpose and scale of description rather than treating all labels as mutually exclusive.",
+      "application": "Record game version, mode, observed rule and scale when researching comparable games.",
+      "examples": "Tactical campaign with rhythm crafting demonstrates why a local mechanic need not define the whole game.",
+      "verification": "Illustrative comparisons reviewed; representative implementation and learner evidence pending.",
+      "readability": "Source structure and recent examples reviewed; direct rendered review and full line edit pending.",
+      "integration": "All 212 wiki occurrences matched to 464-path inventory; 178/178 exact heading occurrences checked against pinned target sources in bounded batches. Rendered navigation not independently rechecked.",
+      "references": "2 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; comprehensive editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/The Convention Subversion Framework.md": {
+    "sha256": "85a4af3802b94de3556fa329da97a153d40dc8f169d3d61733f433fac5ddcd40",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused review of distinctions and recent instructional additions; comprehensive historical, research and commercial claims remain pending.",
+      "depth": "Separates convention function, established expectations, surprise and trust; explicitly limits local heuristic.",
+      "application": "Compare original cue, removed cue and replacement observation record with fixed visibility rules.",
+      "examples": "Visible, previously observed and never observed enemies; distinguishes rule surprise from outcome surprise.",
+      "verification": "Illustrative comparisons reviewed; representative implementation and learner evidence pending.",
+      "readability": "Source structure and recent examples reviewed; direct rendered review and full line edit pending.",
+      "integration": "All 15 wiki occurrences matched to 464-path inventory; 1/1 exact heading occurrences checked against pinned target sources in bounded batches. Rendered navigation not independently rechecked.",
+      "references": "6 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; comprehensive editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint.md": {
+    "sha256": "8a7f9cc481b989081e8f6a5b7a1e6ed58bf5c21ad5c2956496879f6754268c66",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused review of distinctions and recent instructional additions; comprehensive historical, research and commercial claims remain pending.",
+      "depth": "Distinguishes prototype dependencies, reusable authoring, integration and compatibility space.",
+      "application": "Prototype costly representative combinations and estimate incremental variation by discipline.",
+      "examples": "Six routes, three vehicles, two weather states yield 36 combinations; four excluded leaves 32.",
+      "verification": "Illustrative comparisons reviewed; representative implementation and learner evidence pending.",
+      "readability": "Source structure and recent examples reviewed; direct rendered review and full line edit pending.",
+      "integration": "All 22 wiki occurrences matched to 464-path inventory; 1/1 exact heading occurrences checked against pinned target sources in bounded batches. Rendered navigation not independently rechecked.",
+      "references": "4 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; comprehensive editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/The Hybridization Collision Matrix.md": {
+    "sha256": "d64ed5f7081bcd0e4974ccc1e77c4709c12b119214aeecbb0918dce32a16185d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused review of distinctions and recent instructional additions; comprehensive historical, research and commercial claims remain pending.",
+      "depth": "Distinguishes cosmetic and systemic hybridization, resource loops, timing and incentive conflicts; local heuristic limitations explicit.",
+      "application": "Trace complete resource cycles and compare changed rewards or planning timing with other rules fixed.",
+      "examples": "Expedition and construction produce net +1 supply and +1 salvage; reduced output changes supply to -1.",
+      "verification": "Illustrative comparisons reviewed; representative implementation and learner evidence pending.",
+      "readability": "Source structure and recent examples reviewed; direct rendered review and full line edit pending.",
+      "integration": "All 18 wiki occurrences matched to 464-path inventory; 2/2 exact heading occurrences checked against pinned target sources in bounded batches. Rendered navigation not independently rechecked.",
+      "references": "3 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; comprehensive editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/The Player Fantasy Motivation Framework.md": {
+    "sha256": "9e1c18968681984da95908f73f97846a156c747694ec5794d837e0ad7ba9f94e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused review of distinctions and recent instructional additions; comprehensive historical, research and commercial claims remain pending.",
+      "depth": "Distinguishes intended role, motivation, actual player-owned work and observed behavior; limits scorecards as heuristics.",
+      "application": "Compare automated, assisted and manual planning on equivalent incidents; use fantasy alignment worksheet.",
+      "examples": "Disaster-response coordinator comparison and Marsh Warden worked example connect role to decisions.",
+      "verification": "Illustrative comparisons reviewed; representative implementation and learner evidence pending.",
+      "readability": "Source structure and recent examples reviewed; direct rendered review and full line edit pending.",
+      "integration": "All 43 wiki occurrences matched to 464-path inventory; 20/20 exact heading occurrences checked against pinned target sources in bounded batches. Rendered navigation not independently rechecked.",
+      "references": "7 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; comprehensive editorial and representative practical verification pending."
+    }
   }
 }

@@ -5360,6 +5360,84 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Genre Dissection.md",
+      "sha256": "33d1274c91af450b633c619f1a6d74b63a02064f4d38a0e1dc17e0079499fbad",
+      "url": "/game-design/genre-dissection/genre-dissection/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Genre Glossary.md",
+      "sha256": "6aa431a93e614047fd714e6947af181038014b1950cad37ce32362065d53330a",
+      "url": "/game-design/genre-dissection/genre-glossary/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/The Convention Subversion Framework.md",
+      "sha256": "85a4af3802b94de3556fa329da97a153d40dc8f169d3d61733f433fac5ddcd40",
+      "url": "/game-design/genre-dissection/the-convention-subversion-framework/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint.md",
+      "sha256": "8a7f9cc481b989081e8f6a5b7a1e6ed58bf5c21ad5c2956496879f6754268c66",
+      "url": "/game-design/genre-dissection/the-genre-execution-and-scoping-blueprint/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/The Hybridization Collision Matrix.md",
+      "sha256": "d64ed5f7081bcd0e4974ccc1e77c4709c12b119214aeecbb0918dce32a16185d",
+      "url": "/game-design/genre-dissection/the-hybridization-collision-matrix/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/The Player Fantasy Motivation Framework.md",
+      "sha256": "9e1c18968681984da95908f73f97846a156c747694ec5794d837e0ad7ba9f94e",
+      "url": "/game-design/genre-dissection/the-player-fantasy-motivation-framework/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
