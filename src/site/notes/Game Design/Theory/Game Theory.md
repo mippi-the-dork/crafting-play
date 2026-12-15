@@ -164,3 +164,19 @@ The exercises use fictional values so you can change one assumption at a time. F
 
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press.
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
+
+## Decide what belongs in the model before choosing the mathematics
+
+Suppose you're designing a cooperative extraction game. A team must choose when to leave a dangerous area. Consider three versions of that decision.
+
+| Situation | Useful starting model |
+|---|---|
+| A single player chooses a route with a known hazard probability | Decision under uncertainty |
+| Two players choose independently whether to wait for one another | Strategic interaction |
+| A team leader assigns everyone to routes to minimize total travel time | Constrained optimization |
+
+The activity looks similar in all three cases. What changes is who makes the decision, what the outcome depends on, and whether another decision-maker can respond. If the hazard itself learns and responds to the player's choices, the first model may need to change. If teammates cannot actually follow the leader's assignment, the third model has omitted a relevant constraint.
+
+Before choosing a mathematical technique, write a sentence identifying the decision you want to improve. Then identify the smallest unit that can make an independent choice. A team can be treated as one player in a match-level model without assuming its members share identical objectives in a separate contribution model.
+
+Try the same exercise on a feature you are developing. Make one assumption explicit, remove it, and identify whether the existing model still answers your question. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] and [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance#Record the assumptions before solving|the model card]].

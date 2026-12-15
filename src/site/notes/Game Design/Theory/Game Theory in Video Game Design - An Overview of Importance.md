@@ -299,3 +299,20 @@ See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Dist
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
 - Bartle, Richard (1996). [*Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*](https://mud.co.uk/richard/hcds.htm). Journal of MUD Research, 1(1).
 - Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press. Separate player-centered design and testing methods.
+
+## Find out whether information is worth its cost
+
+Return to the shield example. Let p be the probability that the rival carries a shield. The expected payoff from attacking directly is 6 - 9p. Flanking returns 1. Attacking is preferable when p is less than 5/9; flanking is preferable above that threshold. At the threshold, the two choices have equal modeled value.
+
+The prior shield probability is 0.4, so attacking without checking the cue is worth 2.4 units. Now suppose the player can inspect the cue before committing.
+
+| Observation | Probability | Preferred action | Conditional expected payoff |
+|---|---:|---|---:|
+| Shield-like cue | 0.45 | Flank | 1 |
+| No shield-like cue | 0.55 | Attack | 48/11 |
+
+The expected payoff of following this policy is 0.45(1) + 0.55(48/11) = 2.85. Compared with attacking without the cue, the information is worth 0.45 utility units before its cost. If examining the cue costs 0.5 units, the net value becomes 2.35, below the original 2.4. If it costs 0.2 units, the net value is 2.65.
+
+These results assume the cue is available before commitment, the payoff scale includes comparable costs, the underlying probabilities stay fixed and inspecting the cue doesn't otherwise change the situation. If the rival can notice the inspection and change equipment, the calculation no longer describes the entire interaction.
+
+For a prototype, vary the time required to inspect a cue without changing its reliability. Record whether players notice it, understand it, and can act on it before commitment. Don't infer from the theoretical value that players will choose to inspect it. See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|expected value]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model|Clarity]].

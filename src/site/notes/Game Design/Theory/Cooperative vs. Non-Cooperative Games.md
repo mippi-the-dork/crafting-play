@@ -405,3 +405,24 @@ See [[Game Design/Multiplayer Design/Shared Objectives and Resources#Settle a sh
 - Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapters 13 and 14 for the core and Shapley value. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
 - Shapley, Lloyd S. (1953). [*A Value for n-Person Games*](https://doi.org/10.1515/9781400881970-018). In *Contributions to the Theory of Games II*, 307-318. Princeton University Press.
 - Games in the examples are Crafting Play's illustrative design readings, not claims about the developers' use of formal game theory. Exact rules vary by edition and mode.
+
+## Separate contribution-based allocation from coalition stability
+
+Return to the modified salvage example where the surveyor's solo value increases from 1 to 3. The revised Shapley allocation is (26/6, 17/6, 17/6). Its components sum to 10, but the surveyor receives less than the 3 they could earn alone.
+
+That doesn't mean no stable distribution exists. Consider (4, 3, 3).
+
+| Coalition | Allocation | Independent value | Can improve by leaving? |
+|---|---:|---:|---|
+| A | 4 | 2 | No |
+| B | 3 | 1 | No |
+| C | 3 | 3 | No |
+| A + B | 7 | 7 | No |
+| A + C | 7 | 5 | No |
+| B + C | 6 | 3 | No |
+
+The allocation distributes all 10 credits and satisfies every coalition constraint. The core is nonempty even though the revised Shapley allocation falls outside it.
+
+This is a useful distinction for game designers. A system that distributes rewards according to modeled contribution and a system that ensures participants have an incentive to remain together are solving different problems. Neither automatically determines what players perceive as fair.
+
+Use the model to compare candidate reward policies before implementing one. In a prototype, record the roles players actually choose, whether groups form, why members leave, and what those members believe their alternatives are. If rewards cannot be transferred or if leaving carries a separate cost, include that in the model rather than silently applying these credit allocations. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives|reward design]] and [[Game Design/Multiplayer Design/Team Composition and Player Roles|team roles]].

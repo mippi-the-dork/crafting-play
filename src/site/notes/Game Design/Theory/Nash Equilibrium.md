@@ -380,3 +380,25 @@ For either action by the other player, conserving gives the larger personal payo
 Change the mutual contribution payoff to (5, 5), leaving the other entries unchanged. Both contributing becomes another pure-strategy equilibrium, while both conserving remains one. The revised game also has a mixed equilibrium; identifying pure equilibria alone is not a complete solution.
 
 The design question is whether the incentives support the intended team behavior, not whether an equilibrium exists. See [[Game Design/Theory/Repeated Games and Strategies|repeated games]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared resources]].
+
+## A mixed equilibrium is not a target selection rate
+
+Return to the route-splitting example where the two pure equilibria put players on different routes. If the other player chooses Short with probability p, the expected payoffs are:
+
+- Short: 1p + 4(1 - p) = 4 - 3p.
+- Long: 3p + 2(1 - p) = 2 + p.
+
+Equating them gives p = 1/2, and either action earns an expected 2.5. When both players independently randomize this way, half of the outcomes put both on the same route.
+
+Compare that with a group that uses a shared signal to assign opposite routes with equal frequency. Each player still selects Short half the time across encounters, but the group never chooses the same route. Under the stated payoffs, each player averages 3.5 rather than 2.5. Each recommended action is a best response to the other player's assigned action.
+
+| Behavior | Short usage per player | Both on same route | Expected payoff per player |
+|---|---:|---:|---:|
+| Independent equal randomization | 50% | 50% | 2.5 |
+| Shared complementary assignment | 50% | 0% | 3.5 |
+
+Identical marginal selection rates can therefore conceal different joint behavior. This second example depends on a reliable shared assignment signal and corresponds to a correlated strategy rather than independent mixing. It isn't a prediction that real players will follow the signal.
+
+When analyzing a multiplayer prototype, record paired choices in the same encounter, not just separate selection totals. Test the signal's readability, the opportunity to deviate and the cost of coordinating. See [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared objectives]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].
+
+In the shared-defense exercise above, the revised mutual contribution payoff of 5 creates an additional mixed equilibrium. Contributing yields 5p and conserving yields 4p + 1(1 - p) = 1 + 3p, where p is the other player's contribution probability. They are equal at p = 1/2. Both pure equilibria still exist. Raising the shared reward has introduced an incentive to coordinate, but hasn't removed the incentive to conserve when the other player conserves.
