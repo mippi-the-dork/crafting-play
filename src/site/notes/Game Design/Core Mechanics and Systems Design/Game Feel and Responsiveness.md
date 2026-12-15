@@ -6,7 +6,7 @@
 
 A mechanic can follow the correct rules and still feel wrong. The character might take too long to react, the camera might hide the landing spot or the game might fail to communicate that a hit connected. Before tuning damage or jump height, work out which part of the interaction is causing the problem. [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|Spatial metrics]] helps separate a movement tuning problem from a geometry or camera problem. [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility testing]] helps identify input or feedback barriers that a standard control test may miss. [[Game Design/Combat Design/Combat Game Feel\|Combat game feel]] looks specifically at input, accepted contact, hit reactions and the perceived force of an action. [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input design]] covers mapping, buffering and differences in input needs.
 
-Steve Swink's *Game Feel* examines the experience of real-time control and simulated motion, including the contribution of polish. Here we're using game feel to discuss how the player experiences an action through response, movement and feedback.
+Steve Swink's [*Game Feel*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) examines the experience of real-time control and simulated motion, including the contribution of polish. Here we're using game feel to discuss how the player experiences an action through response, movement and feedback.
 
 A useful way to isolate a movement problem is to work through [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] and use [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning and playtesting]] to compare input, character behavior and camera information separately.
 
@@ -175,7 +175,7 @@ For a designer-facing audio handoff and cue timing example, see [[Game Design/Ga
 ## Further reading
 
 - Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (publisher edition copyright 2009).
-- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/donald-a-norman/the-design-of-everyday-things/9780465050659/?lens=basic-books), revised edition (2013).
 
 [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation and smoothing]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|frame independence]] support consistent motion and feedback, but they still need playtesting.
 

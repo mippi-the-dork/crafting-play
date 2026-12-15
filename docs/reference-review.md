@@ -189,3 +189,17 @@ Linked previously missed Microsoft PlayFab ETags and concurrency control in Econ
 ## Design Tooling reference follow-up, pass 206
 
 Linked the previously missed repeated Katharine Neil GDC attribution in Tool Workflow Testing and Adoption using the existing official destination. Identified an additional pre-existing Epic Automation Test Framework link in Design Test Fixtures and Regression Checks; normalized the two links to the same documentation URL. The prior occurrence and reference-bearing chapter counts were incomplete; full reference inventory and claim review remain pending. No new publication destination introduced.
+
+## Core Mechanics and Systems Design reference reconciliation, pass 209
+
+Inventoried six remaining unassessed chapters; five reference-bearing chapters, one original paper exercise. Added three inline attribution links, normalized Adams/Dormans publisher destination, updated Norman publisher link and used official ScienceDirect and DiGRA publication records for Houde/Hill and Jerrett et al. 13 external link occurrences across 9 destinations in the five chapters. MIT Press, Peachpit, Hachette and ScienceDirect publication metadata confirmed from indexed official records. GDC Vault session listing, Greenwich research archive, White Rose research archive and DiGRA abstract opened. Routledge indexed listing confirms Swink edition metadata but direct access failed; retained existing publisher URL without claiming accessibility. Cole et al. abstract confirms review-based methodology; DiGRA abstract confirms synthesis of design principles rather than empirical player outcomes. No full book, paper or talk review claimed. Existing fourteen assessed discipline sources unchanged. No public maturity changes. Next: six remaining formal maturity assessments.
+
+- https://mitpress.mit.edu/9780262240451/rules-of-play/
+- https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946698
+- https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282
+- https://gdcvault.com/play/1026606/Forgiveness-Mechanics-Reading-Minds-for
+- https://www.hachettebookgroup.com/titles/donald-a-norman/the-design-of-everyday-things/9780465050659/?lens=basic-books
+- https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780444818621500820
+- https://gala.gre.ac.uk/id/eprint/36658/
+- https://eprints.whiterose.ac.uk/id/eprint/130555/
+- https://dl.digra.org/index.php/dl/article/view/1158

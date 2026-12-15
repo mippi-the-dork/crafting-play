@@ -6,7 +6,7 @@
 
 A puzzle asks the player to find a way to open a gate. A story asks whether the player should open that gate at all. You can make either problem harder without changing the other.
 
-Tom Cole, Paul Cairns and Marco Gillies examined the language of critics' reviews of core and avant-garde games in their 2015 paper *Emotional and Functional Challenge in Core and Avant-garde Games*. They proposed a distinction between functional challenge, such as overcoming an obstacle through dexterity or strategy, and emotional challenge, such as engaging with difficult subject matter or ambiguous events. Their study examined reviews, not controlled tests of how individuals respond to difficulty. Treat the distinction as a design question, not a rule that these two experiences always compete.
+Tom Cole, Paul Cairns and Marco Gillies examined the language of critics' reviews of core and avant-garde games in their 2015 paper [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://gala.gre.ac.uk/id/eprint/36658/). They proposed a distinction between functional challenge, such as overcoming an obstacle through dexterity or strategy, and emotional challenge, such as engaging with difficult subject matter or ambiguous events. Their study examined reviews, not controlled tests of how individuals respond to difficulty. Treat the distinction as a design question, not a rule that these two experiences always compete.
 
 ## Identify what makes the task hard
 

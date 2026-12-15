@@ -162,7 +162,7 @@ Ask QA and engineering to review the ambiguous wording before establishing a lar
 
 ## Further reading
 
-- Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997), in *Handbook of Human-Computer Interaction*, second edition.
+- Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780444818621500820) (1997), in *Handbook of Human-Computer Interaction*, second edition.
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946698) (2012).
 
 The wider [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|QA acceptance criteria]] chapters explain how those system rules become a shared contract across the team.

@@ -20,7 +20,7 @@ Player expression is the opportunity to communicate or act on a preference, styl
 
 These are practical categories for design discussion, not a psychological classification. A game can mix them. Don't infer a person's real values from a fictional decision.
 
-Adam Jerrett, Peter Howell and Neil Dansey's 2020 paper on values-driven design consolidates design principles from related research. It asks designers to consider how mechanics, context and choices communicate values. It's a proposed set of design considerations, not a study establishing how a particular choice changes a player's beliefs.
+Adam Jerrett, Peter Howell and Neil Dansey's 2020 paper [*Creating Meaningful Games through Values-Driven Design Principles*](https://dl.digra.org/index.php/dl/article/view/1158) consolidates design principles from related research. It asks designers to consider how mechanics, context and choices communicate values. It's a proposed set of design considerations, not a study establishing how a particular choice changes a player's beliefs.
 
 ## Design the constraint around the intended expression
 
@@ -91,7 +91,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|agenc
 
 ## Further reading
 
-- Jerrett, Adam, Peter Howell and Neil Dansey. [*Creating Meaningful Games through Values-Driven Design Principles*](https://doi.org/10.26503/dl.v2020i1.1158). DiGRA, 2020, Consolidated Design Principles.
+- Jerrett, Adam, Peter Howell and Neil Dansey. [*Creating Meaningful Games through Values-Driven Design Principles*](https://dl.digra.org/index.php/dl/article/view/1158). DiGRA, 2020, Consolidated Design Principles.
 - [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]]
 - [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]]
 
