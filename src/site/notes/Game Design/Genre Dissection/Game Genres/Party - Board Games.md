@@ -210,3 +210,22 @@ Plan the scenario state independently of campaign state. If an encounter ends ea
 **Hand of Fate (2015)**: Card-based encounters and a dealer frame an adventure with real-time combat. It is a digital hybrid rather than a direct board game adaptation.
 
 **Gloomhaven (2021 digital full release)**: Cooperative scenarios, card actions and campaign progression adapt the tabletop adventure into a digital format.
+
+
+## Preserve participation when a player misses a round
+
+A fictional party game contains four short rounds. Each round offers a different task and awards points to participating players. A participant needs to step away during round two.
+
+| Policy | Effect on the returning participant |
+|---|---|
+| Remove them from the entire match | They cannot rejoin the group activity |
+| Pause everyone until they return | Other participants cannot continue |
+| Allow reentry at a round boundary | They miss the round but can resume later |
+
+These are alternative policies, not a universal ranking. A competitive board game with persistent strategic commitments may not permit temporary absence without changing the contest. A casual party game may value keeping the group together more than maintaining identical opportunities across every round.
+
+Test joining, leaving and returning at the round boundary. Communicate how the score and eligibility rules handle missed rounds. Do not quietly award a returning player points for actions they did not perform or imply that everyone had the same number of opportunities when they did not.
+
+Ask whether the group understands the policy and can continue without one participant having to interpret the rules for everyone. A successful social experience is not established solely by the final score.
+
+Use [[Game Design/Multiplayer Design/Cooperative Game Mechanics|cooperative mechanics]] to examine interdependent participation and [[Game Design/Genre Dissection/Game Genres/Tabletop|tabletop design]] to specify the underlying turn and scoring rules.

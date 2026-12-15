@@ -218,3 +218,22 @@ Plan the relationship between story beats and playable tracks. If a narrative sc
 **Neon White (2022)**: An adjacent action-platformer whose music, story and speedrun pacing are worth comparing. It is not a beat-timed rhythm game.
 
 **No Straight Roads (2020)**: Music-themed characters and combat encounters connect an authored story with musical attacks and presentation.
+
+
+## Separate rhythmic difficulty from simultaneous input demand
+
+A fictional rhythm prototype runs at 120 beats per minute. The beat interval is 0.5 seconds. One chart places a single action on every beat; another places two simultaneous actions on every beat. A third places individual actions on the beat and halfway between beats.
+
+| Chart | Action cues per second | Distinct cue times per second |
+|---|---:|---:|
+| One action each beat | 2 | 2 |
+| Two simultaneous actions each beat | 4 | 2 |
+| One action each half beat | 4 | 4 |
+
+The latter two charts have the same action density, but they ask for different kinds of coordination. Simultaneous actions can require additional input combinations, whereas the half-beat chart reduces the time between decisions. Neither is automatically harder for every player.
+
+Use the same sound, cue visibility and timing tolerance to isolate the difference. Record missed cues, incorrect combinations and timing errors separately. Test input devices and accessible alternatives that support the intended challenge without requiring an unnecessary physical gesture.
+
+Choose which kind of complexity belongs in the learning progression. Increasing both cue density and simultaneous input demand at once makes it difficult to identify the cause of a failed attempt.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback|clear action feedback]] to distinguish accepted input from its judged result and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework|player fantasy]] to decide whether performance, improvisation or expression is the focus.

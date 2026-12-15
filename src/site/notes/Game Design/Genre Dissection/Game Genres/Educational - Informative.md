@@ -229,4 +229,24 @@ For an educational game, test the intended subject knowledge independently of th
 
 Reference: Gauthier, Andrea and Jodie Jenkinson. *Designing productively negative experiences with serious game mechanics: Qualitative analysis of game-play and game design in a randomized trial*. Computers & Education, 127, 2018.
 
+
+## Verify transfer without repeating the teaching example
+
+A fictional educational puzzle teaches that a container cannot exceed its capacity. In the teaching scene, a basket holds at most six objects. Four objects are already present, so two more can be added.
+
+| Assessment task | What it investigates |
+|---|---|
+| Repeat the same basket problem | Recall of the demonstrated answer |
+| Use a container of capacity nine with five objects inside | Application of the same relationship to new numbers |
+| Use a vehicle with four occupied seats and seven seats total | Transfer to a different surface context |
+| Explain why another object cannot fit when full | Understanding the constraint |
+
+The numerical answers to the first three tasks are two, four and three respectively. A learner might correctly repeat the basket answer while failing the new tasks. Equally, difficulty reading the vehicle illustration may interfere with a learner who understands capacity.
+
+Keep the mathematical relationship constant when changing presentation. Offer accessible ways to understand the relevant quantities and avoid requiring unrelated vocabulary or motor skills to demonstrate the learning objective.
+
+Record prior knowledge, whether assistance was given and the learner's explanation. If evaluating instructional effectiveness rather than simply testing usability, involve a subject expert and use an appropriate comparison design. Completion and enjoyment are useful observations, but they do not establish learning on their own.
+
+Use [[Game Design/Puzzle Design/Teaching Puzzle Mechanics|teaching puzzle mechanics]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to plan the evidence.
+
 [^learning]: Pieter Wouters, Christof van Nimwegen, Herre van Oostendorp and Erik D. van der Spek (2013), [*A Meta-Analysis of the Cognitive and Motivational Effects of Serious Games*](https://doi.org/10.1037/a0031311), Journal of Educational Psychology 105(2), 249-265, abstract and moderator analyses. The comparison combines studies with differing instructional contexts.

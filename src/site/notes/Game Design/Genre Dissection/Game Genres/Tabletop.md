@@ -186,3 +186,23 @@ Give each player a useful contribution without making one experienced player dic
 **Forbidden Island (2010)**: Roles and flooding tiles connect cooperation with an evolving board state.
 
 **Spirit Island (2017)**: Asymmetric spirit powers, invader phases and local threats encourage shared planning across distinct capabilities.
+
+
+## Test the written rule without the designer at the table
+
+A fictional board game gives each player two actions per turn. Opening a supply crate costs one action and awards one supply. A bonus card permits a player to open a crate without spending an action. The initial written rule does not say whether the bonus still applies when no actions remain.
+
+| Test case | Proposed rule to verify |
+|---|---|
+| Open a crate normally with one action remaining | Spend the action and receive the supply |
+| Attempt ordinary opening with no actions remaining | Reject the action |
+| Use the bonus with one action remaining | Consume the bonus; retain the action |
+| Use the bonus with no actions remaining | Allowed until the player explicitly ends the turn |
+
+The last case requires a separate decision about when the turn ends. If a digital adaptation ends the turn automatically when the action count reaches zero, the stated bonus rule cannot work as intended without a documented exception or confirmation step.
+
+Give the written rules, tokens and bonus card to another group. Ask them to resolve the four cases without the designer supplying an interpretation. Record disagreements and update the rule before implementing the digital version.
+
+Then test the same cases in the implementation, including restoring a saved game at the end-of-turn boundary. This helps distinguish a missing rule from a defect in enforcing an established rule.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic specifications]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|testing player understanding]] to make the result reproducible.

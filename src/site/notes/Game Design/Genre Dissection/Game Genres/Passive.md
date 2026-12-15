@@ -196,3 +196,23 @@ Define the player's available agency and what the experience communicates throug
 **The Stanley Parable (2013)**: Player choices and narrator responses invite reflection on authorship and agency.
 
 **Everything (2017)**: Changing perspective and controlling different entities supports exploratory interactions with a modeled world.
+
+
+## Define what can happen during an absence
+
+A fictional ambient workshop produces two material units per completed hour of absence, up to a storage capacity of twelve. The player leaves with four stored units. No materials are consumed while they are away.
+
+| Completed hours away | Potential production | Stored on return |
+|---|---:|---:|
+| 1 | 2 | 6 |
+| 3 | 6 | 10 |
+| 4 | 8 | 12 |
+| 8 | 16 | 12 |
+
+The storage rule prevents the balance from exceeding twelve. It does not mean the player lost materials they previously owned. If production stops when full, communicate that distinction rather than describing unproduced materials as a loss.
+
+Test returning before capacity is reached, exactly at capacity and after a long absence. Define how interrupted sessions, changes to the system clock and saving during a transition affect the calculation. Engineering should select the appropriate time source; design specifies the intended limits and player-facing consequences.
+
+Avoid presenting the capacity as a threat that requires constant checking. If a relaxed experience is the goal, reaching capacity should remain understandable and the player should be able to resume without punishment for being away. Consider whether the cap serves a meaningful planning decision at all.
+
+Use [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|economy modeling]] to review conservation and [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals|player motivations]] to examine whether returning serves the intended experience.

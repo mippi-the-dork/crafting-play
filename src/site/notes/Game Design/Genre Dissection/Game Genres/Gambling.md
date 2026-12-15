@@ -174,3 +174,21 @@ A fictional educational prototype can represent probability and uncertainty with
 **DraftKings and FanDuel (commercial fantasy and betting products)**: Historical adjacent service references, not games recommended for play. Fantasy competition and sports betting must be distinguished by their actual rules.
 
 **Bookmaker Tycoon (2020, original reference)**: A proposed comparison for fictional bookmaker management. Verify the specific title and edition before relying on mechanics. No commercial techniques are inferred.
+
+
+## Review whether chance-based presentation creates a misleading impression
+
+A fictional classroom demonstration reveals a randomly selected colored token. The tokens have no price, exchange value, prizes or persistent progression effects. The purpose is to help learners distinguish an uncertain result from a decision they can influence.
+
+| Presentation concern | Review question |
+|---|---|
+| Result animation | Does it imply that the learner almost earned a different outcome when that is not meaningful under the rules? |
+| Choice of token container | Does the selection actually change the underlying experiment? |
+| Explanation | Can the learner identify what was determined by chance? |
+| Repetition | Can the learner stop freely without forfeiting an earned benefit? |
+
+Compare a plain result display with an animated display that communicates the same outcome. Check comprehension, including whether learners mistakenly believe the animation or their input timing affects the result. Do not use the comparison to increase repeated participation or optimize spending.
+
+Document the absence of real stakes and verify that the demonstration cannot introduce paid entries, redeemable rewards or links to wagering services. If a proposed product includes anything of value at risk, seek appropriate legal and player-protection review rather than inferring its classification from this classroom example.
+
+Use [[Game Design/Advanced Systems and Economy Design/Responsible Monetization Design|responsible monetization design]] and [[Game Design/Genre Dissection/Game Genres/Educational - Informative|educational game design]] to keep the purpose and safeguards explicit.

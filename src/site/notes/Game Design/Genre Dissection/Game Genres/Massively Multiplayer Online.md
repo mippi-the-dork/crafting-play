@@ -209,3 +209,21 @@ Design the match population, elimination and reset rules independently of servic
 **World of Warcraft: Plunderstorm (2024 original event)**: A battle royale mode within an MMO service. Match rules and persistent MMO character systems are distinct.
 
 Persistent worlds support relationships even when players are not online together. See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]] and [[Game Design/Social and Community Systems Design/Asynchronous Social Play\|Asynchronous Social Play]].
+
+
+## Specify what happens when a participant leaves a shared activity
+
+A fictional online settlement has a communal repair project requiring twelve delivered material units. Three players contribute five, four and three units respectively. The project completes when the accepted shared total reaches twelve, regardless of whether all three contributors are still online.
+
+| Event | Shared state requirement | Individual consequence to define |
+|---|---|---|
+| Contribution accepted | Increase the project total once | Record the player's accepted contribution |
+| Contributor disconnects | Retain accepted materials | Preserve recognition according to the reward policy |
+| A request is retried | Do not count the same delivery twice | Return a comprehensible result |
+| Project completes | Resolve the completion state once | Communicate eligibility and how to claim any reward |
+
+If the four-unit delivery is submitted twice because of a retry, the accepted total must still be twelve rather than sixteen. This is a design requirement for the shared activity, not a prescription for a network implementation. Engineering determines how to enforce the authoritative transaction and QA verifies failure and recovery cases.
+
+Test players arriving at different stages, disconnecting before and after acceptance, and returning after completion. Decide whether someone who arrives late has another useful contribution available. A shared objective can be technically correct but offer little participation if it is completed before most players encounter it.
+
+Use [[Game Design/Social and Community Systems Design/Asynchronous Social Play|asynchronous social play]] to plan participation across sessions and [[Game Design/Multiplayer Design/Multiplayer Progression|multiplayer progression]] to establish what belongs to the individual versus the shared world.
