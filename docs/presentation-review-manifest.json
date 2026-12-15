@@ -5009,6 +5009,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping.md",
+      "sha256": "07ae04a6bc4dadd2dc5aa275cf0a251a769aeac8f61c2b14c720e84fd3e2a96f",
+      "url": "/game-design/frameworks-and-models/dork-model/aligning-player-expectations-through-iterative-prototyping/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance.md",
+      "sha256": "636eed2023edff01ddf7cd7d985a7ed48a7bdff24fcf5b464edf1d44302444b2",
+      "url": "/game-design/frameworks-and-models/dork-model/balancing-predictability-and-surprise-a-delicate-dance/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach.md",
+      "sha256": "136c8280b1e0dca9cd0e97d85dd78d9f32487ff224f78c4c41e70e6038d3bb01",
+      "url": "/game-design/frameworks-and-models/dork-model/creating-intuitive-controls-a-deliberate-approach/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices.md",
+      "sha256": "517f0ff427dd5e34dde9b49090d55297d8ae995771cf53ad6c581e49ea537e66",
+      "url": "/game-design/frameworks-and-models/dork-model/feedback-loop-for-creative-choices/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/DORK Model/Narrative Branching.md",
+      "sha256": "099c0f3689430d482e12fd8093be72b2871d94f00527a6a6496493b2c6f91fca",
+      "url": "/game-design/frameworks-and-models/dork-model/narrative-branching/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions.md",
+      "sha256": "2161cf4ad09308169cd59720143933d1c474f9fc2174788658c9ce8c89531706",
+      "url": "/game-design/frameworks-and-models/dork-model/navigating-genre-conventions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making.md",
+      "sha256": "42b81210d50adc3bec005f1cdb97832907f114a6a92c9bf442038fc7029bf1a8",
+      "url": "/game-design/frameworks-and-models/dork-model/player-centric-decision-making/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

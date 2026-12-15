@@ -11153,5 +11153,208 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
     }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping.md": {
+    "sha256": "07ae04a6bc4dadd2dc5aa275cf0a251a769aeac8f61c2b14c720e84fd3e2a96f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual and illustrative source review; full attribution and boundary review remains pending.",
+      "depth": "Separates prototype purpose, intended experience, measured expectation and production readiness.",
+      "application": "Controlled salvage crane comparison with expected, selected and actual object records.",
+      "examples": "Nearest eligible versus aimed attachment, holding camera, geometry and objective constant.",
+      "verification": "Selected budget and event-order assertions checked across batch; no production implementation or actual learner study verified.",
+      "readability": "Source headings, examples and focused additions reviewed; full line edit and rendered inspection pending.",
+      "integration": "All 14 wiki occurrences checked against the 464-path checkpoint inventory and assessment register; 1/1 heading occurrences checked against exact current pinned target source headings. Live tree existence and rendered navigation not independently rechecked.",
+      "references": "4 HTTP occurrences inventoried; full claim-to-publication review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and examples present; complete coverage and representative practical evidence pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance.md": {
+    "sha256": "636eed2023edff01ddf7cd7d985a7ed48a7bdff24fcf5b464edf1d44302444b2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual and illustrative source review; full attribution and boundary review remains pending.",
+      "depth": "Distinguishes uncertainty about situation, rules, state and outcomes.",
+      "application": "Archive route prediction and comparison of consistent versus misleading telegraphs.",
+      "examples": "Known obstacle versus unknown hazard with established protective-tool rules.",
+      "verification": "Selected budget and event-order assertions checked across batch; no production implementation or actual learner study verified.",
+      "readability": "Source headings, examples and focused additions reviewed; full line edit and rendered inspection pending.",
+      "integration": "All 12 wiki occurrences checked against the 464-path checkpoint inventory and assessment register; 0/0 heading occurrences checked against exact current pinned target source headings. Live tree existence and rendered navigation not independently rechecked.",
+      "references": "1 HTTP occurrences inventoried; full claim-to-publication review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and examples present; complete coverage and representative practical evidence pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach.md": {
+    "sha256": "136c8280b1e0dca9cd0e97d85dd78d9f32487ff224f78c4c41e70e6038d3bb01",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual and illustrative source review; full attribution and boundary review remains pending.",
+      "depth": "Separates action mapping, physical input, context priority and reference-frame transitions.",
+      "application": "Target validity and held-input transition tests; remapping and accessibility review.",
+      "examples": "Door selection, hold cancellation and camera-relative versus target-relative motion.",
+      "verification": "Selected budget and event-order assertions checked across batch; no production implementation or actual learner study verified.",
+      "readability": "Source headings, examples and focused additions reviewed; full line edit and rendered inspection pending.",
+      "integration": "All 19 wiki occurrences checked against the 464-path checkpoint inventory and assessment register; 1/1 heading occurrences checked against exact current pinned target source headings. Live tree existence and rendered navigation not independently rechecked.",
+      "references": "3 HTTP occurrences inventoried; full claim-to-publication review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and examples present; complete coverage and representative practical evidence pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices.md": {
+    "sha256": "517f0ff427dd5e34dde9b49090d55297d8ae995771cf53ad6c581e49ea537e66",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual and illustrative source review; full attribution and boundary review remains pending.",
+      "depth": "Distinguishes objective validity, scoring, acknowledgment and persistent expression.",
+      "application": "Review unexpected valid solutions and mandatory versus optional constraints.",
+      "examples": "Four-piece and six-piece valid constructions under a six-piece budget.",
+      "verification": "Selected budget and event-order assertions checked across batch; no production implementation or actual learner study verified.",
+      "readability": "Source headings, examples and focused additions reviewed; full line edit and rendered inspection pending.",
+      "integration": "All 15 wiki occurrences checked against the 464-path checkpoint inventory and assessment register; 0/0 heading occurrences checked against exact current pinned target source headings. Live tree existence and rendered navigation not independently rechecked.",
+      "references": "3 HTTP occurrences inventoried; full claim-to-publication review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and examples present; complete coverage and representative practical evidence pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Narrative Branching.md": {
+    "sha256": "099c0f3689430d482e12fd8093be72b2871d94f00527a6a6496493b2c6f91fca",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual and illustrative source review; full attribution and boundary review remains pending.",
+      "depth": "Separates branch identity, persistent facts, reconvergence and reward ownership.",
+      "application": "Repair bay event-order, duplicate notification and save/load tests.",
+      "examples": "Mechanic arrival and spare part independently establish availability.",
+      "verification": "Selected budget and event-order assertions checked across batch; no production implementation or actual learner study verified.",
+      "readability": "Source headings, examples and focused additions reviewed; full line edit and rendered inspection pending.",
+      "integration": "All 10 wiki occurrences checked against the 464-path checkpoint inventory and assessment register; 0/0 heading occurrences checked against exact current pinned target source headings. Live tree existence and rendered navigation not independently rechecked.",
+      "references": "6 HTTP occurrences inventoried; full claim-to-publication review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and examples present; complete coverage and representative practical evidence pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions.md": {
+    "sha256": "2161cf4ad09308169cd59720143933d1c474f9fc2174788658c9ce8c89531706",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual and illustrative source review; full attribution and boundary review remains pending.",
+      "depth": "Distinguishes prior genre expectations from learned in-game rules and intended task.",
+      "application": "Compare automatic braking variants with equivalent course and vehicle capability.",
+      "examples": "Wind-up, active strike and recovery cancellation rules; genre keep/adapt/break decisions.",
+      "verification": "Selected budget and event-order assertions checked across batch; no production implementation or actual learner study verified.",
+      "readability": "Source headings, examples and focused additions reviewed; full line edit and rendered inspection pending.",
+      "integration": "All 13 wiki occurrences checked against the 464-path checkpoint inventory and assessment register; 0/0 heading occurrences checked against exact current pinned target source headings. Live tree existence and rendered navigation not independently rechecked.",
+      "references": "1 HTTP occurrences inventoried; full claim-to-publication review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and examples present; complete coverage and representative practical evidence pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making.md": {
+    "sha256": "42b81210d50adc3bec005f1cdb97832907f114a6a92c9bf442038fc7029bf1a8",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual and illustrative source review; full attribution and boundary review remains pending.",
+      "depth": "Separates audience evidence, preferences, severity, sampling and creative direction.",
+      "application": "Compare candidate changes against blocked tasks and milestone risks.",
+      "examples": "Eight shortcut requests versus two tutorial blockers, explicitly fictional.",
+      "verification": "Selected budget and event-order assertions checked across batch; no production implementation or actual learner study verified.",
+      "readability": "Source headings, examples and focused additions reviewed; full line edit and rendered inspection pending.",
+      "integration": "All 18 wiki occurrences checked against the 464-path checkpoint inventory and assessment register; 1/1 heading occurrences checked against exact current pinned target source headings. Live tree existence and rendered navigation not independently rechecked.",
+      "references": "4 HTTP occurrences inventoried; full claim-to-publication review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and examples present; complete coverage and representative practical evidence pending."
+    }
   }
 }
