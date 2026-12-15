@@ -117,3 +117,11 @@ An additional distinction matters in repeated play. If the game rewards all opti
 Test a version without the aggregate reward before adding one. Record intended priorities, selected tasks, actual effects and the player's interpretation. A player can make the same choice for several reasons, so don't assign a personality or real-world value judgment from the outcome alone.
 
 See [[Game Design/Narrative and Quest Design/Consequences Without Branching|consequences without branching]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|agency testing]] for practical methods of recognizing and evaluating the result.
+
+## Interactive exercise: Harbor Relay
+
+```play-lab
+harbor-relay
+```
+
+Restore the radio, then choose optional work or depart. Compare three, four and five starting tokens. The tool recognizes each completed task separately and provides no aggregate score. Changing the starting budget restarts the exercise; individual actions cannot be undone. The model represents the written deterministic effects, not a prediction of emotional response.

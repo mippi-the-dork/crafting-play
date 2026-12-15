@@ -133,3 +133,10 @@ This is also a useful way to decide who needs to participate in a design review.
 Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic specifications]] to establish the local rules and [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise|Signal Station]] to practice tracing resource consequences before introducing spatial complexity.
 
 A useful review asks not only whether the new mechanic works, but which existing decisions become easier, harder or unnecessary because it exists.
+
+## Play the original rule exercises
+
+- [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise#Interactive exercise: Signal Station|Signal Station]]
+- [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints#Interactive exercise: Harbor Relay|Harbor Relay]]
+
+Compare the baseline rules before changing a constraint. A winning route count establishes feasibility, not player preference.

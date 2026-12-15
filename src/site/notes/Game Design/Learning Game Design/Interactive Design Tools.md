@@ -141,3 +141,8 @@ Use [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Desig
 - [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges#Interactive exercise: Burst Timing Contract|Burst Timing Contract]]
 - [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models#Interactive exercise: Progression Sensitivity|Progression Sensitivity]]
 - [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise#Interactive exercise: Workshop Ledger Recovery|Workshop Ledger Recovery]]
+
+## Core mechanics and player priorities
+
+- [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise#Interactive exercise: Signal Station|Signal Station]]
+- [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints#Interactive exercise: Harbor Relay|Harbor Relay]]

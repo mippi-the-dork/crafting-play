@@ -201,3 +201,7 @@ A longer buffer may help someone anticipate an opening, but it can also execute 
 The goal is not to remove all commitment. It's to distinguish the cost of choosing an action from the cost of communicating that choice to the game.
 
 Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise|Signal Bench]] for controlled timing experiments and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic contracts]] to document the boundary policy.
+
+## Practice the action boundary
+
+Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise|Signal Bench]] to compare request expiry with action eligibility and confirmation delay. The bench uses a finite legal window in ticks, rather than the open-ended 400 ms example above. Predict the accepted tick before changing the buffer, then compare the acceptance delay with the confirmation delay. No new tool is needed to explore that distinction.

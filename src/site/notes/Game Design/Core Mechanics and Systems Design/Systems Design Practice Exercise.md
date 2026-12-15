@@ -179,3 +179,11 @@ Now change the energy cost of B to four while retaining the other original rules
 This experiment distinguishes a change to ending resources from a change to the feasible route set. If the intended experience is reconsidering a plan under pressure, count the available continuations as well as the final score.
 
 Use [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops|resource flows]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics|tuning]] to explain why increasing recovery alone can have little effect when time is the binding constraint.
+
+## Interactive exercise: Signal Station
+
+```play-lab
+signal-station
+```
+
+Try the original rules before changing the exposed cache cost, recovery amount or scoring policy. The optional route analysis counts ordered winning continuations, including Exit, not unique ending states. Changing a configuration restarts the run. Undo is a learning aid, not a rule of the original paper game. Stop ends the run without a win. Salvage-only scoring is a comparison aid; the original win condition does not require maximizing salvage.
