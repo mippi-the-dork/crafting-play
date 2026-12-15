@@ -106,3 +106,12 @@ These are responsibilities rather than required job titles. On a small team, one
 For a practical study, author a patrol with two variants, change the base definition, inspect the effective values in the level, and deliberately introduce an invalid reference. Record where each problem is detected and who can resolve it. If the designer cannot distinguish an invalid definition from a runtime bug, the workflow still needs improvement.
 
 Use the [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption|workflow adoption chapter]] to evaluate the entire task, including recovery. The success condition is more dependable iteration on the game, not more features in the editor.
+
+## Practice the authoring contracts
+
+Predict the result before changing the inputs in each interactive model. Compare the observed behavior with the written feature contract.
+
+- [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions#Interactive exercise: Definition Update Explorer|Definition Update Explorer]]
+- [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges#Interactive exercise: Burst Timing Contract|Burst Timing Contract]]
+- [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models#Interactive exercise: Progression Sensitivity|Progression Sensitivity]]
+- [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise#Interactive exercise: Workshop Ledger Recovery|Workshop Ledger Recovery]]

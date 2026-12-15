@@ -121,3 +121,11 @@ Decide when the change is observed: immediately, at a safe transition, on next s
 Test an untouched instance, a damaged instance and a newly created instance against the same new definition. Repeat after saving and loading if the feature supports persistence. The editor should make it clear which values belong to the definition and which belong to the running instance.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|runtime inspection]] to expose the resolved definition and the instance's actual state.
+
+## Interactive exercise: Definition Update Explorer
+
+```play-lab
+definition-update
+```
+
+Predict the four outcomes before changing the maximum. Current durability is entered as a percentage of the original maximum and rounded to an integer amount for the starting fixture; the proportion-preserving result is not rounded. Compare shrinking and increasing the maximum. Zero maximum and destruction side effects are outside this model.

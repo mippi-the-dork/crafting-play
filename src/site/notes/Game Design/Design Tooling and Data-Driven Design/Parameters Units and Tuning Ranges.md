@@ -188,3 +188,11 @@ Show the derived burst duration next to the editable fields. If the number of sh
 Try changing the shot count while keeping the shot interval constant. Identify which configurations become invalid and whether a designer can predict that before testing in a level.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules|validation rules]] to enforce the selected contract rather than silently adjusting another parameter.
+
+## Interactive exercise: Burst Timing Contract
+
+```play-lab
+burst-dependency
+```
+
+Start with three shots, two tenths of a second between shots and three tenths cooldown. Compare measuring cooldown from the first and final shot. Find the exact boundary where one burst ends as another begins. The model reports that boundary separately because execution ordering is a feature contract, not a mathematical consequence.

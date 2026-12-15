@@ -114,3 +114,7 @@ Test direct migration from each supported source version, or explicitly require 
 Before removing a compatibility mapping, establish which saved data, authored dependencies and supported versions still need it. A successful scan of current assets does not establish that old player saves are safe.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|versioned data workflows]] for the publication and recovery side of the migration.
+
+## Exercise: audit a compatibility mapping
+
+For each retired ID, record its original meaning, replacement, supported save versions, claim-preservation policy and expected result for an unknown ID. Create three fictional saves: one with an unclaimed retired reward, one with a claimed reward, and one with an unknown ID. Predict the migration result, then run the migration twice and compare the accepted save states. A claimed reward must not become claimable solely because its identifier changed. Keep unresolved rows visible rather than assigning an arbitrary replacement.

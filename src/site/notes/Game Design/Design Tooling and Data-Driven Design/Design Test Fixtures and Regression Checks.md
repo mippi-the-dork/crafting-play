@@ -141,3 +141,7 @@ If a failure depends on timing, concurrency or another uncontrolled condition, r
 A retry that passes should not erase the original failing evidence. Report the instability separately, then determine whether the fixture, the implementation or the execution environment is responsible.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|diagnostic recording]] for evidence that can help isolate the failure.
+
+## Exercise: retain a generated failure
+
+Record a fictional generator revision, seed, budget 12 and resolved encounter costs 5, 4 and 4. Predict the failure against the budget contract. Keep both the generated test and a fixed fixture containing those exact costs. Change the generator revision and repeat. Even if the same seed now produces a valid encounter, the fixed fixture should still report cost 13 and an excess of 1. Decide which layer should reject or repair the invalid composition before writing the expected result.

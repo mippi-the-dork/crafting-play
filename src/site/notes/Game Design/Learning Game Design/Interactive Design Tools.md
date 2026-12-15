@@ -134,3 +134,10 @@ Use [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Desig
 - [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration#Interactive exercise: Experimental Comparison Lab|Experimental Comparison Lab]]: Compare descriptive contrasts across four fictional configurations.
 - [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise#Interactive exercise: Playtest Evidence Workbench|Playtest Evidence Workbench]]: Classify the original synthetic records and inspect missing outcomes.
 - [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics#Interactive exercise: Telemetry Event Inspector|Telemetry Event Inspector]]: Reconstruct attempts from duplicate and late events.
+
+## Design tooling and authoring contracts
+
+- [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions#Interactive exercise: Definition Update Explorer|Definition Update Explorer]]
+- [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges#Interactive exercise: Burst Timing Contract|Burst Timing Contract]]
+- [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models#Interactive exercise: Progression Sensitivity|Progression Sensitivity]]
+- [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise#Interactive exercise: Workshop Ledger Recovery|Workshop Ledger Recovery]]

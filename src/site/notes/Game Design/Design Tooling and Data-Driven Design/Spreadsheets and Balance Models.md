@@ -137,3 +137,11 @@ Keep the original assumptions visible alongside the alternate cases. Record whic
 This is a sensitivity check, not a forecast of how many sessions players will actually need. Failed runs, starting inventory and optional spending would change the model.
 
 See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] before substituting observed values for assumptions.
+
+## Interactive exercise: Progression Sensitivity
+
+```play-lab
+progression-sensitivity
+```
+
+Predict how many successful runs are required before changing reward or cost. Find a configuration that cannot reach a positive price. A zero-price upgrade requires no runs. This model assumes a fixed net reward and does not model affordability of costs before the reward is received.

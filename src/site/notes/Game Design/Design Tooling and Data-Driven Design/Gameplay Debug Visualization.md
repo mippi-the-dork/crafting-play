@@ -132,3 +132,7 @@ Consider a bounded debug recording that drops older events when it fills. Indica
 Create a fixture with a moving attacker and deliberately omit its evaluation position from the recording. Verify that the overlay does not present the current position as the original evidence.
 
 Use [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics|event identity and observation windows]] when deciding what the debug record needs to retain.
+
+## Exercise: classify a diagnostic record
+
+Create a record with evaluation position missing, target position recorded, rejection reason recorded and current attacker position available. Label each field as recorded, estimated, live or unknown before drawing an overlay. Write one supported conclusion and one conclusion the record cannot establish. The rejection reason is supported as a reported result; its geometric correctness cannot be independently established without the missing origin or equivalent evidence.

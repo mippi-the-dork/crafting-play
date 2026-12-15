@@ -114,3 +114,7 @@ Test this workflow with a keyboard user and a mouse user. Change selection, undo
 Do not confuse a persistent preference, such as the chosen display unit, with an uncommitted edit to gameplay data. Their recovery requirements differ.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|revision-aware workflows]] for related conflict handling.
+
+## Exercise: interrupt a bulk edit
+
+Create three objects A, B and C with speeds 3, 5 and 7 m/s. Preview adding 1 m/s to A and B, then select C before applying. Record the target IDs, original and proposed values, and whether the preview is invalidated or retains captured targets. Repeat with B deleted and with B changed by another operation. Test undo after a valid application. Under a captured-selection policy the first case affects A and B only; under an invalidation policy it affects none until a new preview is confirmed. Neither should silently affect C.

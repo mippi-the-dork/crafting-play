@@ -176,3 +176,11 @@ Keep the accepted table and recorded request results together in the simulated c
 This is a deliberately bounded exercise, not a production transaction implementation. Real storage and concurrent requests require engineering verification of the atomicity and identity guarantees.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|import recovery]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]].
+
+## Interactive exercise: Workshop Ledger Recovery
+
+```play-lab
+ledger-recovery
+```
+
+Lose the acknowledgement, then inspect the accepted state or retry the same request. Compare that with failing before commit. After a successful publication, try a conflicting identity and a new stale request. Reset restores revision 4. This small simulation fixes the original table except for coil cost and uses one accepted receipt; it does not implement real persistence or concurrent transactions.
