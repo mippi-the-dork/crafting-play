@@ -107,6 +107,25 @@ If the desired response isn't happening, investigate the underlying mechanics an
 
 Keep feedback actionable. "This doesn't feel scary" needs a follow-up question. Did the player feel too powerful? Did they recognize the danger? Did the sound give away every surprise? Each answer points toward different work.
 
+
+## Preserve the distinction between information and atmosphere
+
+A fictional underwater exploration game warns players that their oxygen supply is becoming low. The team wants the presentation to support urgency while leaving the remaining supply understandable.
+
+Define the information before choosing the artistic treatment.
+
+| State | Required information | Possible atmospheric treatment |
+|---|---|---|
+| Normal supply | Current supply is readable | Ordinary underwater ambience |
+| Low supply | Supply is below the stated threshold | More prominent breathing |
+| Critical supply | Immediate action may be necessary | Increased urgency in sound or animation |
+
+Suppose the low threshold is at or below 30 percent and the critical threshold is at or below 10 percent. Critical takes precedence when both conditions are true. Check values immediately above, at and below each boundary; check that recovering oxygen updates the state rather than leaving an obsolete warning active.
+
+A warning can remain understandable when music is disabled, sound is unavailable or effects are reduced. This does not mean every presentation channel must produce the same atmosphere. It means the essential information cannot depend exclusively on an optional effect.
+
+Design owns the state meanings and necessary information. Art and audio develop the treatment with accessibility specialists and engineering. Use [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language|consistent visual language]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design|emotional objectives]] to keep those responsibilities connected.
+
 ## Further reading
 
 - Jonauskaite, Domicele, et al. *Universal Patterns in Color-Emotion Associations Are Further Shaped by Linguistic and Geographic Proximity*. Psychological Science, 2020.

@@ -84,6 +84,25 @@ After a deliberate surprise, ask what the player expects to happen in the next c
 
 Howell, Stevens and Eyles' 2014 framework examines disruption of knowledge learned from this game, from other games and from outside games. It suggests ways to investigate relearning rather than presuming that surprise equals engagement. Try the valve exercise in [[Game Design/Genre Dissection/The Convention Subversion Framework\|the Convention Subversion Framework]] to identify which expectation your players brought into a room.
 
+
+## Check whether an expectation transfers to a new situation
+
+Imagine a fictional investigation game that teaches players that a blue access panel opens a nearby door. Later, an identical panel opens a remote door. The team wants the changed relationship to create surprise rather than confusion.
+
+Review three separate moments: the first prediction, the observed result and the next prediction. A player who identifies the remote door may still assume every subsequent panel works remotely. Another may learn to inspect the cable connecting the panel to its door.
+
+| Follow-up situation | Intended prediction |
+|---|---|
+| Panel connected to nearby door | Nearby door opens |
+| Panel connected to remote door | Remote door opens |
+| Panel with interrupted cable | Door remains unavailable until connection is restored |
+
+The cable relationship is the stable rule in this proposed version. The changed door location is the surprise. If the player cannot observe the connection, guessing between door locations may become the activity instead of investigating the environment.
+
+Test the follow-up situations without repeating the explanation. Ask what evidence supports the prediction. A correct guess is not enough to establish transfer of understanding.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement|consistent world logic]] to establish the reusable rule and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping|journey mapping]] to record how expectations develop across encounters.
+
 ## Further reading
 
 - Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.

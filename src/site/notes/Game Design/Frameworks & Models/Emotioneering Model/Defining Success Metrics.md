@@ -137,6 +137,26 @@ If only 15 people in version B answered the question, reporting 15 of 15 as the 
 
 Report the wording and classification method alongside the result. Check whether different reviewers classify the same response similarly. A small difference in reported feeling may be less important than the reason players gave for it. See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]] before setting the success criterion.
 
+
+## Retain incomplete evidence in the comparison
+
+Imagine a fictional playtest with two versions of a rescue encounter. The team asks each participant who reaches the refuge whether they understood the survivor's outcome. Some players leave before the refuge or decline the question.
+
+| Recorded outcome | Version A | Version B |
+|---|---:|---:|
+| Reports understanding | 12 | 15 |
+| Reports uncertainty | 4 | 3 |
+| No usable response | 4 | 2 |
+| Participants | 20 | 20 |
+
+Among usable responses, reported understanding is 12/16 (75 percent) in A and 15/18 (83.3 percent) in B. Relative to everyone assigned a version, confirmed understanding is 12/20 (60 percent) and 15/20 (75 percent). These answer different questions.
+
+If every missing response could have been either understanding or uncertainty, the possible understanding proportions for all assigned participants range from 60 to 80 percent in A and 75 to 85 percent in B. The intervals overlap. These are missing-response bounds, not statistical confidence intervals.
+
+Do not silently count missing responses as failures or successes. Record why the evidence is unavailable where possible. A player who leaves before the refuge may need a different investigation from a participant who reaches it and declines to answer.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to review the denominators and [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment|post-launch assessment]] to consider how missing evidence changes in a released game.
+
 ## Further reading
 
 - Bradley, Margaret M. and Peter J. Lang. *Measuring Emotion: The Self-Assessment Manikin and the Semantic Differential*. Journal of Behavior Therapy and Experimental Psychiatry, 1994.

@@ -112,6 +112,23 @@ Try two variations of one activity, such as a recipe with alternate input costs 
 
 See [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|motivations and goals]] for interview prompts and [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] for a different model of need satisfaction.
 
+
+## Use archetypes to find unsupported opportunities
+
+A fictional workshop game offers two activities: improving equipment efficiency and decorating equipment. The team wants to support both optimization and expression without creating a separate game mode for each interest.
+
+| Observed circumstance | Design question |
+|---|---|
+| Player repeatedly compares component costs | Are meaningful efficiency differences visible? |
+| Player changes colors after finishing an upgrade | Can appearance be changed without losing earned functionality? |
+| Player alternates between both activities | Does the interface preserve progress when changing tasks? |
+
+Do not classify a player as uninterested in expression simply because they never used a decoration feature they did not notice. Record whether the opportunity existed, whether it was accessible, and whether the participant understood it before interpreting their behavior.
+
+Compare a version that exposes decoration during equipment editing with one that places it in a separate menu. Keep the available decorations and costs equivalent. The result can help distinguish discoverability from a preference about workflow; it cannot establish a permanent archetype.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas|personas]] to retain the relevant circumstances and [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making|player-centric decision making]] to decide whether the unmet opportunity belongs within the game's scope.
+
 ## Further reading
 
 - Bartle, Richard A. [*Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*](https://mud.co.uk/richard/hcds.htm). Journal of MUD Research, 1996.

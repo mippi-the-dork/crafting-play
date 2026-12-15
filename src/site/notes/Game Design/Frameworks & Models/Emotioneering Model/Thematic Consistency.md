@@ -100,3 +100,22 @@ Work with narrative to establish why the resident needs help, with systems desig
 - [ ] Record which discipline owns the next change and what evidence would justify it.
 
 The [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad]] offers a wider review of how mechanics, story, aesthetics and technology support one another. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Emotional Objectives]] helps convert this thematic question into a specific playable situation.
+
+
+## Trace the theme through repeated consequences
+
+A fictional settlement game explores the tension between individual security and shared responsibility. Every evening the player can retain food for personal reserves or contribute it to a communal store. The theme needs to survive more than a single dramatic choice.
+
+Assume three days, four units of food acquired each day, and a personal consumption requirement of two units per day. The remaining two units can be retained or contributed. For this isolated comparison, there is no spoilage, initial reserve or other expenditure.
+
+| Three-day strategy | Personal reserve | Communal contribution |
+|---|---:|---:|
+| Retain both surplus units daily | 6 | 0 |
+| Retain one, contribute one daily | 3 | 3 |
+| Contribute both surplus units daily | 0 | 6 |
+
+These allocations conserve the six surplus units. They do not establish whether either strategy is better, or what the player will feel. That depends on how personal reserves and communal supplies matter in later situations.
+
+Review the next shortage, the residents' behavior and the information available before each contribution. If the communal stock never affects the settlement, the apparent sacrifice may have little meaningful consequence. If contribution always yields a greater personal reward, the intended tension may disappear.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Design Elements - Crafting a Cohesive Emotional Experience|cross-disciplinary consistency]] to align the consequences with the fiction and [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement|gameplay integration]] to investigate the role of the repeated decision.

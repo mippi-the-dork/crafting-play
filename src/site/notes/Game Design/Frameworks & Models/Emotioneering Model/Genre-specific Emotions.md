@@ -185,6 +185,25 @@ See [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Conv
 
 If the player describes the intended fear as frustration, inspect the mechanics and communication before changing the theme. If a game intended to evoke dread instead produces curiosity and meaningful experimentation, investigate whether that experience is worth supporting.
 
+
+## Compare emotional targets within one genre
+
+A fictional racing prototype offers two routes around the same mountain. Both use the same steering, braking and vehicle physics. One is a timed competition against a rival; the other is an untimed expedition to a scenic viewpoint.
+
+| Design variable | Competitive route | Expedition route |
+|---|---|---|
+| Goal | Finish ahead of rival | Reach and discover viewpoint |
+| Consequence of stopping | Lost competitive time | Opportunity to inspect surroundings |
+| Candidate emotional target | Tension and accomplishment | Curiosity and wonder |
+
+The mechanical skill requirements can remain comparable while the meaning of that skill changes. A player may still find the untimed route stressful if they fear falling, or enjoy the competition primarily for the scenery.
+
+If testing the contribution of competitive stakes, use the same route and vehicle first, and change only the competitive goal and its consequences. Avoid simultaneously changing music, weather, handling and course layout. Additional comparisons can investigate those variables independently.
+
+This helps the designer decide which part of the genre supports the intended experience instead of assuming that a racing game must always emphasize speed and pressure.
+
+See [[Game Design/Frameworks & Models/Emotioneering Model/Identifying Core Emotions|core emotions]] for choosing the recurring targets and [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals|player motivations]] for investigating why the activity matters.
+
 ## Further reading
 
 - Howell, Peter. [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536). DiGRA, 2011.

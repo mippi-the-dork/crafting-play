@@ -87,3 +87,20 @@ A reasonable solution might be to remove the companion's ability for the next se
 Choose an owner for the cross-disciplinary design decision and record the expected player-facing effect. Test the transition from the earlier scene into the encounter, including what happens when a player resumes from a checkpoint.
 
 Use [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|the Elemental Tetrad]] to review the four elements and [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] to track the affected systems. This is a good problem to work through in the [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|cross-discipline practice exercise]].
+
+
+## Agree on the state that every discipline communicates
+
+A fictional underground station loses power while the player is evacuating passengers. The intended experience changes from uncertainty to relief when the emergency generator starts. The generator can be running while its output circuit is still disconnected.
+
+| Actual state | Information that must remain consistent |
+|---|---|
+| Generator stopped | Powered exits are unavailable |
+| Generator running, circuit disconnected | Power is being generated but has not reached the exits |
+| Generator running, circuit connected | Powered exits can operate |
+
+A successful generator animation is not necessarily evidence that an exit is usable. If the music resolves when the generator starts, the interface announces that evacuation is complete and the doors remain locked, the disciplines are communicating three different outcomes.
+
+Agree on the state transition that each cue represents. Audio can acknowledge the successful start without implying that the evacuation is over. Art can show a powered generator and an unpowered circuit. Design specifies which actions are now possible, and engineering and QA verify the shared state and its presentation through interruptions and reloads.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Visual and Audio Representation in Emotional Design|visual and audio representation]] for the information contract and [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback|action feedback]] to distinguish a successful intermediate action from a completed objective.

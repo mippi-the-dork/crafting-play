@@ -104,6 +104,27 @@ If you have permission to collect the relevant evidence, distinguish these group
 
 Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for recording the evidence and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|live experimentation]] for evaluating revisions.
 
+
+## Keep the trigger for a design change separate from its success criterion
+
+A fictional released adventure game receives reports that players feel abandoned when a companion disappears during a transition. The team considers adding a clearer departure cue.
+
+| Stage | Record |
+|---|---|
+| Investigation trigger | Repeated reports of unexpected companion absence |
+| Diagnosis | Determine whether the absence is intentional, a persistence defect or an unclear transition |
+| Candidate change | Clarify the departure only if the transition is functioning correctly |
+| Success criterion | Players recognize the absence and understand their next available action |
+| Guardrail | Do not reveal an intentionally unresolved story outcome |
+
+The number of reports can justify investigation without proving the cause. If the underlying problem is that the companion fails to load after a checkpoint, additional dialogue would address the wrong defect.
+
+Compare the same transition before and after the change, with equivalent route and prior knowledge where possible. Distinguish first-time players from those replaying the scene. Preserve version information, the relevant game state and the player's own explanation.
+
+If the cue improves recognition but spoils the later revelation, the change has met one requirement while violating another. Decide whether to revise or revert it rather than treating a single improved metric as approval.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics|success metrics]] for the evidence plan and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails|live experimentation and guardrails]] for the release decision.
+
 ## Further reading
 
 - Livingston, Ian. *Post-launch in Games User Research*. In [*Games User Research*](https://academic.oup.com/book/26677), edited by Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke. Oxford University Press, 2018.
