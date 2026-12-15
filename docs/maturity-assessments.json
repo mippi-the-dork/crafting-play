@@ -10805,5 +10805,179 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Further case studies planned; full source and example coverage pending."
     }
+  },
+  "Game Design/Frameworks & Models/6-11 Framework/6-11 Framework.md": {
+    "sha256": "55fa6c131446f760e6dd718dfb650cb677132c6aaddea82b894e639bbd00cea4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes six emotions, eleven motivational categories and later GIMS research from the handbook's own applications; original taxonomy and research claims require complete source review.",
+      "depth": "Motivation, emotional response, mechanical mapping, cross-framework relationships and diagnostic examples.",
+      "application": "Shared rescue motive comparison and motivation-versus-action exercises.",
+      "examples": "Same action can arise from different motivations; observations and hypotheses remain separate.",
+      "verification": "Conceptual comparison reviewed; no participant study or full game-example verification.",
+      "readability": "Sampled definitions, source headings, practical examples and comparative additions reviewed; complete line edit and rendered inspection pending.",
+      "integration": "All 23 qualified wiki occurrences resolve to existing source paths; all 2 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Original categories and applications covered; complete primary-source and industry-example review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/PENS Model/PENS Model.md": {
+    "sha256": "fd0dca7a687d0fae068cf6deb2e6cde6a829f6d772623cef23b0bb8fec98d581",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes autonomy, competence and relatedness opportunities from reported experiences and informal prompts from validated measures; primary research claims require full review.",
+      "depth": "Need satisfaction and frustration, rewards, design examples, diagnostic prompts and related frameworks.",
+      "application": "Rescue decision comparison and feature-to-need evidence record.",
+      "examples": "Same completion rate or choice count does not establish need satisfaction.",
+      "verification": "Selected conceptual distinctions reviewed; no administration of a validated instrument or representative player test.",
+      "readability": "Sampled definitions, source headings, practical examples and comparative additions reviewed; complete line edit and rendered inspection pending.",
+      "integration": "All 34 qualified wiki occurrences resolve to existing source paths; all 3 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Research scope, measurement claims and long-form examples require further reconciliation."
+    }
+  },
+  "Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework.md": {
+    "sha256": "e6ce4ffa8e60c0037694203299b0b9b7254a5edd08db5d09aa5e5c77c0d7a40e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Eight proposed core drives and author terminology distinguished from psychological measurement; complete source and game-example review pending.",
+      "depth": "Motivational incentives, experience phases, stopping costs and unwanted pressure.",
+      "application": "Optional mastery versus loss-of-earned-reward comparison and incentive audit.",
+      "examples": "Original examples separate prospective rewards and loss of earned rewards without claiming retention effects.",
+      "verification": "Eight distinct numbered drive rows checked; comparative player testing and source verification pending.",
+      "readability": "Sampled definitions, source headings, practical examples and comparative additions reviewed; complete line edit and rendered inspection pending.",
+      "integration": "All 23 qualified wiki occurrences resolve to existing source paths; all 2 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Core drives and applied audits covered; complete provenance and example review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/SSM Framework/SSM Framework.md": {
+    "sha256": "05c2f78d52f86c03f0e18098c80e3b30a87d5603f7a71175819862afb9c4f06a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "System, Story and Mental Model distinguished; presentation broader than plot and player belief not identical to game state; full original article comparison pending.",
+      "depth": "Simulation, presentation, mental models, learning and adaptive gameplay.",
+      "application": "Pre-outcome prediction, signal-only revision and transfer to unfamiliar location.",
+      "examples": "Bridge success does not prove prior understanding; a correct prediction does not require selecting the route.",
+      "verification": "Selected logical cases and route state consistency checked; representative prediction and transfer tests pending.",
+      "readability": "Sampled definitions, source headings, practical examples and comparative additions reviewed; complete line edit and rendered inspection pending.",
+      "integration": "All 18 qualified wiki occurrences resolve to existing source paths; all 4 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Core three-space model and applied diagnostics covered; remaining source claims and examples require full review."
+    }
+  },
+  "Game Design/Frameworks & Models/GEB Model/GEB Model.md": {
+    "sha256": "5009110d7edec74eb60c8d1097f85e82baf8ff7cb7946bdf61b1b0204121d8cc",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Published rubric distinguished from learning assessment; weights internally consistent, complete original scoring instructions and research claims pending.",
+      "depth": "Gameplay, educational content, balance, instructional strategies, ethics and evaluation.",
+      "application": "Transfer tasks, contrasting equal rubric totals and fictional learner outcomes.",
+      "examples": "Explicitly fictional route constraints and example scores distinguish product rating from demonstrated understanding.",
+      "verification": "Selected rubric arithmetic, equal-score examples, transfer feasibility and fictional count differences independently reproduced; no actual learner or rubric rater study.",
+      "readability": "Sampled definitions, source headings, practical examples and comparative additions reviewed; complete line edit and rendered inspection pending.",
+      "integration": "All 19 qualified wiki occurrences resolve to existing source paths; all 3 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Full supplementary rubric, primary claims and extended examples require review."
+    }
+  },
+  "Game Design/Frameworks & Models/GameFlow Model/GameFlow Model.md": {
+    "sha256": "4f0c20d42bbba915139b54b71b344ce1ecc1ede14f3da61e7931a17d40d83a00",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Eight expert-review elements distinguished from a universal enjoyment measure; original and follow-up publications require full review.",
+      "depth": "Evaluation criteria, competing explanations, context and limits of informal ratings.",
+      "application": "Rescue review and specific-test selection prompts.",
+      "examples": "Hesitation can indicate several different conditions; control success is not evidence of enjoyment.",
+      "verification": "Eight listed elements and selected diagnostic logic checked; representative expert review and player testing pending.",
+      "readability": "Sampled definitions, source headings, practical examples and comparative additions reviewed; complete line edit and rendered inspection pending.",
+      "integration": "All 10 qualified wiki occurrences resolve to existing source paths; all 1 section occurrences checked against exact pinned headings. Rendered navigation remains pending.",
+      "references": "Initial Pass 219 reference reconciliation recorded; complete primary publication claim and access review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Concise applied introduction; original criteria and follow-up research coverage need full verification."
+    }
   }
 }
