@@ -5282,6 +5282,84 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions.md",
+      "sha256": "36dedcaf25a3151539f85ceb4843f7b7507f71cf02a2ec82c454712c6f9d2c5e",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/genre-specific-emotions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency.md",
+      "sha256": "1401db9ab12e0faf87911e5b5a161636fdbe0c279b1fc88700cff38cbd817571",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/thematic-consistency/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Understanding Player Archetypes for Tailored Gaming Experiences.md",
+      "sha256": "e80c5747ab55140fa68f1c4629a1b7e52e0b09ad8f683c320224f9bd841b29bc",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/understanding-player-archetypes-for-tailored-gaming-experiences/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Visual and Audio Representation in Emotional Design.md",
+      "sha256": "1e12a87f9aa657d3343bcb899071e00d52ad51937e99848be21426f9d5696923",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/visual-and-audio-representation-in-emotional-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics.md",
+      "sha256": "167c26672d0d8edd2e07d6a3a4a3fca2c4f506025671a6fd1c453732b395320a",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/defining-success-metrics/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment.md",
+      "sha256": "a49d21bee789d669bc0a171651a7b26eca837497f599d625f2054baf5c5ae1c3",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/post-launch-assessment/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

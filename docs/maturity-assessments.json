@@ -10991,7 +10991,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Pending",
       "presentation": "Pending",
       "completeness": "Pending"
@@ -11003,7 +11003,7 @@
       "examples": "Three feature families distinguish accepted request from authoritative result and downstream consequence.",
       "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
       "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
-      "integration": "Inventoried 14 wiki occurrences including 0 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "integration": "All 14 wiki occurrences matched against the 464-path checkpoint inventory and 0/0 exact heading occurrences checked in pinned target source during Pass 236. Live tree and rendered navigation not independently rechecked; existing source hash retained.",
       "references": "Inventoried 2 HTTP occurrences; Pass 226 reconciliation is partial and full claim/access review remains pending.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
@@ -11020,7 +11020,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Pending",
       "presentation": "Pending",
       "completeness": "Pending"
@@ -11032,7 +11032,7 @@
       "examples": "Committed versus hold-based activation at 0.0, 0.4 and 0.6 seconds.",
       "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
       "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
-      "integration": "Inventoried 17 wiki occurrences including 0 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "integration": "All 17 wiki occurrences matched against the 464-path checkpoint inventory and 0/0 exact heading occurrences checked in pinned target source during Pass 236. Live tree and rendered navigation not independently rechecked; existing source hash retained.",
       "references": "Inventoried 3 HTTP occurrences; Pass 226 reconciliation is partial and full claim/access review remains pending.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
@@ -11049,7 +11049,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Pending",
       "presentation": "Pending",
       "completeness": "Pending"
@@ -11061,7 +11061,7 @@
       "examples": "Cosmetic variation, power-dependent state and noninteractive family distinguished.",
       "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
       "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
-      "integration": "Inventoried 12 wiki occurrences including 1 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "integration": "All 12 wiki occurrences matched against the 464-path checkpoint inventory and 1/1 exact heading occurrences checked in pinned target source during Pass 236. Live tree and rendered navigation not independently rechecked; existing source hash retained.",
       "references": "Inventoried 3 HTTP occurrences; Pass 226 reconciliation is partial and full claim/access review remains pending.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
@@ -11078,7 +11078,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Not applicable",
       "presentation": "Pending",
       "completeness": "Pending"
@@ -11090,7 +11090,7 @@
       "examples": "Four dry/wet and interactive/decorative combinations; drying changes state not family.",
       "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
       "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
-      "integration": "Inventoried 16 wiki occurrences including 2 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "integration": "All 16 wiki occurrences matched against the 464-path checkpoint inventory and 2/2 exact heading occurrences checked in pinned target source during Pass 236. Live tree and rendered navigation not independently rechecked; existing source hash retained.",
       "references": "No HTTP references or externally attributed research identified in source inventory; original illustrative design guidance.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
@@ -11107,7 +11107,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Not applicable",
       "presentation": "Pending",
       "completeness": "Pending"
@@ -11119,7 +11119,7 @@
       "examples": "Drone range cases at 25 and 35 units; existing saves require separate policy.",
       "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
       "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
-      "integration": "Inventoried 26 wiki occurrences including 0 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "integration": "All 26 wiki occurrences matched against the 464-path checkpoint inventory and 0/0 exact heading occurrences checked in pinned target source during Pass 236. Live tree and rendered navigation not independently rechecked; existing source hash retained.",
       "references": "No HTTP references or externally attributed research identified in source inventory; original illustrative design guidance.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
@@ -11136,7 +11136,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Pending",
       "presentation": "Pending",
       "completeness": "Pending"
@@ -11148,7 +11148,7 @@
       "examples": "Repeated sites do not increase unique count; three sites alone do not satisfy permit requirement.",
       "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
       "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
-      "integration": "Inventoried 17 wiki occurrences including 0 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "integration": "All 17 wiki occurrences matched against the 464-path checkpoint inventory and 0/0 exact heading occurrences checked in pinned target source during Pass 236. Live tree and rendered navigation not independently rechecked; existing source hash retained.",
       "references": "Inventoried 7 HTTP occurrences; Pass 226 reconciliation is partial and full claim/access review remains pending.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
@@ -11759,6 +11759,180 @@
       "readability": "Source headings, tables and recent instructional additions reviewed; full line edit and direct rendered inspection pending.",
       "integration": "11/11 wiki occurrences matched to 464-path inventory and pinned headings where applicable; 0/0 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
       "references": "4 HTTP occurrences inventoried; commercial examples and research claims require full verification as applicable; absence of URLs does not establish reference completeness.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and comparisons present; complete editorial, reference and representative practical review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions.md": {
+    "sha256": "36dedcaf25a3151539f85ceb4843f7b7507f71cf02a2ec82c454712c6f9d2c5e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of distinctions and illustrative contracts; comprehensive external claims and boundary review pending.",
+      "depth": "Separates genre conventions, emotional palette and activity meaning rather than prescribing emotional outcomes.",
+      "application": "Compare equivalent route and vehicle with competitive stakes or expedition goals; isolate variables.",
+      "examples": "Same racing physics, different stopping consequences and candidate emotional targets.",
+      "verification": "Illustrative comparisons reviewed; representative practical verification and learner evidence pending.",
+      "readability": "Source headings, tables and recent instructional additions reviewed; full line edit and direct rendered inspection pending.",
+      "integration": "25/25 wiki occurrences matched to 464-path inventory and pinned headings where applicable; 1/1 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "4 HTTP occurrences inventoried; commercial examples and research claims require full verification as applicable; absence of URLs does not establish reference completeness.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and comparisons present; complete editorial, reference and representative practical review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency.md": {
+    "sha256": "1401db9ab12e0faf87911e5b5a161636fdbe0c279b1fc88700cff38cbd817571",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of distinctions and illustrative contracts; comprehensive external claims and boundary review pending.",
+      "depth": "Separates thematic interpretation from recurring mechanics, incentives, and consequences.",
+      "application": "Cross-discipline checklist and repeated food allocation review.",
+      "examples": "Three days produce six surplus units; reserve/contribution pairs 6/0, 3/3 and 0/6.",
+      "verification": "3 illustrative arithmetic/state assertions recomputed; actual implementation and player evidence pending.",
+      "readability": "Source headings, tables and recent instructional additions reviewed; full line edit and direct rendered inspection pending.",
+      "integration": "14/14 wiki occurrences matched to 464-path inventory and pinned headings where applicable; 0/0 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "0 HTTP occurrences inventoried; commercial examples and research claims require full verification as applicable; absence of URLs does not establish reference completeness.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and comparisons present; complete editorial, reference and representative practical review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Understanding Player Archetypes for Tailored Gaming Experiences.md": {
+    "sha256": "e80c5747ab55140fa68f1c4629a1b7e52e0b09ad8f683c320224f9bd841b29bc",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of distinctions and illustrative contracts; comprehensive external claims and boundary review pending.",
+      "depth": "Distinguishes archetype shorthand from validated personality classification, and preference from discoverability.",
+      "application": "Compare decoration access points while retaining costs and options; record exposure before inferring motives.",
+      "examples": "Crafting optimization, gifting and appearance customization can produce the same telemetry event.",
+      "verification": "Illustrative comparisons reviewed; representative practical verification and learner evidence pending.",
+      "readability": "Source headings, tables and recent instructional additions reviewed; full line edit and direct rendered inspection pending.",
+      "integration": "12/12 wiki occurrences matched to 464-path inventory and pinned headings where applicable; 0/0 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "4 HTTP occurrences inventoried; commercial examples and research claims require full verification as applicable; absence of URLs does not establish reference completeness.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and comparisons present; complete editorial, reference and representative practical review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Visual and Audio Representation in Emotional Design.md": {
+    "sha256": "1e12a87f9aa657d3343bcb899071e00d52ad51937e99848be21426f9d5696923",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of distinctions and illustrative contracts; comprehensive external claims and boundary review pending.",
+      "depth": "Separates required state information from atmospheric treatment and assigns discipline responsibilities.",
+      "application": "Test warning thresholds, recovery and optional presentation channels.",
+      "examples": "Oxygen at or below 30% is low, at or below 10% critical with precedence.",
+      "verification": "7 illustrative arithmetic/state assertions recomputed; actual implementation and player evidence pending.",
+      "readability": "Source headings, tables and recent instructional additions reviewed; full line edit and direct rendered inspection pending.",
+      "integration": "8/8 wiki occurrences matched to 464-path inventory and pinned headings where applicable; 1/1 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "1 HTTP occurrences inventoried; commercial examples and research claims require full verification as applicable; absence of URLs does not establish reference completeness.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and comparisons present; complete editorial, reference and representative practical review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics.md": {
+    "sha256": "167c26672d0d8edd2e07d6a3a4a3fca2c4f506025671a6fd1c453732b395320a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of distinctions and illustrative contracts; comprehensive external claims and boundary review pending.",
+      "depth": "Distinguishes self-report, behavior, physiology, denominators and missing-response bounds.",
+      "application": "Define decision criteria, investigate competing causes and retain missing responses.",
+      "examples": "Two 20-participant rescue samples: usable response rates 75% and 83.3%; confirmed rates 60% and 75%; bounds 60–80% and 75–85%.",
+      "verification": "8 illustrative arithmetic/state assertions recomputed; actual implementation and player evidence pending.",
+      "readability": "Source headings, tables and recent instructional additions reviewed; full line edit and direct rendered inspection pending.",
+      "integration": "18/18 wiki occurrences matched to 464-path inventory and pinned headings where applicable; 0/0 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "6 HTTP occurrences inventoried; commercial examples and research claims require full verification as applicable; absence of URLs does not establish reference completeness.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance and comparisons present; complete editorial, reference and representative practical review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment.md": {
+    "sha256": "a49d21bee789d669bc0a171651a7b26eca837497f599d625f2054baf5c5ae1c3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of distinctions and illustrative contracts; comprehensive external claims and boundary review pending.",
+      "depth": "Distinguishes investigation trigger, diagnosis, success criterion, version and audience changes.",
+      "application": "Compare equivalent transition routes and preserve narrative guardrails.",
+      "examples": "Companion departure cue may improve recognition while spoiling a later reveal; persistence defects require different fixes.",
+      "verification": "Illustrative comparisons reviewed; representative practical verification and learner evidence pending.",
+      "readability": "Source headings, tables and recent instructional additions reviewed; full line edit and direct rendered inspection pending.",
+      "integration": "14/14 wiki occurrences matched to 464-path inventory and pinned headings where applicable; 0/0 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "2 HTTP occurrences inventoried; commercial examples and research claims require full verification as applicable; absence of URLs does not establish reference completeness.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied guidance and comparisons present; complete editorial, reference and representative practical review pending."
     }
