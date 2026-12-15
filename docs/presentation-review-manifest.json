@@ -5594,6 +5594,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online.md",
+      "sha256": "3c4bf899a062b3460b95a28c04225815b132c8bece4bf63dd7e113b1e8714781",
+      "url": "/game-design/genre-dissection/game-genres/massively-multiplayer-online/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Music - Rhythm.md",
+      "sha256": "9fd2779860b23c1451d28e5b424f8b7e703577aa7f5d0519918d46bc5947db43",
+      "url": "/game-design/genre-dissection/game-genres/music-rhythm/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Party - Board Games.md",
+      "sha256": "cb6c1a3ef5fc69f68c320378ca085bae245dd130a0e8b4a51e9feb54099b70be",
+      "url": "/game-design/genre-dissection/game-genres/party-board-games/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Tabletop.md",
+      "sha256": "8926d0d6ea6cb90bf3bcab229063347f1355e92e3e6df5612a64aa53457682de",
+      "url": "/game-design/genre-dissection/game-genres/tabletop/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Passive.md",
+      "sha256": "b4ae2c7ab73aa9cf26c36a9124a5b75822197f4b505719ec2e2cd422fc1dd9b2",
+      "url": "/game-design/genre-dissection/game-genres/passive/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Educational - Informative.md",
+      "sha256": "d5adc28f3aef0f07aabc1fc70865ba7860d2ce2e58504c45e1a4fc31ab3b4770",
+      "url": "/game-design/genre-dissection/game-genres/educational-informative/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Gambling.md",
+      "sha256": "4d9f3068e255970014ba9d55b0a37bb2df76aac58d854f5b7b9d4226a02642cd",
+      "url": "/game-design/genre-dissection/game-genres/gambling/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

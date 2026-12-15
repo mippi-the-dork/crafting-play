@@ -12458,5 +12458,208 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied guidance present; full editorial and representative practical verification pending."
     }
+  },
+  "Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online.md": {
+    "sha256": "3c4bf899a062b3460b95a28c04225815b132c8bece4bf63dd7e113b1e8714781",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review; comprehensive historical, mechanical and research-claim verification pending.",
+      "depth": "Distinguishes persistence, shared objectives, population, contribution and local versus service-wide interactions.",
+      "application": "Test low and crowded populations, delayed arrival, disconnects and retried contributions; specify overflow and recognition.",
+      "examples": "Twelve-unit repair project with independent contributions, plus fixed 24-repair workload across participant counts.",
+      "verification": "8 selected illustrative arithmetic or rule assertions recomputed; representative implementation and learner evidence pending.",
+      "readability": "Source headings, tables and instructional sections reviewed; full line edit and rendered inspection pending.",
+      "integration": "17/17 wiki occurrences matched against existing assessment paths or fetched source files; 0/0 exact section occurrences verified at the pinned revision. Rendered navigation not independently rechecked.",
+      "references": "2 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; full editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/Game Genres/Music - Rhythm.md": {
+    "sha256": "9fd2779860b23c1451d28e5b424f8b7e703577aa7f5d0519918d46bc5947db43",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review; comprehensive historical, mechanical and research-claim verification pending.",
+      "depth": "Separates musical timing, cue readability, input combinations, calibration and expression.",
+      "application": "Compare charts using identical timing tolerance and cues; separate incorrect combinations from signed timing errors.",
+      "examples": "120 BPM chart densities and fictional calibration samples demonstrate different sources of difficulty.",
+      "verification": "6 selected illustrative arithmetic or rule assertions recomputed; representative implementation and learner evidence pending.",
+      "readability": "Source headings, tables and instructional sections reviewed; full line edit and rendered inspection pending.",
+      "integration": "10/10 wiki occurrences matched against existing assessment paths or fetched source files; 0/0 exact section occurrences verified at the pinned revision. Rendered navigation not independently rechecked.",
+      "references": "1 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; full editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/Game Genres/Party - Board Games.md": {
+    "sha256": "cb6c1a3ef5fc69f68c320378ca085bae245dd130a0e8b4a51e9feb54099b70be",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review; comprehensive historical, mechanical and research-claim verification pending.",
+      "depth": "Distinguishes social participation, turn structure, downtime and rule complexity from competitive outcomes.",
+      "application": "Observe one complete circuit, compare preparation during other turns, and test missed-round reentry and independent rules teaching.",
+      "examples": "Four-player delivery game with 20-second turns and alternative reentry policies.",
+      "verification": "3 selected illustrative arithmetic or rule assertions recomputed; representative implementation and learner evidence pending.",
+      "readability": "Source headings, tables and instructional sections reviewed; full line edit and rendered inspection pending.",
+      "integration": "14/14 wiki occurrences matched against existing assessment paths or fetched source files; 2/2 exact section occurrences verified at the pinned revision. Rendered navigation not independently rechecked.",
+      "references": "2 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; full editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/Game Genres/Tabletop.md": {
+    "sha256": "8926d0d6ea6cb90bf3bcab229063347f1355e92e3e6df5612a64aa53457682de",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review; comprehensive historical, mechanical and research-claim verification pending.",
+      "depth": "Separates public/private state, timing, adjudication, digital enforcement and independent rule interpretation.",
+      "application": "Give written rules to a new group; test simultaneous effects, interrupted turns, bonus actions and saved-state restoration.",
+      "examples": "Rescue hazard timing and supply-crate bonus with an explicit end-turn boundary.",
+      "verification": "3 selected illustrative arithmetic or rule assertions recomputed; representative implementation and learner evidence pending.",
+      "readability": "Source headings, tables and instructional sections reviewed; full line edit and rendered inspection pending.",
+      "integration": "12/12 wiki occurrences matched against existing assessment paths or fetched source files; 2/2 exact section occurrences verified at the pinned revision. Rendered navigation not independently rechecked.",
+      "references": "2 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; full editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/Game Genres/Passive.md": {
+    "sha256": "b4ae2c7ab73aa9cf26c36a9124a5b75822197f4b505719ec2e2cd422fc1dd9b2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review; comprehensive historical, mechanical and research-claim verification pending.",
+      "depth": "Distinguishes low continuous input from low agency and storage limits from lost earned resources.",
+      "application": "Test empty, partial and full storage, return after simulated absence, interrupted sessions and production resumption.",
+      "examples": "Six-per-hour capped workshop and two-per-hour workshop beginning with four stored units.",
+      "verification": "11 selected illustrative arithmetic or rule assertions recomputed; representative implementation and learner evidence pending.",
+      "readability": "Source headings, tables and instructional sections reviewed; full line edit and rendered inspection pending.",
+      "integration": "14/14 wiki occurrences matched against existing assessment paths or fetched source files; 2/2 exact section occurrences verified at the pinned revision. Rendered navigation not independently rechecked.",
+      "references": "1 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; full editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/Game Genres/Educational - Informative.md": {
+    "sha256": "d5adc28f3aef0f07aabc1fc70865ba7860d2ce2e58504c45e1a4fc31ab3b4770",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review; comprehensive historical, mechanical and research-claim verification pending.",
+      "depth": "Separates learning objectives, practice, transfer, game performance and evidence of instructional effectiveness.",
+      "application": "Compare prior knowledge, in-game performance and unfamiliar tasks; control unrelated barriers and involve subject experts.",
+      "examples": "Water allocation shortage and capacity tasks with changed numerical and surface context.",
+      "verification": "5 selected illustrative arithmetic or rule assertions recomputed; representative implementation and learner evidence pending.",
+      "readability": "Source headings, tables and instructional sections reviewed; full line edit and rendered inspection pending.",
+      "integration": "14/14 wiki occurrences matched against existing assessment paths or fetched source files; 0/0 exact section occurrences verified at the pinned revision. Rendered navigation not independently rechecked.",
+      "references": "3 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; full editorial and representative practical verification pending."
+    }
+  },
+  "Game Design/Genre Dissection/Game Genres/Gambling.md": {
+    "sha256": "4d9f3068e255970014ba9d55b0a37bb2df76aac58d854f5b7b9d4226a02642cd",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review; comprehensive historical, mechanical and research-claim verification pending.",
+      "depth": "Distinguishes chance, player agency, fictional stakes, paid acquisition and consumer-protection obligations.",
+      "application": "Compare plain versus animated fictional outcomes for comprehension; verify free exit and no purchases, redeemable rewards or wagering links.",
+      "examples": "Three-token replacement demonstration illustrates independent outcomes without real stakes.",
+      "verification": "2 selected illustrative arithmetic or rule assertions recomputed; representative implementation and learner evidence pending.",
+      "readability": "Source headings, tables and instructional sections reviewed; full line edit and rendered inspection pending.",
+      "integration": "9/9 wiki occurrences matched against existing assessment paths or fetched source files; 1/1 exact section occurrences verified at the pinned revision. Rendered navigation not independently rechecked.",
+      "references": "1 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied guidance present; full editorial and representative practical verification pending."
+    }
   }
 }
