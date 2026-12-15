@@ -4515,6 +4515,71 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX.md",
+      "sha256": "dfc0e7edf639d44ba80bbe910af71fa56cb4be28d30dbfc65e6c1345ce47cfa1",
+      "url": "/game-design/design-tooling-and-data-driven-design/designer-facing-tool-ux/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization.md",
+      "sha256": "27f35b51fbad669334ccc8cfc690f89768d7bcc555f0b6131a70867bba48910f",
+      "url": "/game-design/design-tooling-and-data-driven-design/gameplay-debug-visualization/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks.md",
+      "sha256": "6d693d3b5d2d26b8b34dc48d669ac0d5584e8bea7c11a68f520a728c413274b8",
+      "url": "/game-design/design-tooling-and-data-driven-design/design-test-fixtures-and-regression-checks/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption.md",
+      "sha256": "1d515542825754a2c6dd04999bed5f914dd27bd9998b969a5444f5172a4821d1",
+      "url": "/game-design/design-tooling-and-data-driven-design/tool-workflow-testing-and-adoption/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise.md",
+      "sha256": "d5372314f14dc91b3c100d17ac2c57b94cf59924a52e196b3b42d45f17439bfa",
+      "url": "/game-design/design-tooling-and-data-driven-design/design-tooling-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

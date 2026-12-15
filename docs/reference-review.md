@@ -185,3 +185,7 @@ Inventoried all 13 chapters. Four initially contained five named attribution occ
 Linked previously missed Microsoft PlayFab ETags and concurrency control in Economy v2 attribution in Versioned Data and Import Workflows. Eight identified distinct destinations and ten link occurrences across seven chapters. Prior source review identified the official documentation; comprehensive source-claim verification remains pending.
 
 - https://learn.microsoft.com/en-us/xbox/playfab/economy-monetization/economy-v2/tutorials/etags-and-concurrency-control
+
+## Design Tooling reference follow-up, pass 206
+
+Linked the previously missed repeated Katharine Neil GDC attribution in Tool Workflow Testing and Adoption using the existing official destination. Identified an additional pre-existing Epic Automation Test Framework link in Design Test Fixtures and Regression Checks; normalized the two links to the same documentation URL. The prior occurrence and reference-bearing chapter counts were incomplete; full reference inventory and claim review remain pending. No new publication destination introduced.

@@ -22,7 +22,7 @@ Pick a few representative tasks. Include first-time use, repeated work, correcti
 
 Introduce changes with documentation, examples and a way to report problems. If old and new workflows run in parallel, specify the migration boundary and prevent conflicting edits. Keep a fallback until the replacement has established its value.
 
-Katharine Neil's GDC session *Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough* is further reading on choosing tools for design work. [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|tooling fundamentals]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|design reviews]] help decide which improvements are worth pursuing.
+Katharine Neil's GDC session [*Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough*](https://www.gdcvault.com/play/1023975/Game-Design-Tools-For-When) is further reading on choosing tools for design work. [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|tooling fundamentals]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|design reviews]] help decide which improvements are worth pursuing.
 
 ## Measure the cost of correcting a mistake
 
