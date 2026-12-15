@@ -35,6 +35,22 @@ flowchart TD
 
 For the next practical step, see [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration|Cross-Disciplinary Collaboration]]. This short review method is a Crafting Play application, not an additional component of the published model.
 
+### Locate a change in the authored design and the unfolding experience
+
+In Floodline Rescue, the player might reach the junction with no understanding of the battery's later use. The relevant problem might be in the blueprint, the implemented mechanics or the interface.
+
+| Candidate cause | What to inspect |
+|---|---|
+| Blueprint | Is there an intended later opportunity to use the battery? |
+| Mechanics | Is the retained resource actually available in that later situation? |
+| Interface | Can the player perceive the opportunity before choosing a route? |
+
+Hold the route costs and durations constant while comparing ways to communicate the later opportunity. Observe the actual decision and the later encounter, rather than evaluating only the junction in isolation. The player may interpret the trade-off differently once they have experienced a consequence.
+
+DDE's Design categories are not the four elements in [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model|the Elemental Tetrad]]. Blueprint, Mechanics and Interface describe authored design within DDE; the Tetrad examines the interdependence of mechanics, story, aesthetics and technology. A single change can be investigated from both perspectives without treating their categories as exact equivalents.
+
+This review procedure is a Crafting Play application of the published distinctions.
+
 ## 1. Design
 
 The published framework divides Design into Blueprint, Mechanics and Interface. These are not department names. They tell us different ways a design exists.

@@ -20,6 +20,23 @@ Rogério Junior and Frutuoso Silva's 2021 paper, [*Redefining the MDA Framework:
 
 For the next practical step, see [[Game Design/Game Design Production and Collaboration/Game Design Documentation|Game Design Documentation]]. This short review method is a Crafting Play application, not an additional component of the published model.
 
+### Distinguish an entity from the responsibility you are specifying
+
+In Floodline Rescue, a lift is an entity. Its travel duration and power requirement are data. Moving the survivor after a valid activation is an operation that supports the intended evacuation dynamics.
+
+| Record | Example |
+|---|---|
+| Entity | Lift |
+| Authored values | 12-second traversal; one battery required |
+| Relevant responsibility | Accept eligible activation and enable traversal under the stated rule |
+| Simple dynamic to inspect | Traversing the lift route |
+| Complex dynamic to investigate | Comparing time margin against the value of retaining the battery |
+| Aesthetic objective | Tension around spending a limited resource |
+
+This is a provisional design classification for the fictional example, not a claim that every lift in every game belongs to the same published category. The importance of an operation depends on its role in the intended dynamics. The number stored in a duration field is not itself a runtime behavior.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic contracts]] to document acceptance and state changes, and [[Game Design/Frameworks & Models/MDA Framework/MDA Framework|MDA]] for a broader rules-to-experience review. A consistent classification can make a handoff clearer, but it cannot establish that the predicted strategy will occur.
+
 ## 1. Objective and Context
 
 ### 1.1 Objective

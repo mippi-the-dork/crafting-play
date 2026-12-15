@@ -28,6 +28,16 @@ flowchart TD
     D -.->|"Infer the rules"| M
 ```
 
+### Compare the same rule from different frameworks
+
+A battery-powered lift in Floodline Rescue requires one battery and takes 12 seconds. The bridge takes 18 seconds and consumes none. With 24 seconds available, the lift leaves 12 seconds of margin and the bridge leaves six. Both are feasible under the stated rules.
+
+MDA separates those authored relationships from the behavior they may produce. Choosing the lift to preserve time is a possible dynamic. Tension or relief is an experience to investigate, not a property of the timer.
+
+[[Game Design/Frameworks & Models/AGE Framework/AGE framework|AGE]] instead asks which actions form the evacuation activity. [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework|RMDA]] helps specify which entity responsibilities produce the behavior. [[Game Design/Frameworks & Models/DDE Model/DDE Model|DDE]] also considers the authored blueprint and interface and the experience as it unfolds. In [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model|the Elemental Tetrad]], aesthetics refers to the sensory qualities of the game rather than the MDA category of experienced responses.
+
+These aren't interchangeable names for the same three boxes. Choose the framework according to the uncertainty you need to resolve. This comparison is a Crafting Play application, not an extension to the original MDA definitions.
+
 ## 1. Mechanics:
 
 Start with the rules, not the intended feeling.

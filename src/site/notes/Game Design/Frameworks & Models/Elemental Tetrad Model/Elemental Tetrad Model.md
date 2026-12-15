@@ -31,6 +31,16 @@ Technology isn't synonymous with a game engine. A deck of cards, a board, dice a
 
 The tetrad is a **model** of the game's makeup. You can also use it as a design lens, a way to interrogate an idea from a particular perspective. The diagnostic matrices, phase gates, audits and framework bridges below are applications developed for Crafting Play. They're not additional elements of Schell's original model.
 
+### Distinguish sensory presentation from the experienced result
+
+The flood warning in Floodline Rescue may be communicated through water movement, sound and lighting. In the Elemental Tetrad these are aspects of aesthetics. The tension a player might experience when interpreting the warning is closer to what [[Game Design/Frameworks & Models/MDA Framework/MDA Framework|MDA]] calls aesthetics. Using the same word does not make the definitions identical.
+
+A useful cross-element review begins with a specific disagreement. Suppose the bridge looks unsafe because its geometry appears disconnected, but the authored rules allow traversal. Inspect the intended rule, environmental story, visible route and actual collision together. A different reward does not resolve an inconsistency between those elements.
+
+If the bridge is intentionally dangerous-looking, preserve that tone while testing whether players can distinguish danger from impossibility. Work with the relevant disciplines on a shared requirement and test it in the actual playable space.
+
+Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model|Clarity]] if the problem recurs across multiple routes. The Tetrad helps identify the interdependent elements; Clarity helps establish a reusable communication pattern. This is an original Crafting Play comparison, not a new element of the Tetrad.
+
 ### Relationships between the elements
 
 There are six pairwise relationships worth checking. A decision can involve any number of them.

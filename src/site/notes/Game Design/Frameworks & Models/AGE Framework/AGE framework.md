@@ -41,6 +41,16 @@ flowchart TD
     E -.->|"Informs future choices"| A
 ```
 
+### Check an activity rather than just its action list
+
+In the original Floodline Rescue exercise, the player can guide the survivor, move and insert a battery. Those verbs do not establish whether the evacuation activity is viable. The rules and goal determine whether a particular sequence can accomplish it.
+
+Suppose a separate prototype variant requires the player to carry the survivor. The lift's original 12-second route assumes guiding. If putting the survivor down and picking them up adds four seconds, that variant takes 16 seconds, leaving eight seconds before the original 24-second deadline. Do not silently change the shared exercise to use this new time.
+
+Before tuning, inspect the required action sequence, the eligibility rules and whether the activity still reaches its goal. Then observe how a player performs the activity and what it means to them.
+
+[[Game Design/Frameworks & Models/MDA Framework/MDA Framework|MDA]] can investigate the resulting route preferences. AGE is useful here because the immediate question is whether the available actions actually compose the intended activity. The arithmetic establishes feasibility under the variant's assumptions, not whether carrying feels more engaging.
+
 ## Core Analytical Functions
 
 Use the framework to analyze an existing game or design a new feature. For analysis, start with the available actions and ask what they allow the player to do. For feature design, you can start with an experience goal and work backward to the activities and actions that might support it.
