@@ -128,7 +128,7 @@ Design owns the state meanings and necessary information. Art and audio develop 
 
 ## Further reading
 
-- Jonauskaite, Domicele, et al. *Universal Patterns in Color-Emotion Associations Are Further Shaped by Linguistic and Geographic Proximity*. Psychological Science, 2020.
+- Jonauskaite, Domicele, et al. [*Universal Patterns in Color-Emotion Associations Are Further Shaped by Linguistic and Geographic Proximity*](https://pubmed.ncbi.nlm.nih.gov/32900287/). Psychological Science, 2020.
 - Ninja Theory. *Hellblade: Senua's Sacrifice Development Diary 27: Senua's Soundscape*. 2017.
 - Lilja, Tobias. *Little Nightmares (Original Soundtrack)*. 2017.
 - Collins, Karen. *Game Sound: An Introduction to the History, Theory, and Practice of Video Game Music and Sound Design*. MIT Press, 2008.

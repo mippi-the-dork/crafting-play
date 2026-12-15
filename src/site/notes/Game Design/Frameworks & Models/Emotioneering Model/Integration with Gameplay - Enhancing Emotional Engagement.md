@@ -79,7 +79,7 @@ Adaptation can be systemic or authored. An AI search state, a change in a relati
 
 The player has limited ways to deal with the alien and must often evade or distract it. Its behavior, environmental layout, sound and limited defensive capabilities work together to give the player a reason to be uncertain about taking a route.
 
-Alistair Hope's GDC talk *Building Fear in Alien: Isolation* describes the team's goal of making a single alien a meaningful threat to a less powerful player. Simon Ridge and Tobias Kleanthous also describe the creature's systemic AI and animation in their 2014 development article.
+Alistair Hope's GDC talk [*Building Fear in Alien: Isolation*](https://www.gdcvault.com/play/1021852/Building-Fear-in-Aliens) describes the team's goal of making a single alien a meaningful threat to a less powerful player. Simon Ridge and Tobias Kleanthous also describe the creature's systemic AI and animation in their 2014 development article.
 
 Study how the creature's presence changes the value of ordinary actions such as moving through a corridor. This doesn't mean the AI learns every individual player's strategies or that fear stays constant. Familiarity, available resources and the player's understanding of the rules all change the experience.
 
@@ -109,7 +109,7 @@ See [[Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Des
 
 ## Find where the feeling comes from
 
-Jonathan Frome's 2007 model distinguishes observable aspects of the game from aspects experienced through acting in it. He considers four kinds of emotional inputs: the sensory or simulated environment, the events and people in the story, success or failure in the game, and the game as a designed work. His model is descriptive and focuses on individual single-player experiences.
+Jonathan Frome's [2007 model](https://dl.digra.org/index.php/dl/article/view/325) distinguishes observable aspects of the game from aspects experienced through acting in it. He considers four kinds of emotional inputs: the sensory or simulated environment, the events and people in the story, success or failure in the game, and the game as a designed work. His model is descriptive and focuses on individual single-player experiences.
 
 Consider a character crossing a collapsing bridge in a fictional rescue game.
 
@@ -163,5 +163,5 @@ Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Obj
 
 - Hunicke, Robin, Marc LeBlanc and Robert Zubek. [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/). AAAI Workshop on Challenges in Game AI, 2004.
 - Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.
-- Hope, Alistair. *Building Fear in Alien: Isolation*. Game Developers Conference, 2015.
-- Ridge, Simon and Tobias Kleanthous. *How Creative Assembly Brought an Iconic Monster to Life in Alien: Isolation*. PlayStation Blog, 2014.
+- Hope, Alistair. [*Building Fear in Alien: Isolation*](https://www.gdcvault.com/play/1021852/Building-Fear-in-Aliens). Game Developers Conference, 2015.
+- Ridge, Simon and Tobias Kleanthous. [*How Creative Assembly Brought an Iconic Monster to Life in Alien: Isolation*](https://blog.playstation.com/archive/2014/10/07/creative-assembly-brought-iconic-monster-life-alien-isolation). PlayStation Blog, 2014.

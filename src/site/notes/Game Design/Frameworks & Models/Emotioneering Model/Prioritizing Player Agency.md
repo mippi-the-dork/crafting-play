@@ -129,6 +129,6 @@ Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|testi
 
 ## Further reading
 
-- Murray, Janet H. *Hamlet on the Holodeck: The Future of Narrative in Cyberspace*. 1997.
+- Murray, Janet H. [*Hamlet on the Holodeck: The Future of Narrative in Cyberspace*](https://mitpress.mit.edu/9780262631877/hamlet-on-the-holodeck/). Originally published 1997; linked MIT Press paperback edition.
 - Wardrip-Fruin, Noah, Michael Mateas, Steven Dow and Serdar Sali. [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369). DiGRA, 2009.
 - Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8). Motivation and Emotion, 2006.

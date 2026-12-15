@@ -103,7 +103,7 @@ Keep the map manageable. Update it when the encounter changes, assign responsibi
 
 ## Include the time between playable moments
 
-Gordon Calleja's *Emotional involvement in digital games* (2011, section 2) describes immediate involvement and longer-term involvement as two phases of his Player Involvement Model. A player can think about a game while not playing. A journey map that only tracks tension from the first minute of a mission to its final minute may miss why the player wants to return.
+Gordon Calleja's [*Emotional involvement in digital games*](https://www.inderscience.com/info/e_inarticle.php?artid=37767) (2011, section 2) describes immediate involvement and longer-term involvement as two phases of his Player Involvement Model. A player can think about a game while not playing. A journey map that only tracks tension from the first minute of a mission to its final minute may miss why the player wants to return.
 
 In the expedition example, record what the player expects to find when they leave camp, what remains unresolved when they return and what they might want to do next. In a session study, ask what they remember without showing the previous map first. In a follow-up, ask what they were considering before coming back. Don't treat returning as proof that the planned experience occurred. A friend might have invited them, or they might simply want to finish an objective.
 

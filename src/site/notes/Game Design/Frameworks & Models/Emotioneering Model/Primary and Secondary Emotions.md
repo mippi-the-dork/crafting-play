@@ -68,7 +68,7 @@ No single measurement gives us direct access to what someone feels. Use a combin
 
 ## Record mixed reactions separately
 
-The 2016 workshop paper by Mekler, Rank, Steinemann and Iacovides discusses positive and negative affect together as a design topic. It's a workshop proposal, not a controlled study establishing how to produce a particular emotional response.
+The 2016 workshop paper by Mekler, Rank, Steinemann, Birk and Iacovides discusses positive and negative affect together as a design topic. It's a workshop proposal, not a controlled study establishing how to produce a particular emotional response.
 
 A player might report relief at getting through an encounter, disappointment at losing a companion and pride in a difficult decision. Don't average these into a single satisfaction number. Ask which part of the encounter each reaction refers to. If relief came from the fight ending because the controls felt awkward, that isn't necessarily the relief the story was aiming for.
 
@@ -105,7 +105,7 @@ Compare an optional rescue with an otherwise equivalent required rescue if you w
 
 ## Further reading
 
-- Ekman, Paul. *An Argument for Basic Emotions*. Cognition and Emotion, 1992.
-- Barrett, Lisa Feldman. *The Theory of Constructed Emotion: An Active Inference Account of Interoception and Categorization*. Social Cognitive and Affective Neuroscience, 2017.
+- Ekman, Paul. [*An Argument for Basic Emotions*](https://doi.org/10.1080/02699939208411068). Cognition and Emotion, 1992.
+- Barrett, Lisa Feldman. [*The Theory of Constructed Emotion: An Active Inference Account of Interoception and Categorization*](https://pubmed.ncbi.nlm.nih.gov/27798257/). Social Cognitive and Affective Neuroscience, 2017.
 - Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.
-- Mekler, Elisa D., Stefan Rank, Sharon T. Steinemann and Ioanna Iacovides. *Designing for Emotional Complexity in Games: The Interplay of Positive and Negative Affect*. CHI PLAY workshop paper, 2016.
+- Mekler, Elisa D., Stefan Rank, Sharon T. Steinemann, Max Valentin Birk and Ioanna Iacovides. [*Designing for Emotional Complexity in Games: The Interplay of Positive and Negative Affect*](https://doi.org/10.1145/2968120.2968126). CHI PLAY workshop paper, 2016.

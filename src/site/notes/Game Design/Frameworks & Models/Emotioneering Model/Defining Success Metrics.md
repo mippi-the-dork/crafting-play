@@ -113,7 +113,7 @@ When someone reports frustration, that word alone doesn't identify the design pr
 | Three attempts at a rescue | I wanted to save both people. | Challenge and alternate strategies |
 | Three attempts at a rescue | I hated having to repeat the dialogue. | Retry boundaries and pacing |
 
-These are invented records to illustrate the method. Don't convert the categories into a diagnostic score or assume the account captures every cause. Frome's *Eight Ways Videogames Generate Emotion* (2007) offers a descriptive way to separate performance, story, presentation and other aspects of play. Use [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|the challenge exercise]] to test a proposed cause with a small build change.
+These are invented records to illustrate the method. Don't convert the categories into a diagnostic score or assume the account captures every cause. Frome's [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325) (2007) offers a descriptive way to separate performance, story, presentation and other aspects of play. Use [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|the challenge exercise]] to test a proposed cause with a small build change.
 
 ## Make the comparison denominator explicit
 
@@ -159,9 +159,9 @@ Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Lim
 
 ## Further reading
 
-- Bradley, Margaret M. and Peter J. Lang. *Measuring Emotion: The Self-Assessment Manikin and the Semantic Differential*. Journal of Behavior Therapy and Experimental Psychiatry, 1994.
-- Ravaja, Niklas, Timo Saari, Mikko Salminen, Jari Laarni, Jussi Holopainen and Aki Järvinen. *Emotional Response Patterns and Sense of Presence during Video Games: Potential Criterion Variables for Game Design*. NordiCHI, 2004.
-- Barrett, Lisa Feldman, Ralph Adolphs, Stacy Marsella, Aleix M. Martinez and Seth D. Pollak. *Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements*. Psychological Science in the Public Interest, 2019.
+- Bradley, Margaret M. and Peter J. Lang. [*Measuring Emotion: The Self-Assessment Manikin and the Semantic Differential*](https://pubmed.ncbi.nlm.nih.gov/7962581/). Journal of Behavior Therapy and Experimental Psychiatry, 1994.
+- Ravaja, Niklas, Timo Saari, Mikko Salminen, Jari Laarni, Jussi Holopainen and Aki Järvinen. [*Emotional Response Patterns and Sense of Presence during Video Games: Potential Criterion Variables for Game Design*](https://research.aalto.fi/en/publications/emotional-response-patterns-and-sense-of-presence-during-video-ga/). NordiCHI, 2004.
+- Barrett, Lisa Feldman, Ralph Adolphs, Stacy Marsella, Aleix M. Martinez and Seth D. Pollak. [*Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements*](https://pubmed.ncbi.nlm.nih.gov/31313636/). Psychological Science in the Public Interest, 2019.
 - Vanden Abeele, Vero, Katta Spiel, Lennart Nacke, Daniel Johnson and Kathrin Gerling. [*Development and Validation of the Player Experience Inventory: A Scale to Measure Player Experiences at the Level of Functional and Psychosocial Consequences*](https://www.sciencedirect.com/science/article/pii/S1071581919301302). International Journal of Human-Computer Studies, 2020. See the [PXI project's publications](https://playerexperienceinventory.org/pub) for related instruments and research. These links identify the published work, not permission to reproduce or modify questionnaire items.
 
 For released games, define version, eligibility and guardrails before comparing outcomes. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]].

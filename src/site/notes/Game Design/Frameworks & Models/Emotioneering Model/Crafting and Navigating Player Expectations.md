@@ -82,7 +82,7 @@ When an expectation is wrong, decide whether the game should support the expecte
 
 After a deliberate surprise, ask what the player expects to happen in the next comparable situation. If they understand the new rule, their explanation and action should reflect it. If they simply avoid all similar objects, you might have taught a broader rule than intended.
 
-Howell, Stevens and Eyles' 2014 framework examines disruption of knowledge learned from this game, from other games and from outside games. It suggests ways to investigate relearning rather than presuming that surprise equals engagement. Try the valve exercise in [[Game Design/Genre Dissection/The Convention Subversion Framework\|the Convention Subversion Framework]] to identify which expectation your players brought into a room.
+Howell, Stevens and Eyles' [2014 framework](https://dl.digra.org/index.php/dl/article/view/636) examines disruption of knowledge learned from this game, from other games and from outside games. It suggests ways to investigate relearning rather than presuming that surprise equals engagement. Try the valve exercise in [[Game Design/Genre Dissection/The Convention Subversion Framework\|the Convention Subversion Framework]] to identify which expectation your players brought into a room.
 
 
 ## Check whether an expectation transfers to a new situation

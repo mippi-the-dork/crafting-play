@@ -8,7 +8,7 @@ A persona is a fictional but evidence-informed representation of a group of peop
 
 Personas help the team remember who it is designing for when making decisions. For example, "make the tutorial accessible" is a broad instruction. A profile of a player returning to the game after a two-week break with limited time to play gives the team a specific situation to consider. Use [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] when research challenges a feature the team already likes. A persona should inform the conversation, not settle it.
 
-John Pruitt and Jonathan Grudin discuss personas as a way to bring qualitative and quantitative research into design decisions in *Personas: Practice and Theory* (2003). A persona is useful because it brings evidence together, not because it sounds like a convincing fictional person.
+John Pruitt and Jonathan Grudin discuss personas as a way to bring qualitative and quantitative research into design decisions in [*Personas: Practice and Theory*](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/pruitt-grudinold.pdf) (2003). A persona is useful because it brings evidence together, not because it sounds like a convincing fictional person.
 
 ## Building a persona
 
@@ -134,7 +134,7 @@ Use [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identify
 
 ## Further reading
 
-- Pruitt, John and Jonathan Grudin. *Personas: Practice and Theory*. Designing for User Experiences, 2003.
+- Pruitt, John and Jonathan Grudin. [*Personas: Practice and Theory*](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/pruitt-grudinold.pdf). Designing for User Experiences, 2003.
 - Cooper, Alan. *The Inmates Are Running the Asylum*. 1999.
 
 [^persona]: John Pruitt and Jonathan Grudin (2003), [*Personas: Practice and Theory*](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/pruitt-grudinold.pdf), Figure 1 and the accompanying discussion of supporting documentation, evidence links and follow-up visits.
