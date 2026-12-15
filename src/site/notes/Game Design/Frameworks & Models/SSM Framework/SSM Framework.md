@@ -340,7 +340,7 @@ Compare the actual game state, its presentation and the rule the player believes
 ## Further Reading
 
 - Grip, Thomas (2017). [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). Frictional Games developer blog.
-- Grip, Thomas (2017). *Mental Models*. Frictional Games developer blog.
-- Grip, Thomas (2017). *Planning: The Core Reason Why Gameplay Feels Good*. Frictional Games developer blog.
-- Norman, Don (2013). [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition.
+- Grip, Thomas (2017). [*Mental Models*](https://frictionalgames.com/2017-04-mental-models/). Frictional Games developer blog.
+- Grip, Thomas (2017). [*Planning: The Core Reason Why Gameplay Feels Good*](https://frictionalgames.com/2017-05-planning-the-core-reason-why-gameplay-feels-good/). Frictional Games developer blog.
+- Norman, Don (2013). [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/donald-a-norman/the-design-of-everyday-things/9780465050659/?lens=basic-books), revised and expanded edition.
 - Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).

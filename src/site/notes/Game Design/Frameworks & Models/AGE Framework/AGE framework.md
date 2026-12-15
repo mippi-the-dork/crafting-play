@@ -412,5 +412,5 @@ Trace a player action into a repeated activity before evaluating the experience 
 
 - Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891).
 - Dillon, Roberto (2014). [*Towards the Definition of a Framework and Grammar for Game Analysis and Design*](https://erepository.uonbi.ac.ke/server/api/core/bitstreams/06db2865-f039-4800-bb0b-046383a663f4/content). International Journal of Computer and Information Technology, 3(2). See the proposed layers, rules and goals, and case studies.
-- Dillon, Roberto (2020). *Analyzing Games with the AGE and 6-11 Frameworks*. In *The Digital Gaming Handbook*.
+- Dillon, Roberto (2020). [*Analyzing Games with the AGE and 6-11 Frameworks*](https://researchonline.jcu.edu.au/63811/). In *The Digital Gaming Handbook*.
 - Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).

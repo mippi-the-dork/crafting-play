@@ -376,5 +376,5 @@ Trace a feature across disciplines, then review the experience that results rath
 
 - Walk, Wolfgang, Daniel Görlich and Mark Barrett (2017). [*Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*](https://link.springer.com/chapter/10.1007/978-3-319-53088-8_3). In Oliver Korn and Newton Lee (eds.), *Game Dynamics*, pp. 27-45. Springer.
 - Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).
-- Sicart, Miguel (2009). *The Ethics of Computer Games*. MIT Press.
+- Sicart, Miguel (2009). [*The Ethics of Computer Games*](https://mitpress.mit.edu/9780262516624/the-ethics-of-computer-games/). MIT Press (publisher record; paperback edition).
 - Schell, Jesse. [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), third edition.

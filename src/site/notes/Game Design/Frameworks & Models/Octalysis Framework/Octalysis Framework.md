@@ -304,5 +304,5 @@ Investigate whether an incentive supports the reasons players want to return or 
 
 - Chou, Yu-kai. *Actionable Gamification: Beyond Points, Badges, and Leaderboards*. 2015.
 - Chou, Yu-kai. [*The Octalysis Framework: 8 Core Drives of Gamification*](https://octalysisgroup.com/octalysis-framework/). Author's online framework documentation.
-- Chou, Yu-kai. *4 Experience Phases of a Player's Journey*. Author's online framework documentation.
+- Chou, Yu-kai. [*4 Experience Phases of a Player's Journey*](https://yukaichou.com/gamification-examples/gamification-4-experience-phases-of-a-game/). Author's online framework documentation.
 - Ryan, Richard M. and Edward L. Deci. [*Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions*](https://doi.org/10.1006/ceps.1999.1020). Contemporary Educational Psychology, 2000.

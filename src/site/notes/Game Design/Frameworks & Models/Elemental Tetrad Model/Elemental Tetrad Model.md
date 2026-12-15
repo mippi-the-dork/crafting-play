@@ -267,5 +267,5 @@ Use a representative playable slice to inspect whether mechanics, story, aesthet
 
 - Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.oreilly.com/library/view/the-art-of/9781466598645/), second edition, chapter The Game Consists of Elements, especially the four basic elements and Elemental Tetrad discussion. Chapter 5, pp. 51-53, Figure 5.3 and Lens 9.
 - Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
-- Housemarque, *How Housemarque Created Returnal's Immersive DualSense Controller Effects* (2021).
-- CD Projekt RED, *New Witcher Saga Announced. CD PROJEKT RED Begins Development on Unreal Engine 5 as Part of a Strategic Partnership with Epic Games* (2022).
+- Housemarque, [*How Housemarque Created Returnal's Immersive DualSense Controller Effects*](https://blog.playstation.com/2021/05/13/how-housemarque-created-returnals-immersive-dualsense-controller-effects/) (2021).
+- CD Projekt RED, [*New Witcher Saga Announced. CD PROJEKT RED Begins Development on Unreal Engine 5 as Part of a Strategic Partnership with Epic Games*](https://www.cdprojekt.com/en/media/news/new-witcher-saga-announced-cd-projekt-red-begins-development-on-unreal-engine-5-as-part-of-a-strategic-partnership-with-epic-games/) (2022).

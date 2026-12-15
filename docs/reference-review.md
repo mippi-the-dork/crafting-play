@@ -224,3 +224,7 @@ Inventoried six unassessed chapters; two contain external citations and four con
 - https://dl.digra.org/index.php/dl/article/view/1158
 - https://dl.digra.org/index.php/dl/article/view/325
 - https://pubmed.ncbi.nlm.nih.gov/16507066/
+
+## Primary frameworks reference reconciliation, pass 219
+
+Inventoried reference lists and selected inline attributions across all fifteen F1 pages. Eight chapters improved; 12 additional external link occurrences. Added institutional publication records for Dillon's 2020 chapter and GIMS pilot chapter; Springer cognitive-load review; MIT Press Sicart catalog; official Housemarque and CD PROJEKT RED developer publications; Chou's four phases; two Grip articles; Rooney's institutional record and Pashler's PubMed abstract. Official indexed records and available excerpts checked; no full book or article review claimed. AAAI's existing MDA destination matched indexed official metadata and retained. Normalized Norman destinations to the previously reconciled edition page, not reopened in this pass. Clarified Dillon's profile is not a direct publication record; direct AGE source and other legacy source access remain unverified. No changes to definitions, original exercises, public maturity or formal assessment records. DORK remains original and does not require an invented citation. Remaining unlinked sources, game-specific claims and full source-claim verification still pending. Next: primary framework formal assessments, first batch, with incomplete reference checks marked pending.
