@@ -5438,6 +5438,84 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Action.md",
+      "sha256": "efd7831698a53e15639674ef2c8bfd6a2d8a18501b70d313f345f8392bf132a2",
+      "url": "/game-design/genre-dissection/game-genres/action/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Adventure.md",
+      "sha256": "b1e3aa782ebb4a628fdbe2d9f07427366288fca21c84edc6f1c0c58bdbbe23c9",
+      "url": "/game-design/genre-dissection/game-genres/adventure/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Fighting.md",
+      "sha256": "cfe93c2530b0ca2734e216cd654e816206f7a54aff2620efddb70101b3a21463",
+      "url": "/game-design/genre-dissection/game-genres/fighting/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Shooter.md",
+      "sha256": "134f309dede6a8ec7b8c516ddad5a14591d1f08b897e19dd061055cb614f0130",
+      "url": "/game-design/genre-dissection/game-genres/shooter/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Horror.md",
+      "sha256": "5d709586321557e3c3b3cd27e6f4c7a8fc8049a1c23631dd06124eb34c6775ad",
+      "url": "/game-design/genre-dissection/game-genres/horror/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Genre Dissection/Game Genres/Puzzle.md",
+      "sha256": "ea40359a5ada0e286e591a2432a1947249ec40e51a06bee3e30347a49cea76a1",
+      "url": "/game-design/genre-dissection/game-genres/puzzle/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
