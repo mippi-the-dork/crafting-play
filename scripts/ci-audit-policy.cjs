@@ -11,7 +11,26 @@ function classify(event, changed, previous, current) {
   if (changed.some(p=>!metadata.has(p)&&p!==manifestPath&&!/^src\/site\/notes\/.*\.md$/.test(p))) return {mode:"full",notes:[]};
   if (JSON.stringify(previous.viewports)!==JSON.stringify(current.viewports)) return {mode:"full",notes:[]};
   if (changed.every(p=>metadata.has(p)) && notes.length===0) return {mode:"metadata",notes:[]};
-  return {mode:"incremental",notes};
+  return {mode:"incremental",notes,changedNotes:changed.filter(p=>/^src\/site\/notes\/.*\.md$/.test(p))};
+}
+// Select browser targets without repeating unrelated interactive scenarios on editorial pushes.
+function browserTargets(candidates, selection, changedUrls, requestedUrls) {
+  const byUrl=new Map(candidates.map(p=>[p.url,p]));
+  const full=selection.mode!=="incremental" || !Array.isArray(changedUrls) || changedUrls.some(url=>!byUrl.has(url));
+  const selected=new Set();
+  const sample=predicate=>{const matching=candidates.filter(predicate).sort((a,b)=>a.url.localeCompare(b.url));return matching.filter((_,i)=>i%Math.max(1,Math.floor(matching.length/8))===0).slice(0,8);};
+  if(full){
+    for(const p of candidates.filter(p=>p.ids.length))selected.add(p.url);
+    for(const predicate of [p=>p.diagram>0,p=>p.math>0])for(const p of sample(predicate))selected.add(p.url);
+  }else{
+    for(const url of changedUrls)selected.add(url);
+    // A small cross-feature smoke sample for actual chapter edits, not assessment-only captures.
+    if(changedUrls.length)for(const predicate of [p=>p.ids.length,p=>p.diagram>0,p=>p.math>0]){
+      const p=candidates.filter(predicate).sort((a,b)=>a.url.localeCompare(b.url))[0];if(p)selected.add(p.url);
+    }
+  }
+  for(const url of requestedUrls){if(!byUrl.has(url))throw Error("Missing requested browser target: "+url);selected.add(url);}
+  return {full,urls:[...selected]};
 }
 function main() {
   const event=process.env.GITHUB_EVENT_NAME;
@@ -30,4 +49,4 @@ function main() {
   console.log(JSON.stringify({mode:result.mode,presentationRequests:result.notes.length}));
 }
 if(require.main===module)main();
-module.exports={classify};
+module.exports={classify,browserTargets};
