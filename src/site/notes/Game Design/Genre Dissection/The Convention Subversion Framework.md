@@ -211,6 +211,23 @@ The rule is easier to understand when learning it is an activity the player can 
 
 Reference: Howell, Peter, Brett Stevens and Mark Eyles. *Disrupting the Player's Schematised Knowledge of Game Components*. DiGRA, 2014, Conclusion and Future Work.
 
+
+## Preserve the function when replacing a convention
+
+A fictional tactical game normally highlights every enemy within a unit's sight range. A proposed variant removes the highlights to make reconnaissance more important. Removing them changes not only presentation but also the player's ability to distinguish observed threats from assumptions.
+
+| Version | Information available | Question |
+|---|---|---|
+| Established convention | Every currently visible enemy is highlighted | Can the player reliably interpret visibility? |
+| Removed convention | Enemy model only | Does the player confuse unnoticed enemies with hidden enemies? |
+| Replacement | Visible enemies leave a readable observation record; stale observations are marked | Can the player reason about current versus previous knowledge? |
+
+Keep the actual visibility rules identical during this comparison. Do not quietly change detection distance to compensate for the removed cue. If the replacement introduces a useful reconnaissance decision, test whether that decision survives repeated encounters and whether the player understands stale information.
+
+Use a small encounter with one visible enemy, one previously observed enemy that moves out of sight, and one never observed enemy. Test whether the player can explain what they know before committing an action. This evaluates the function of the convention, not whether unfamiliar presentation is inherently worse.
+
+See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust|player trust]] and [[Game Design/Frameworks & Models/SSM Framework/SSM Framework|the SSM Framework]] to separate actual state from the player's understanding.
+
 ## Further reading
 
 - Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).

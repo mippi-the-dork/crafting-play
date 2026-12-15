@@ -413,6 +413,25 @@ A role can be expressed through decisions about what to preserve, not just what 
 
 See [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] for the Harbor Relay example and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for testing whether players could act on their own intentions.
 
+
+## Test whether the player performs the work promised by the fantasy
+
+A fictional game promises the experience of being a skilled disaster-response coordinator. The player can deploy teams, but a recommendation system automatically selects the best destination, equipment and departure time.
+
+| Design version | Work performed by the player |
+|---|---|
+| Full automation | Confirm the recommended deployment |
+| Assisted planning | Compare recommendations and commit to one |
+| Manual planning | Interpret conditions and assign resources |
+
+All three can depict a competent coordinator. They do not necessarily provide the same experience of competence. The first might serve a relaxed stewardship fantasy; the third may serve a fantasy of making difficult decisions under uncertainty. Assisted planning may be useful if recommendations explain their trade-offs rather than simply revealing the correct answer.
+
+Compare one incident with two feasible deployments and a meaningful consequence for each. Keep the incident, resources and presentation stable while varying which decisions the player owns. Ask what the participant believed their contribution was and what they would want to do differently next time.
+
+Do not presume that additional manual work creates more agency or enjoyment. Decide which decisions express the intended role and which are administrative work that can be automated.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency|player agency]] to examine feasible influence and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint|the scoping blueprint]] to decide whether the proposed planning interface is worth building.
+
 ## Further reading
 
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).

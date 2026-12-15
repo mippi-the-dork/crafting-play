@@ -195,6 +195,23 @@ The goal is not equal route use. It is a decision that fits the player fantasy. 
 
 See [[Game Design/Genre Dissection/Game Genres/Shooter#Make weapon selection matter inside an encounter\|the shooter encounter]], [[Game Design/Genre Dissection/Game Genres/Adventure#A playable investigation: the missing signal\|the adventure investigation]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design and incentives]]. Compare with [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|the motivation framework]].
 
+
+## Trace a collision through a complete resource cycle
+
+A fictional expedition game combines survival exploration with settlement construction. Each successful expedition consumes two supply units and returns five salvage units. Construction consumes four salvage units and produces three supply units. Assume one expedition and one construction operation per cycle, with enough starting resources and no other transactions.
+
+| Stage | Supply change | Salvage change |
+|---|---:|---:|
+| Expedition | -2 | +5 |
+| Construction | +3 | -4 |
+| Net cycle | +1 | +1 |
+
+If these outcomes are deterministic and both actions can be repeated indefinitely, the combined loop accumulates both resources. Survival pressure may disappear even though each activity appears to have a cost in isolation. The net surplus alone does not prove that the loop is harmful; capacity limits, time, risk and other expenditures may matter.
+
+Prototype a second cycle and trace the balances at every transition. Compare a variant with reduced supply production, keeping salvage output constant. Reducing production to one unit changes the supply balance to -1 per cycle while salvage still increases by one. Check whether the new supply pressure supports meaningful planning or merely prevents players from accessing construction.
+
+Use [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] to investigate the closed loop and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint|the scoping blueprint]] to estimate the cost of integrating the shared inventory.
+
 ## Further reading
 
 - Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004), for the connection between rules, behavior and experience.

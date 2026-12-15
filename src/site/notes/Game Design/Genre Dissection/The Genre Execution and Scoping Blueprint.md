@@ -234,6 +234,26 @@ That is 36 room/tool pairings, not 36 separate levels or 36 engineer-days. Share
 
 Prototype one representative room with all three tools before estimating the remaining rooms. Record which pieces of the solution are reusable, which are custom and which need another discipline. Review the [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|feature scoping process]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|shared rule change example]].
 
+
+## Estimate variation by ownership rather than multiplying every feature
+
+A fictional delivery game has six routes, three vehicles and two weather states. The first coverage estimate is 6 × 3 × 2 = 36 combinations. That does not establish that the team must author 36 distinct routes.
+
+| Work | Proposed ownership and reuse |
+|---|---|
+| Route geometry | Level design authors six routes |
+| Vehicle behavior | Systems design and engineering establish three handling models |
+| Weather effects | Shared rules and presentation assets support two weather states |
+| Compatibility | QA and design investigate the applicable route/vehicle/weather combinations |
+
+The estimate describes a potential verification space, not an authoring schedule. If every vehicle requires unique geometry or weather-specific scripted obstacles, some combinations become separate content work. If the rules are shared, many combinations can use the same authored route.
+
+Identify impossible combinations explicitly instead of silently dropping them. If one vehicle is restricted from two routes, four route/vehicle/weather combinations are excluded and 32 remain in the stated scope. The restriction needs a player-facing reason if the game otherwise promises unrestricted selection.
+
+Prototype the hardest representative combination and one inexpensive variation. Record the incremental work rather than treating the first prototype's cost as the cost of every combination.
+
+Use [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|feature scoping]] and [[Game Design/Genre Dissection/The Hybridization Collision Matrix|the collision matrix]] to identify which shared rules create integration work.
+
 ## Further reading
 
 - Tony Cannon and contributors, GGPO networking SDK documentation, for one implementation of rollback.

@@ -251,6 +251,22 @@ When reviewing a pitch, ask the team to show the smallest complete loop for each
 
 See [[Game Design/Genre Dissection/Game Genres/Action#A playable action loop: the moving platform rescue\|the action rescue example]] and [[Game Design/Genre Dissection/Game Genres/Adventure#A playable investigation: the missing signal\|the adventure investigation example]], and [[Game Design/Genre Dissection/Game Genres/Strategy#Make the opportunity cost visible before the result\|the strategy allocation example]]. Use [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|the scoping blueprint]] to decide what to prove first.
 
+
+## Identify what the game actually asks the player to learn
+
+A fictional courier game takes place in a city with a network of elevated walkways. Two versions offer the same destinations, character and visual style. In one, the player learns to execute difficult jumps. In the other, jumps are reliable but the player learns which delivery routes remain open at different times.
+
+| Question | Traversal version | Route-planning version |
+|---|---|---|
+| What must the player learn? | Movement timing and distance | Connections and schedules |
+| What makes a decision difficult? | Executing a chosen crossing | Choosing a route before departure |
+| What makes failure informative? | Recognizing an execution mistake | Recognizing an incorrect route assumption |
+| What should the next challenge vary? | Geometry and movement demands | Network conditions and competing deliveries |
+
+Both versions contain traversal and planning. The distinction is which activity bears the intended challenge. Removing difficult jumps from the first version changes its central learning problem; removing them from the second might improve it.
+
+Before committing to a genre label, prototype one delivery and observe where players make decisions, where they fail and what they learn before trying again. Record the central learning problem separately from the supporting activities. Use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework|player fantasy]] to check whether the learning serves the intended role, and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint|scoping]] to identify which systems need production investment.
+
 ## Further reading
 
 - Thomas H. Apperley, *Genre and Game Studies: Toward a Critical Approach to Video Game Genres* (2006), *Simulation & Gaming*.

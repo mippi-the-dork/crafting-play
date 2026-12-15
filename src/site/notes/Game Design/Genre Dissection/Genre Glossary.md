@@ -988,3 +988,21 @@ A prototype might deliver all four, or reveal that two are incidental. If the pl
 Record the relevant version or mode of each game you study. Avoid assuming that two games sharing a tag have identical rules. Write down one observed decision and one question that the label helped you ask. That is more useful to a production team than an ever-growing list of tags.
 
 Start with [[Game Design/Genre Dissection/Genre Dissection\|the main analysis page]], then compare [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]], [[Game Design/Genre Dissection/Game Genres/Adventure#Survival\|Survival]], [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]] and [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]].
+
+
+## Record a label at the correct scale
+
+A fictional game contains a campaign of short tactical encounters, a freely explored hub and an optional rhythm-based crafting activity. Calling the entire game a rhythm game on the basis of the crafting interaction would obscure the structure of the experience.
+
+| Scale | Example observation | Useful description |
+|---|---|---|
+| Action | Match a button press to a beat | Rhythm interaction |
+| Encounter | Allocate actions to units on a grid | Turn-based tactical encounter |
+| Session | Travel through a hub between encounters | Exploration and preparation |
+| Campaign | Develop a squad across missions | Persistent progression |
+
+These observations can all be true without being equally useful as genre labels. A glossary entry can help you name a particular activity without requiring the whole game to belong to that family.
+
+When comparing references, record the mode, scale and observed rule. For example, a timed crafting interaction does not establish that timing governs combat. Separate the label used to locate comparable games from the claim you want to investigate in those games.
+
+Use [[Game Design/Genre Dissection/Genre Dissection|genre dissection]] to identify the repeated learning problem and [[Game Design/Genre Dissection/The Hybridization Collision Matrix|the collision matrix]] when activities at different scales exchange resources, information or consequences.
