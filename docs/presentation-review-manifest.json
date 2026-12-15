@@ -5191,6 +5191,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences.md",
+      "sha256": "b3ac3cbf7ac4279bb6d06519b9494693b1f766fbcc4cb497fb8b458dd6ae77a2",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/emotional-pacing-crafting-dynamic-player-experiences/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Sustaining Emotional Peaks.md",
+      "sha256": "f0bbaea0ee0b221bc77536c5a7201ca75e7dfbfbee2546912dfce271b1790fb2",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/sustaining-emotional-peaks/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement.md",
+      "sha256": "fedc1bf60c70a10b52b0391da16db93df80f0e08446ce909c8d3bdfebcc95c34",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/integration-with-gameplay-enhancing-emotional-engagement/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection.md",
+      "sha256": "0bda1d411a8574c8f05296792c72031aba57b4989c9b747c0ed311a8de7b8dd9",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/forging-emotional-bonds-player-empathy-and-connection/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency.md",
+      "sha256": "7e4876e714f5caaea26a464134d106409454b2067111d99faf5600d8f8c6c2af",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/prioritizing-player-agency/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Design Elements - Crafting a Cohesive Emotional Experience.md",
+      "sha256": "5e9739772b2b1ec50dabe1b0d5771d11ba6f63694054421a56bbbae18e970706",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/consistency-across-design-elements-crafting-a-cohesive-emotional-experience/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Crafting and Navigating Player Expectations.md",
+      "sha256": "963a49175ae58a0759ae5e750dfb939451062a8907296675bec66ae2de9db91d",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/crafting-and-navigating-player-expectations/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
