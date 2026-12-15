@@ -134,6 +134,24 @@ Test with actual players early. QA verifies behavior against requirements, while
 
 After release, use appropriate reporting channels to collect actionable examples. Acknowledge confirmed issues, communicate verified changes accurately and retest affected scenarios. See [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]] and [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]].
 
+## Trace a request that outlives the input
+
+Consider a fictional lift interaction with a 0.6-second activation time. The player presses interact, the game accepts the request and the lift begins activating. At 0.4 seconds the player releases the button.
+
+Compare two explicit variants. In the committed variant, release does not cancel activation. In the hold variant, release before completion cancels the activation. Both use the same button and activation duration.
+
+| Observation time | Committed variant | Hold variant |
+|---|---|---|
+| 0.0s | Request accepted | Request accepted |
+| 0.4s, after release | Activating | Cancelled |
+| 0.6s | Activation completes | Remains inactive |
+
+For this example, assume release is the only interruption and completion occurs at the stated threshold. Decide separately what happens if release and completion occur at the same instant. Do not leave that boundary to whichever event happens to execute first in a particular build.
+
+An initial click can acknowledge the input in both variants. It must not be the only evidence that activation succeeded. A completion cue belongs to the confirmed result. The cancellation needs a distinct response if the player otherwise expects completion.
+
+Ask engineering and QA for a trace of request, acceptance, release, cancellation and result events. Compare it against what the player saw and heard. Use [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness|game feel and responsiveness]] for timing and [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms|clear feedback mechanisms]] for conventions shared across different features.
+
 ## Further reading
 
 - Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.

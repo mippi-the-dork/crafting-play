@@ -104,3 +104,23 @@ When the interaction appears in several levels, keep the rule and meaningful exc
 > A puzzle that works only because a prop ignores the game's usual rules may teach the player to distrust similar props elsewhere.
 
 Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]] for the rule, and [[Game Design/Frameworks & Models/SSM Framework/SSM Framework#Keep the actual world state and the player's belief separate\|the state and belief comparison]] to test whether the exception makes sense to the player.
+
+
+## Test an exception against the rule, not the asset name
+
+A fictional adventure game permits dry vines to ignite. Wet vines do not ignite, but become eligible when they dry. A decorative imitation does not belong to the interactive vine family.
+
+A useful regression fixture describes the actual object properties rather than its name or appearance.
+
+| Object family | State | Expected ignition |
+|---|---|---|
+| Interactive vine | Dry | Allowed |
+| Interactive vine | Wet | Rejected |
+| Decorative imitation | Dry | Rejected |
+| Decorative imitation | Wet | Rejected |
+
+For this isolated example, assume a valid ignition tool and no other restrictions. A drying event changes the eligibility of a wet interactive vine, not its family. It does not make a decorative imitation interactive.
+
+Test the state transition and the same rule in a second level. If an interactive vine is rejected despite being dry, inspect its authored data and runtime state before adding a local exception. If the decorative imitation looks identical to the interactive vine, the mechanic may be functioning correctly while the presentation teaches an incorrect expectation.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language|visual language]] for the distinction players perceive and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] for reusable rule verification. Consistency is about the relationship between conditions and consequences, not forcing every object to support every action.

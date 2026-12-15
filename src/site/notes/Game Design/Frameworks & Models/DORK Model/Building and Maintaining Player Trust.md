@@ -109,3 +109,20 @@ The designer decides what commitment the new rule should create. Engineering and
 - [ ] Confirm that the player understands whether recovery is possible before committing.
 
 A deliberate new limitation can serve the design. A player losing access to their equipment because a previous assumption silently changed is a separate problem. See [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|live balance changes]] for version transitions.
+
+
+## Separate a broken commitment from an unfavorable outcome
+
+Return to the drone recall example. Suppose the new recall radius is 30 units and the drone can travel beyond it. A failed recall from 35 units may be the intended consequence of the new rule. A failed recall from 25 units under otherwise identical eligible conditions is a different problem.
+
+| Case | Expected result under the proposed rule | Trust question |
+|---|---|---|
+| Drone at 25 units | Recall succeeds | Does the game honor the communicated range? |
+| Drone at 35 units | Recall is rejected | Was the risk understandable before commitment? |
+| Existing save at 35 units | Apply the separately specified migration policy | Does the update honor its recovery commitment? |
+
+Assume distance is the only restriction in the first two cases. Specify whether the boundary at exactly 30 units is inclusive. For this example, use an inclusive boundary. The old-save recovery policy is a separate rule and must be agreed before release.
+
+A player may dislike a legitimate balance change even when it is communicated correctly. Conversely, a generous compensation reward may not restore confidence if the underlying rule still behaves unpredictably. Record the expectation that failed, the actual outcome and the team's corrective commitment separately.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Progression Transparency|progression transparency]] if the concern is how requirements or credit are communicated, and [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust|live balance changes]] for the version transition itself.

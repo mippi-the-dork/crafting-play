@@ -126,6 +126,23 @@ Don't make a display update on every completion event if the rule counts unique 
 
 Test whether the player can name their next useful action when a previously available site is unavailable. A more elaborate progress bar doesn't help if there's no valid way forward.
 
+## Communicate eligibility separately from accumulated progress
+
+Extend the unique-site example with a fictional tool unlock that also requires a permit. The player has investigated three eligible unique sites, but has not yet earned the permit.
+
+| State | Site progress | Permit | Unlock available |
+|---|---|---|---|
+| Two unique sites completed | 2/3 | No | No |
+| Third unique site completed | 3/3 | No | No |
+| Permit earned | 3/3 | Yes | Yes |
+| Revisit a completed site | 3/3 | Yes | Yes |
+
+Assume the site requirement and permit are permanent once earned. If the actual game permits either condition to expire, specify a different state contract. The table describes eligibility to unlock, not whether the player has already claimed the tool.
+
+A display that only says 100% can incorrectly suggest the tool is available after the third site. A display that hides accumulated progress until the permit is earned can incorrectly suggest those investigations did not count. Expose the completed requirement, the remaining requirement and the next useful action.
+
+Test what the player predicts before completing the last site, immediately afterward and after earning the permit. Use [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates|progression curves and gates]] to evaluate the underlying requirements, and [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust|player trust]] to investigate whether the system honors its communicated commitments.
+
 ## Further reading
 
 - Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005), *ACM Computers in Entertainment*.

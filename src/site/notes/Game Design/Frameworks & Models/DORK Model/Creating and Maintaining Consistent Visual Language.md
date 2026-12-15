@@ -83,6 +83,24 @@ Agree on the state meanings before the assets are made. The visual styling can v
 
 The designer owns the interaction and state requirements, not every artistic treatment. Review with art, UI and accessibility colleagues when the signal crosses more than one system. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Communicate an attempt separately from success\|communicating attempts and outcomes]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|environmental communication]].
 
+## Distinguish a visual variation from a new meaning
+
+A fictional facility uses a shaped handle to identify an interactable access panel. The workshop version is painted and the flooded version is corroded. Both use the same interaction rule.
+
+Compare three cases before approving an asset family.
+
+| Case | Rule | Visual requirement |
+|---|---|---|
+| Cosmetic variation | Same interaction and result | Preserve recognizable interaction cues |
+| Meaningful state variation | Requires power before use | Communicate the requirement without losing the object identity |
+| Different object family | Not interactable | Avoid implying the established interaction through an identical cue |
+
+The objective is not to make every asset identical. It is to preserve the meaning the player has learned while allowing art direction to establish location, history and mood. An intentionally misleading object can be useful in a particular encounter, but its deception and later explanation need deliberate review.
+
+Give the art team the state distinctions and required reading distance, not an unnecessary mandate for a particular color. Review representative assets in gameplay lighting with the actual camera and effects. Test recognition independently of whether the player likes the art.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement|consistent world logic]] if the underlying interaction differs and [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms|feedback mechanisms]] if a state change is not being communicated.
+
 ## Further reading
 
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013), for signifiers and feedback.

@@ -96,6 +96,25 @@ Test rejected requests, interruptions at the final frame, restarting and reloadi
 
 See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|gameplay state ownership]] and [[Game Design/Technical Game Design/Technical Design Practice Exercise\|the technical design practice exercise]] for the state contract. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|the game feel practice exercise]] for timing and responsiveness.
 
+## Test the meaning of feedback across a family of features
+
+Suppose restoring a generator, unlocking a gate and connecting a pump all produce a similar confirmation sound. The sound establishes that something changed, but it may not tell the player which system changed or what became possible.
+
+Create a shared feedback contract for the family of features.
+
+| Information | Generator | Gate | Pump |
+|---|---|---|---|
+| Request accepted | Repair starts | Unlocking starts | Connection begins |
+| Authoritative result | Power restored | Access enabled | Water removal enabled |
+| Relevant consequence | Connected devices can receive power | Passage is available | Water can begin draining |
+| Incomplete or rejected | Explain the remaining condition | Explain the access requirement | Explain the missing connection |
+
+The pump enabling water removal is not the same as the water already being drained. The generator restoring power is not necessarily the same as every connected device becoming operational. Communicate the actual dependency and state rather than letting a common effect imply an outcome that has not occurred.
+
+Test the first feature with instruction, then present another without repeating the instruction. Ask what changed, what is now possible and where the player would go next. Distinguish knowledge of the common signal from knowledge of the particular system.
+
+This is a family-level communication problem. Use [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback|action feedback]] to inspect the timing of an individual interaction and [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language|visual language]] to specify its visual conventions.
+
 ## Further reading
 
 - Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.
