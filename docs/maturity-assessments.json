@@ -11356,5 +11356,208 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Applied guidance and examples present; complete coverage and representative practical evidence pending."
     }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Considerations in Identifying Core Emotions.md": {
+    "sha256": "2b05ab1d22242f2bfae1e3372b66fb197201a75a73e4227a31b29693f55820d8",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual source review; full external claim and boundary verification pending.",
+      "depth": "Separates recognition, consequences, agency and personal significance from intensity.",
+      "application": "Flooded station comparison and rescue-opportunity visibility test.",
+      "examples": "Four competing explanations for reports; shorter deadline is not presumed to improve concern.",
+      "verification": "Illustrative scenarios reviewed against their stated distinctions; representative practical tests and learner evidence pending.",
+      "readability": "Reviewed source headings, instructional tables and recent additions; full line edit and direct rendered review pending.",
+      "integration": "10/10 wiki occurrences matched to 464-path inventory and exact pinned headings where applicable; 1/1 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "0 HTTP occurrences inventoried; named commercial examples, theoretical claims or research references require comprehensive verification as applicable. No blanket approval based on absence of links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introduction with practical examples; full editorial, reference and representative evidence review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Identifying Core Emotions.md": {
+    "sha256": "8613556a84ac0daedb7bd1c0f0b2e39710bf2bf2f1ea7c5775ad5bb942daaac0",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual source review; full external claim and boundary verification pending.",
+      "depth": "Separates recurring emotional targets, contrast beats and actual reports.",
+      "application": "Map repeated salvage activities and evaluate their emotional contribution.",
+      "examples": "Approach, encounter, escape and shelter; curiosity, anxiety and satisfaction tied to activities.",
+      "verification": "Illustrative scenarios reviewed against their stated distinctions; representative practical tests and learner evidence pending.",
+      "readability": "Reviewed source headings, instructional tables and recent additions; full line edit and direct rendered review pending.",
+      "integration": "16/16 wiki occurrences matched to 464-path inventory and exact pinned headings where applicable; 1/1 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "0 HTTP occurrences inventoried; named commercial examples, theoretical claims or research references require comprehensive verification as applicable. No blanket approval based on absence of links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introduction with practical examples; full editorial, reference and representative evidence review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary Emotions.md": {
+    "sha256": "f84cede18f68dee95e099c7e7c04f1e393f30b2d5812259b1ff7886297ac6d05",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual source review; full external claim and boundary verification pending.",
+      "depth": "Distinguishes design shorthand from competing psychological taxonomies and mixed reports.",
+      "application": "Record participant wording before categorization; compare optional and mandatory rescue.",
+      "examples": "Identical gate action in different contexts; cargo abandonment reports distinguish fear, pride and mixed reactions.",
+      "verification": "Illustrative scenarios reviewed against their stated distinctions; representative practical tests and learner evidence pending.",
+      "readability": "Reviewed source headings, instructional tables and recent additions; full line edit and direct rendered review pending.",
+      "integration": "7/7 wiki occurrences matched to 464-path inventory and exact pinned headings where applicable; 0/0 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "5 HTTP occurrences inventoried; named commercial examples, theoretical claims or research references require comprehensive verification as applicable. No blanket approval based on absence of links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introduction with practical examples; full editorial, reference and representative evidence review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design.md": {
+    "sha256": "c1ea441d4367e27482e332a0ddb2e78a9987d3814a3773718017dafe6731b274",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual source review; full external claim and boundary verification pending.",
+      "depth": "Separates authored opportunity, intended feeling and evidence; defines team ownership.",
+      "application": "Copy-ready objective card and production acceptance criteria.",
+      "examples": "Floodline Rescue: 24-second deadline, 12-second lift, 18-second bridge; margins 12 and 6 seconds.",
+      "verification": "Recomputed 24-12=12 and 24-18=6; actual implementation and learner evidence not verified.",
+      "readability": "Reviewed source headings, instructional tables and recent additions; full line edit and direct rendered review pending.",
+      "integration": "18/18 wiki occurrences matched to 464-path inventory and exact pinned headings where applicable; 3/3 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "0 HTTP occurrences inventoried; named commercial examples, theoretical claims or research references require comprehensive verification as applicable. No blanket approval based on absence of links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introduction with practical examples; full editorial, reference and representative evidence review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals.md": {
+    "sha256": "c76f5d0c0343d0a41b7b1c1d7a581f7a65c89dab937bdab8ab4c4a9a45def090",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual source review; full external claim and boundary verification pending.",
+      "depth": "Distinguishes goal, motive, observed behavior and competing explanations.",
+      "application": "Separate comparisons for discovery, equipment and social goals.",
+      "examples": "Five lookout visits can serve distinct stated motives; gathering example separates reward, cost and visibility.",
+      "verification": "Illustrative scenarios reviewed against their stated distinctions; representative practical tests and learner evidence pending.",
+      "readability": "Reviewed source headings, instructional tables and recent additions; full line edit and direct rendered review pending.",
+      "integration": "11/11 wiki occurrences matched to 464-path inventory and exact pinned headings where applicable; 1/1 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "2 HTTP occurrences inventoried; named commercial examples, theoretical claims or research references require comprehensive verification as applicable. No blanket approval based on absence of links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introduction with practical examples; full editorial, reference and representative evidence review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas.md": {
+    "sha256": "c0a9e144164714f20b60583b19b4918f715a7e792457bffbd93e311850f8008f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual source review; full external claim and boundary verification pending.",
+      "depth": "Distinguishes evidence-informed persona, fictional profile and untested assumptions.",
+      "application": "Copy-ready evidence record and equivalent saved-state recap comparison.",
+      "examples": "Sarah profile explicitly hypothetical; mandatory, optional and immediate resume options.",
+      "verification": "Illustrative scenarios reviewed against their stated distinctions; representative practical tests and learner evidence pending.",
+      "readability": "Reviewed source headings, instructional tables and recent additions; full line edit and direct rendered review pending.",
+      "integration": "11/11 wiki occurrences matched to 464-path inventory and exact pinned headings where applicable; 1/1 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "3 HTTP occurrences inventoried; named commercial examples, theoretical claims or research references require comprehensive verification as applicable. No blanket approval based on absence of links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introduction with practical examples; full editorial, reference and representative evidence review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping.md": {
+    "sha256": "d28adc58c17c115af5317a0140682e0a1e1605be1148ef8c7efb1b0ee4df19af",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused conceptual source review; full external claim and boundary verification pending.",
+      "depth": "Distinguishes intended versus observed route, information exposure, comprehension and skipped beats.",
+      "application": "Copy-ready journey record, alternate routes and neutral follow-up questions.",
+      "examples": "Radio investigation versus bypass at shared refuge; prior knowledge may differ without requiring separate content.",
+      "verification": "Illustrative scenarios reviewed against their stated distinctions; representative practical tests and learner evidence pending.",
+      "readability": "Reviewed source headings, instructional tables and recent additions; full line edit and direct rendered review pending.",
+      "integration": "12/12 wiki occurrences matched to 464-path inventory and exact pinned headings where applicable; 1/1 heading occurrences verified. Live tree and rendered navigation not independently rechecked.",
+      "references": "3 HTTP occurrences inventoried; named commercial examples, theoretical claims or research references require comprehensive verification as applicable. No blanket approval based on absence of links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introduction with practical examples; full editorial, reference and representative evidence review pending."
+    }
   }
 }

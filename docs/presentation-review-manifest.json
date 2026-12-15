@@ -5100,6 +5100,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Considerations in Identifying Core Emotions.md",
+      "sha256": "2b05ab1d22242f2bfae1e3372b66fb197201a75a73e4227a31b29693f55820d8",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/considerations-in-identifying-core-emotions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Identifying Core Emotions.md",
+      "sha256": "8613556a84ac0daedb7bd1c0f0b2e39710bf2bf2f1ea7c5775ad5bb942daaac0",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/identifying-core-emotions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary Emotions.md",
+      "sha256": "f84cede18f68dee95e099c7e7c04f1e393f30b2d5812259b1ff7886297ac6d05",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/primary-and-secondary-emotions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design.md",
+      "sha256": "c1ea441d4367e27482e332a0ddb2e78a9987d3814a3773718017dafe6731b274",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/defining-emotional-objectives-in-game-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals.md",
+      "sha256": "c76f5d0c0343d0a41b7b1c1d7a581f7a65c89dab937bdab8ab4c4a9a45def090",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/exploring-and-identifying-player-motivations-and-goals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas.md",
+      "sha256": "c0a9e144164714f20b60583b19b4918f715a7e792457bffbd93e311850f8008f",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/creating-detailed-personas/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping.md",
+      "sha256": "d28adc58c17c115af5317a0140682e0a1e1605be1148ef8c7efb1b0ee4df19af",
+      "url": "/game-design/frameworks-and-models/emotioneering-model/emotional-journey-mapping/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
