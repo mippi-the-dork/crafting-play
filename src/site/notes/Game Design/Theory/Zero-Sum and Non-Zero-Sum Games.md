@@ -241,3 +241,27 @@ Now suppose either player may spend two persistent currency units to improve the
 Keep the match score and persistent resource ledger separate. If you combine them into a utility model, explain how players value each outcome rather than adding incomparable units by default.
 
 See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource accounting]].
+
+## Separate a change in the ledger from a change in strategic incentives
+
+Return to the four-credit salvage cache. In the original model, contesting together costs each player three credits and awards each two. Now imagine a rule that charges both players one credit for entering the encounter, regardless of which action they take.
+
+| A / B | Contest | Yield |
+|---|---:|---:|
+| Contest | (-2, -2) | (3, -1) |
+| Yield | (-1, 3) | (-1, -1) |
+
+Each player's payoff has decreased by one in every cell. Their best responses are unchanged: yield against contest, and contest against yield. The two pure equilibria remain, and the symmetric mixed equilibrium still has a contest probability of 4/5. The total net credits differ from the original table, but the preference between actions in this fixed encounter does not.
+
+Now make the fee conditional on contesting instead. The payoff table changes differently.
+
+| A / B | Contest | Yield |
+|---|---:|---:|
+| Contest | (-2, -2) | (3, 0) |
+| Yield | (0, 3) | (0, 0) |
+
+If the other player contests with probability p, contesting now yields 3(1 - p) - 2p = 3 - 5p. Yielding yields zero. The symmetric mixed equilibrium moves to p = 3/5, while both asymmetric pure equilibria remain.
+
+These two changes are not equivalent. One changes every payoff by the same amount for a given player; the other changes the relative value of their actions. The first fee could still change whether players enter the encounter at all if skipping it is an option. In that broader model it is no longer a fixed cost across all strategies.
+
+When tuning costs, specify when the resource is committed, whether it is refundable, and whether avoiding the activity is a feasible choice. See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource sources and sinks]] and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|meaningful decisions]].

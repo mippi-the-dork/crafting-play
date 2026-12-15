@@ -349,3 +349,27 @@ A persistent group can support different incentives because participants may ant
 Before applying a repeated-game model, specify who interacts again, what they observe and whether future actions can depend on the relevant history. Don't assume that a long-running game creates the same incentives as an indefinitely repeated interaction between fixed participants.
 
 See [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems|reputation]] and [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities|persistent communities]].
+
+## A temporary punishment needs to change the original decision
+
+Return to the supply-sharing game with mutual cooperation worth 3, unilateral defection against cooperation worth 5, and mutual defection worth 1. Suppose a detected defection triggers exactly k rounds of mutual defection before the players resume cooperation. Assume perfect monitoring, a constant discount factor d, and an indefinite horizon.
+
+Compare cooperating now with defecting once and then following the prescribed recovery policy. The immediate gain from defecting is 2. During each punishment round the player loses 2 relative to uninterrupted cooperation. The discounted loss from those k rounds is:
+
+$$
+L_k=2\sum_{j=1}^{k}d^j
+$$
+
+At d = 0.75, the comparison becomes:
+
+| Punishment rounds | Discounted loss | Immediate gain | Is this one-time deviation profitable? |
+|---:|---:|---:|---|
+| 1 | 1.5 | 2 | Yes |
+| 2 | 2.625 | 2 | No |
+| 3 | 3.46875 | 2 | No |
+
+This is an incentive check for a deviation during cooperation, not by itself a complete equilibrium proof. A full strategy must specify what happens if someone deviates during punishment, and what happens when a new violation occurs during recovery. Under the original stage payoffs, keeping is a best response to keeping, but the continuation rules can introduce additional incentives.
+
+A longer punishment is not automatically a better design. The earlier false-report example shows why permanent punishment can be costly when observations are unreliable. In your prototype, separately measure whether the consequence discourages intentional defection, whether innocent players can recover, and whether the next useful opportunity to cooperate is readable. Keep the actual session exit available regardless of the modeled incentive.
+
+See [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems|reputation systems]] and [[Game Design/Theory/Nash Equilibrium#A threat can appear stable until someone tests it|credible threats]].

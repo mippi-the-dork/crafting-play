@@ -209,3 +209,24 @@ For a general critique method that separates observation, interpretation and eva
 - Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
 - Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
 - The individual case studies list sources for the game-specific rules and their illustrative models.
+
+## Check whether the lesson survives a change of context
+
+Suppose two fictional multiplayer prototypes use the same optional escort bonus. In one, teams have persistent identities and play together regularly. In the other, players are matched with unfamiliar teammates each round. The designer observes the following invented results:
+
+| Group type | Escort attempts | Successful escorts | Success rate |
+|---|---:|---:|---:|
+| Persistent teams, bonus enabled | 80 | 60 | 75% |
+| Unfamiliar teams, bonus enabled | 20 | 8 | 40% |
+| Persistent teams, bonus disabled | 20 | 16 | 80% |
+| Unfamiliar teams, bonus disabled | 80 | 36 | 45% |
+
+Combining the groups gives 68 successes out of 100 attempts with the bonus and 52 out of 100 without it. The aggregate result favors the bonus, even though the observed success rate is lower with the bonus within each group type. This reversal is an example of Simpson's paradox.
+
+These fictional observations do not establish that the bonus harms success either. Assignment, player skill, the decision to attempt an escort, and other differences could affect the comparison. Success among attempts also omits players who never attempted the task.
+
+Before transferring a lesson from a shipped game, identify the conditions that make the mechanic useful. In your prototype, compare the same rule with and without the bonus within each relevant group type, preferably assigning comparable participants or teams to conditions rather than letting the condition determine who appears in the sample. Track both the opportunity to escort and the actual outcome. Record participation, success, competing objectives and the player's stated reasons.
+
+A mechanic can work in its original context without being appropriate for your project. The transferable lesson is often a relationship between rules and behavior, not the exact reward value or interface used by another game.
+
+See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].

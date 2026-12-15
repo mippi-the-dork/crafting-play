@@ -395,3 +395,23 @@ For a worked distinction between a rule and a model, see [[Game Design/Theory/Ca
 [^ess]: Maynard Smith and Price (1973), [*The Logic of Animal Conflict*](https://doi.org/10.1038/246015a0), Nature 246, pp. 15-18, particularly p. 17. The population model and payoff comparisons are the basis of this distinction.
 
 [^flood]: Merrill M. Flood (1958), [*Some Experimental Games*](https://doi.org/10.1287/mnsc.5.1.5), Management Science 5(1), pp. 5-26. The journal article reports the experimental games and discusses behavior under repeated trials.
+
+## Use historical models without attributing modern ideas to their authors
+
+The chronology above describes how formal ideas developed over time. You can use a modern model to explain an older problem, but label the reconstruction as yours.
+
+For example, consider an invented market in a crafting game. Two workshops independently choose a nonnegative production quantity. The selling price is 12 minus their combined production, floored at zero. Each unit costs 3 to produce. Restrict the exercise to quantities where the unfloored price is nonnegative.
+
+If the other workshop produces 3 units, producing 2, 3 or 4 units gives the following profit:
+
+| Own production | Price | Own profit |
+|---:|---:|---:|
+| 2 | 7 | 8 |
+| 3 | 6 | 9 |
+| 4 | 5 | 8 |
+
+Within this continuous model, profit against a rival producing 3 is q(6 - q), maximized at q = 3. Both workshops producing 3 is therefore a mutual best response. This is a modern teaching example of quantity competition inspired by the Cournot entry above, not a reproduction of Cournot's original numerical example or terminology.
+
+An economy designer would still need to establish whether players actually choose production quantities, whether unsold goods persist, and how the market sets prices. A mathematically convenient price rule is not evidence that a particular game uses it.
+
+When documenting a historical example, record the original publication date, the version or translation you consulted, and which terminology belongs to later analysis. Preserve the distinction between priority of publication, development of a general theorem and an application to a particular game. See [[Game Design/Theory/Nash Equilibrium|Nash equilibrium]] and [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation|economy balance]].
