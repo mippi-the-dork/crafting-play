@@ -116,3 +116,25 @@ A useful record might say: players could reach the exit but repeatedly missed th
 A finished prototype is useful, but so is a discarded version that helped you identify a better design. Keep enough evidence to explain why you changed direction. Avoid turning the record into a long production document when a few sentences and a screenshot establish the result.
 
 See [[Game Design/Game Design Production and Collaboration/Iterative Design in Production|iteration]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes|prioritization]].
+
+## Practice transferring a skill to a different problem
+
+Completing a guided exercise establishes that you can work through that exercise. It does not yet establish that you can recognize the same design problem elsewhere.
+
+After completing a stage, create a small variation that changes the context but preserves the principle you are practicing.
+
+| Original exercise | Transfer task |
+|---|---|
+| Describe a door interaction | Describe how a crafting request is accepted or rejected |
+| Tune a jump | Tune the response of a vehicle's steering input |
+| Build two routes to an exit | Build two ways to acquire a required resource |
+| Compare resource trade-offs | Compare time and tool expenditure for a repair |
+| Observe a player learning a rule | Observe a different player applying a learned rule in a new situation |
+
+Write your prediction before consulting the original exercise. Identify which parts of the old solution still apply and which assumptions no longer hold. A jump's useful acceleration profile, for instance, is not automatically a useful steering response.
+
+If the new task is too difficult to complete, reduce its scope rather than returning to an unrelated tutorial. You can compare two steering curves on a simple test surface without building a racing game.
+
+Keep a short record of what you transferred, where the analogy broke and what you would test next. This provides a more useful basis for selecting your next assignment than the number of chapters you have finished.
+
+Use [[Game Design/Learning Game Design/Interactive Design Tools|interactive design tools]] for bounded practice and [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise|Signal Crossing]] when you are ready to investigate several connected disciplines.

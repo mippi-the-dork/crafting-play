@@ -83,3 +83,23 @@ Try [[Game Design/Playtesting Iteration and Evidence/Testing Player Understandin
 ## Practice designing a meaningful choice
 
 Try the paper exercise in [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Harbor Relay]], then change the work budget and compare the legal ending states in [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]]. Ask a new player to explain what they were trying to accomplish. The goal is to learn what makes a choice relevant to the player rather than simply adding more buttons.
+
+## Choose the kind of practice you need next
+
+Reading another chapter is not always the most useful next step. Sometimes you know a rule but cannot apply it. Sometimes you can build a feature but cannot explain why it works. Choose a practice task that exposes the actual gap.
+
+| If you can already... | Try to... |
+|---|---|
+| Explain a mechanic | Predict its behavior in an unfamiliar state |
+| Predict an outcome | Build or inspect a model and compare the result |
+| Build a working interaction | Observe another person trying to use it |
+| Identify a problem | Compare two plausible causes before changing the design |
+| Improve an example | Apply the same principle to a different feature |
+
+For example, you might understand that a scarce resource creates trade-offs. Play [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise|Signal Station]], then predict which winning routes disappear when the exposed cache becomes more expensive. Next, construct a different resource problem with a mandatory exit cost. You are practicing the relationship between a rule and the decisions it creates, not memorizing a particular solution.
+
+If you can predict all the outcomes but cannot explain which version better serves the intended experience, the next useful task is a player observation, not another calculation. If you cannot predict the outcomes yet, stay with the small model until you can identify the relevant state changes.
+
+Keep one question and one piece of evidence for each session. This makes it possible to resume a learning project without having to remember everything you previously read.
+
+Use [[Game Design/Learning Game Design/Beginner Study Path|the beginner study path]] when you want a sequence of assignments, and [[Game Design/Learning Game Design/Game Design Critique|critique]] when you need help identifying the next problem worth investigating.

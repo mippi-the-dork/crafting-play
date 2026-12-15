@@ -217,3 +217,25 @@ At the fork, predict the shortest remaining action count before moving toward th
 Relay Restoration now shows four progress steps and a separate commitment count. Recharge, start, advance twice and cancel. Verify that the step indicators reset, charge remains two and no commit exists. Start again and advance four times. Only the final step spends charge and makes the exit available.
 
 The two models isolate route planning and interaction commitment. They do not simulate the full integrated build. Use both to establish the rules before reviewing character, camera, controls, animation and level geometry together.
+
+## Integration exercise: change a rule after the presentation is built
+
+Use the separate production variant with free movement connections and one starting charge. The relay currently takes 1.2 seconds of uninterrupted interaction. Suppose the team proposes changing that duration to 0.9 seconds because players find the waiting period unnecessarily long.
+
+The change is a hypothetical experiment, not a new rule for the original route or restoration models. Keep the two-charge cost, eligibility, cancellation policy and single committed restoration result unchanged.
+
+| Test | Original duration | Proposed duration |
+|---|---|---|
+| Cancel at 0.8 s | No spend; Ready | No spend; Ready |
+| Inspect uninterrupted attempt at 1.0 s | Restoring; no spend | Restored; two charge spent |
+| Finish uninterrupted attempt at 1.2 s | Restored; two charge spent | Already Restored; no second spend |
+
+Assume the simulation evaluates completion at the specified threshold and no competing interruption occurs at that same instant. If completion and interruption can coincide, establish their ordering before adding a boundary test.
+
+Now write the smallest handoff that each discipline needs. Engineering needs the changed threshold and preserved commitment contract. Animation, audio and UX need to synchronize progress and completion feedback with the actual result rather than the previous duration. Level design needs to know whether the shorter commitment alters a relevant encounter or route. QA needs both the changed outcomes and the preserved invariants.
+
+Test the gameplay result before judging the presentation. A progress cue that finishes at 0.9 seconds while the gate remains unavailable until 1.2 seconds is not evidence that the intended contract changed successfully.
+
+For a player test, compare the two builds with equivalent rules and feedback apart from the duration and its necessary synchronization. Observe abandonment, repeated requests and comprehension separately from completion time. A shorter interaction is not automatically a better experience.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|change contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] to document the experiment.

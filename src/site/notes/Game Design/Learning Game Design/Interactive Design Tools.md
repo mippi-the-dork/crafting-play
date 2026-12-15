@@ -146,3 +146,23 @@ Use [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Desig
 
 - [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise#Interactive exercise: Signal Station|Signal Station]]
 - [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints#Interactive exercise: Harbor Relay|Harbor Relay]]
+
+## Turn an interactive exercise into a useful experiment
+
+A tool is most useful when you know what question it is supposed to answer. Before moving a slider or trying a route, record the original configuration and predict the effect of a single change.
+
+Try the following three practice routes. Each uses existing tools to develop a different design skill.
+
+| Practice goal | Start with | Follow-up |
+|---|---|---|
+| Recognize constraints | [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise#Interactive exercise: Signal Station|Signal Station]] | [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints#Interactive exercise: Harbor Relay|Harbor Relay]] |
+| Diagnose an authoring contract | [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions#Interactive exercise: Definition Update Explorer|Definition Update Explorer]] | [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise#Interactive exercise: Workshop Ledger Recovery|Workshop Ledger Recovery]] |
+| Interpret incomplete evidence | [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise#Interactive exercise: Playtest Evidence Workbench|Playtest Evidence Workbench]] | [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics#Interactive exercise: Telemetry Event Inspector|Telemetry Event Inspector]] |
+
+For the first route, compare whether increasing a resource creates more possible solutions or simply improves existing outcomes. For the second, distinguish a valid definition change from the behavior of existing instances, then investigate recovery when a publication response is lost. For the third, distinguish a missing observation from a confirmed unsuccessful result.
+
+Reset before comparing another configuration. If the tool has a solution reveal or analysis mode, make a prediction first. Record the discrepancy between your prediction and the model rather than simply recording the displayed answer.
+
+Finally, identify something the model cannot establish. A winning sequence count cannot establish which route players enjoy. A successful simulated import cannot establish that a real database transaction is atomic. A synthetic playtest dataset cannot establish how actual players behave.
+
+Use [[Game Design/Learning Game Design/Reading Game Design Research|evidence interpretation]] and [[Game Design/Learning Game Design/Beginner Study Path|transfer practice]] to turn the result into a question for your own prototype.

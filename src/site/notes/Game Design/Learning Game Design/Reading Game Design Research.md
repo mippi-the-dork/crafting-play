@@ -103,3 +103,25 @@ For example, a conceptual model may suggest separating input, rules and experien
 Record a source locator such as a section, figure or chapter, and distinguish a primary source from a later interpretation. If you cannot inspect the original claim, mark the limitation rather than presenting a secondhand account as verified.
 
 See [[Game Design/Frameworks & Models/Frameworks and Models|frameworks and models]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|research questions]].
+
+## Check whether the evidence supports the decision you are about to make
+
+A designer finds a hypothetical study comparing two tutorial presentations. One group completes an immediate rule-recognition test more often than the other. The designer wants to conclude that the presentation improves long-term mastery in a different genre.
+
+Before using the finding, separate the observed result from the proposed generalization.
+
+| Question | What to inspect |
+|---|---|
+| What was compared? | Exact tutorial conditions and other differences |
+| What was measured? | Immediate recognition, later recall, transfer or actual gameplay |
+| Who participated? | Relevant experience and recruitment conditions |
+| How large was the difference? | Reported outcome and uncertainty, not just the favored condition |
+| What changes in your game? | Genre, task, audience, feedback and implementation |
+
+A recognition result can motivate a test of tutorial comprehension. It does not by itself establish long-term mastery, transfer to a different task or improved enjoyment. Those require appropriate evidence.
+
+Write a short evidence record before proposing a feature: source and locator; reported result; important limitations; proposed design implication; and a test that could contradict that implication. If the source does not report a measure you need, mark it as unmeasured instead of assuming a favorable outcome.
+
+The same process applies to a framework or a developer talk, but the evidence record should identify the source type. A useful production account may suggest an approach without providing a controlled comparison.
+
+See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] for ways to establish evidence that is specific to your own design.

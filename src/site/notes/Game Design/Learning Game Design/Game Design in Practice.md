@@ -83,3 +83,25 @@ Follow with an experience question: "Can a player tell the difference between a 
 Try sending the same exercise to another developer or simulating the review with a classmate. Ask them to explain what they can decide independently and what they would need from design. Use [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making#Decide who approves what\|the ownership example]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback#Run a review from evidence rather than taste\|the review example]].
 
 For evaluating existing games and developing testable alternatives, see [[Game Design/Learning Game Design/Game Design Critique|Game Design Critique]].
+
+## Make the difference between a suggestion and a design decision visible
+
+A playtester says that a door should open faster. An animator suggests shortening the animation. An engineer notes that the interaction currently waits for a completion event. These are useful contributions, but they are not yet an agreed behavioral change.
+
+The designer should establish which experience needs improvement and what the proposed change is allowed to affect.
+
+| Information | Example |
+|---|---|
+| Observation | A player repeatedly presses Interact after the first request is accepted |
+| Possible explanation | Acceptance is not communicated until the door begins moving |
+| Proposed experiment | Provide an immediate accepted cue without changing the opening duration |
+| Preserved behavior | Spend the resource once and open only after the existing completion condition |
+| Evidence to collect | Repeated requests, observed feedback and whether players recognize acceptance |
+
+This makes room for another discipline to propose a better implementation or presentation. It also prevents a request for faster feedback from becoming an accidental change to a gameplay rule.
+
+For a small portfolio exercise, keep the original interaction, your first explanation, the proposed change and the resulting evidence. If the test disproves the explanation, include that result. A case study is stronger when it demonstrates how you investigated the problem rather than presenting every decision as successful.
+
+A solo developer can practice the same separation by writing the behavioral question before opening the editor. The goal is to understand which decision you are making, not to create unnecessary approval steps.
+
+See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic specifications]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback|design reviews]] for ways to communicate the proposed change to a team.
