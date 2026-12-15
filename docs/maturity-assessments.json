@@ -10979,5 +10979,179 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Concise applied introduction; original criteria and follow-up research coverage need full verification."
     }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms.md": {
+    "sha256": "547dcc1d1a087e58410618215adb981e7e5e93f77ba7c2be96b9edf95d66933c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of stated rules and distinctions; complete claim and boundary review pending.",
+      "depth": "Distinguishes acknowledgment, outcome, ongoing state, rejection and environmental change.",
+      "application": "Shared generator/gate/pump contract and interrupted-action review.",
+      "examples": "Three feature families distinguish accepted request from authoritative result and downstream consequence.",
+      "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
+      "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
+      "integration": "Inventoried 14 wiki occurrences including 0 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "references": "Inventoried 2 HTTP occurrences; Pass 226 reconciliation is partial and full claim/access review remains pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback.md": {
+    "sha256": "7f4f959ed117b50d806e0e494f64ae58a661b29245e735b8e3c6ce34bf063317",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of stated rules and distinctions; complete claim and boundary review pending.",
+      "depth": "Separates request, validation, acknowledgment, execution, outcome and recovery; timing endpoints and network correction.",
+      "application": "Action traces, interruption and repeat-input test matrix.",
+      "examples": "Committed versus hold-based activation at 0.0, 0.4 and 0.6 seconds.",
+      "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
+      "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
+      "integration": "Inventoried 17 wiki occurrences including 0 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "references": "Inventoried 3 HTTP occurrences; Pass 226 reconciliation is partial and full claim/access review remains pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language.md": {
+    "sha256": "21fdf0336022d09be568b2bd5d766b5f4a777887736f5d947ede6d5330e405a4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of stated rules and distinctions; complete claim and boundary review pending.",
+      "depth": "Separates aesthetic identity from semantic cues and meaningful state variation.",
+      "application": "Style guide fields, hatch checklist and gameplay lighting review.",
+      "examples": "Cosmetic variation, power-dependent state and noninteractive family distinguished.",
+      "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
+      "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
+      "integration": "Inventoried 12 wiki occurrences including 1 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "references": "Inventoried 3 HTTP occurrences; Pass 226 reconciliation is partial and full claim/access review remains pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement.md": {
+    "sha256": "7fd0ca97614c2cdf0927d92559359d8eec06482697b93a45851e53140dabbe05",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of stated rules and distinctions; complete claim and boundary review pending.",
+      "depth": "Separates underlying rule, object family, actual state and player interpretation.",
+      "application": "Powered-door contract and reusable regression fixtures.",
+      "examples": "Four dry/wet and interactive/decorative combinations; drying changes state not family.",
+      "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
+      "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
+      "integration": "Inventoried 16 wiki occurrences including 2 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "references": "No HTTP references or externally attributed research identified in source inventory; original illustrative design guidance.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust.md": {
+    "sha256": "e3d05ea2f490e98d0bb70694d1522c6cd119392e294d738b5edbe49887b07aa6",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of stated rules and distinctions; complete claim and boundary review pending.",
+      "depth": "Distinguishes unfavorable outcomes from violated commitments, including product and competitive expectations.",
+      "application": "Rule-change review, diagnosis and explicit migration policy.",
+      "examples": "Drone range cases at 25 and 35 units; existing saves require separate policy.",
+      "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
+      "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
+      "integration": "Inventoried 26 wiki occurrences including 0 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "references": "No HTTP references or externally attributed research identified in source inventory; original illustrative design guidance.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
+    }
+  },
+  "Game Design/Frameworks & Models/DORK Model/Progression Transparency.md": {
+    "sha256": "cb7b001204f5fa45f9ceac84b6e320ce9570f529a132c0f3f7c0cc24c158b8f8",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review of stated rules and distinctions; complete claim and boundary review pending.",
+      "depth": "Separates accumulated progress, eligibility, claiming, adaptive difficulty and mastery.",
+      "application": "Unique-site and permit examples, repeat-credit and changing eligible-set tests.",
+      "examples": "Repeated sites do not increase unique count; three sites alone do not satisfy permit requirement.",
+      "verification": "Illustrative source cases reviewed; selected timing, state, range and eligibility assertions checked across batch; production implementation and learner evidence not verified.",
+      "readability": "Reviewed source headings, instructional tables and focused development additions; full line edit and rendered inspection pending.",
+      "integration": "Inventoried 17 wiki occurrences including 0 heading fragments; complete destination verification not finished because connector call limit interrupted batch lookup.",
+      "references": "Inventoried 7 HTTP occurrences; Pass 226 reconciliation is partial and full claim/access review remains pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Applied introductory guidance with practical examples; representative shipped-game coverage and complete editorial review pending."
+    }
   }
 }
