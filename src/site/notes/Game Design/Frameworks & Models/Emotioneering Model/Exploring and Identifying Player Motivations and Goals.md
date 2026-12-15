@@ -94,6 +94,21 @@ A participant might enjoy gathering and also feel obligated to do it. Don't forc
 
 Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Record the sequence\|the observation record]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
 
+
+## Test whether the same goal survives a change in reward
+
+A fictional coastal exploration game gives players a token for visiting each lookout. Three participants all visit five lookouts. One says they want to discover the coastline, another wants the next equipment unlock, and another is following a friend.
+
+| Comparison | Keep constant | Change |
+|---|---|---|
+| Discovery | Route and view | Whether tokens are granted |
+| Equipment goal | Route and token reward | Whether the next unlock requires tokens |
+| Social goal | Route and reward | Whether a friend is available to join |
+
+These are separate candidate tests, not a single three-variable experiment. If token removal changes behavior, it does not by itself establish the reason. Ask what the participant was trying to accomplish and whether the available alternative still served that purpose.
+
+A player may value all three activities. Record the reason in the context of the decision instead of turning it into a permanent player type. Use [[Game Design/Frameworks & Models/Emotioneering Model/Understanding Player Archetypes for Tailored Gaming Experiences|player archetypes]] to summarize recurring patterns and [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas|personas]] to retain the circumstances and evidence behind them.
+
 ## Further reading
 
 - Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8). Motivation and Emotion, 2006.

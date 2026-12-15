@@ -115,6 +115,23 @@ Evidence that would change the profile:
 
 If a profile no longer helps you make a decision, revise or retire it. See [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|recruiting playtesters]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction worksheet]].
 
+
+## Use a persona to compare a decision, not prescribe a feature
+
+Consider two fictional profiles used to review a return-to-play screen. One describes a player with short, interrupted sessions. The other describes someone who regularly returns after long absences. Both need to identify the next useful action, but the evidence for their preferred presentation is incomplete.
+
+| Candidate | Potential benefit | Unresolved question |
+|---|---|---|
+| Resume button with current objective | Fast entry into play | Is enough context available? |
+| Optional recap before resuming | Reconstructs prior events | Does it interrupt players who remember? |
+| Mandatory recap | Consistent exposure | Does it create unnecessary friction? |
+
+The profiles do not establish that any option is correct. They establish circumstances to include in a comparison. Recruit participants with those circumstances, test equivalent saved states and record whether they can explain their next action without coaching.
+
+If both groups succeed with the optional recap, the design may not need separate feature sets. If one group fails, update the evidence record before adding new persona attributes.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals|motivation and goals]] to distinguish the player's purpose from their circumstances and [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making|player-centric decision making]] to prioritize the observed problem.
+
 ## Further reading
 
 - Pruitt, John and Jonathan Grudin. *Personas: Practice and Theory*. Designing for User Experiences, 2003.

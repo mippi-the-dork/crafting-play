@@ -111,3 +111,20 @@ If the shelter can be invaded without warning, it may lose the ability to provid
 When you review the level, mark each beat with the intended feeling, its reason and the player's available response. Ask what would happen if you removed the music, changed the resource constraint or made the threat fully visible. The answers help identify which design elements actually support the emotional target.
 
 See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]], [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|spatial pacing]] and [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|the level design practice exercise]].
+
+
+## Decide which feeling the activity must support repeatedly
+
+Imagine a fictional salvage game in which players explore unstable buildings, recover equipment and return to a workshop. The team proposes curiosity, anxiety and satisfaction as core targets. Those words are useful only if they help determine what to build.
+
+| Recurring activity | Candidate target | Design implication |
+|---|---|---|
+| Investigate a new room | Curiosity | Evidence suggests something worth investigating |
+| Decide whether to enter a weakened structure | Anxiety | The risk matters and a choice remains |
+| Restore recovered equipment | Satisfaction | The result reflects work the player performed |
+
+Now imagine the player spends most of the session sorting identical recovered objects. The team might improve sorting feedback, but it should also ask whether this repeated activity deserves that much of the session. A rare dramatic moment does not automatically compensate for a recurring activity that works against the intended experience.
+
+During a prototype review, identify the activity repeated most often, the emotional target it is supposed to support and the actual reason participants give for continuing. Keep an alternative target if the observed experience is valuable but different from the original intent.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Considerations in Identifying Core Emotions|the considerations chapter]] to evaluate whether the circumstances support the target and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping|journey mapping]] to determine where contrasting moments belong.

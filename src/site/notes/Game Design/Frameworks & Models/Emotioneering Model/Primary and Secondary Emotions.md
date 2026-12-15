@@ -88,6 +88,21 @@ These are possible interpretations, not predictions. Ask what the player believe
 
 An emotional objective can name one intended feeling and still make room for other responses. If the intended feeling depends on a mistaken belief, investigate whether the mistake is earned by the fiction or caused by unclear interaction information.
 
+
+## Keep the emotional label separate from the evidence
+
+A fictional expedition ends with the player abandoning a valuable cargo crate to save a companion. Three participants give different accounts.
+
+| Report | What the report establishes | What remains unknown |
+|---|---|---|
+| I was afraid we would not make it. | Reported fear about escape | Whether the companion contributed to that feeling |
+| I felt proud that I chose to help. | Reported pride associated with the choice | Whether the same result without a choice would feel similar |
+| I was relieved but annoyed about the cargo. | Two reported reactions | Which consequence mattered more, if either |
+
+Do not assign every response to a fixed primary or secondary category before examining the context. The distinction is a design vocabulary, not a diagnostic instrument. Record the participant's wording first, then document any interpretation separately.
+
+Compare an optional rescue with an otherwise equivalent required rescue if you want to investigate the role of choice. Keep the cost and outcome comparable and ask what the decision meant to the participant. Use [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency|player agency]] to specify the difference between versions and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics|success metrics]] to keep reported emotion separate from completion behavior.
+
 ## Further reading
 
 - Ekman, Paul. *An Argument for Basic Emotions*. Cognition and Emotion, 1992.

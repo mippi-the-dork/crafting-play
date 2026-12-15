@@ -123,3 +123,21 @@ In Floodline Rescue, the player has 24 seconds to evacuate a survivor. The lift 
 Ask what mattered when making the route choice before bringing up the intended feeling. A player who says they used the lift because they couldn't see the bridge tells you about a communication problem. A player who clearly understands the situation and feels no concern gives you a reason to investigate the relationship.
 
 See [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|the shared rescue prototype]] for the mechanics and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping#Map different routes through the same encounter\|journey mapping]] to connect this objective to surrounding moments.
+
+
+## Write acceptance criteria for the authored opportunity
+
+Extend the costly rescue example with a production review. A designer wants the survivor's arrival at refuge to provide an opportunity for relief. The team can verify the authored conditions without requiring QA to experience relief.
+
+| Requirement | Verification responsibility |
+|---|---|
+| Both routes are available under their documented conditions | Design and QA check the route contract |
+| Arrival before the deadline resolves the rescue successfully | Engineering and QA check the state transition |
+| The survivor's safe state is communicated | Design, art, audio and QA review the implemented cues |
+| Players understand the outcome and describe their experience | User research investigates with representative participants |
+
+The first three requirements can be evaluated against a specification. The last is an open research question, not a deterministic pass condition for each participant. A functioning rescue may still fail to support the intended emotion.
+
+Keep the 24-second deadline, 12-second lift and 18-second bridge from the shared example unchanged during the initial comparison. Both routes are feasible before the deadline in the stated isolated case; their remaining time margins are 12 and 6 seconds respectively. Changing the relationship setup does not require changing those margins.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics|success metrics]] to define evidence and [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement|gameplay integration]] to review how the authored opportunity depends on player action.

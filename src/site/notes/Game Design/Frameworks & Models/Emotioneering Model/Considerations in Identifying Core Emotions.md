@@ -70,3 +70,21 @@ These explanations are hypotheses, not classifications of players. A single pers
 Don't try to make every return visit feel exactly like the first. The same hazard can provide fear during a first encounter, confidence on a second and satisfaction after mastering a more demanding variant. Decide whether that change supports the game's intended experience.
 
 Use [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|the 6-11 Framework]] to explore different motivations, and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]] to test whether the player's own account supports your interpretation. The [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|Floodline Rescue example]] gives you a small scenario for comparing those lenses.
+
+
+## Check the preconditions before changing the intensity
+
+A fictional evacuation encounter is intended to create concern for an injured guide. The team proposes reducing the available time from 24 seconds to 18. Before approving that change, establish which conditions the intended concern depends on.
+
+| Condition | Question to investigate |
+|---|---|
+| Recognition | Does the player know who needs help? |
+| Consequence | Do they understand what happens if they leave? |
+| Agency | Do they believe they can influence the outcome? |
+| Personal significance | Does the relationship or situation matter to them? |
+
+If the player never notices the guide, a shorter deadline may increase pressure without addressing the missing relationship. If they already care but believe rescue is impossible, the useful change might be a readable route rather than a more generous timer.
+
+Compare two builds that change only the visibility of the rescue opportunity. Record whether players notice it, how they interpret the situation and what they report afterward. Treat the conditions above as design hypotheses, not necessary conditions for every emotional response.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design|the emotional objective]] to decide what the encounter is meant to achieve and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics|success metrics]] to distinguish the evidence for each explanation.
