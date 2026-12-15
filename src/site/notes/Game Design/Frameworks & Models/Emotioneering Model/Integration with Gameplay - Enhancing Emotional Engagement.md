@@ -141,6 +141,24 @@ Keep the character's request and the result comparable when testing the two vers
 
 See [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|player interaction design]] for the rescue interaction and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|emotional journey mapping]] for the moments before and after it.
 
+
+## Compare consequences without changing the presentation
+
+Imagine a fictional expedition in which the player can divert power to a beacon or retain it for equipment. Both prototype versions use the same character dialogue, lighting, sounds and interaction duration.
+
+| Version | Beacon choice | Equipment choice |
+|---|---|---|
+| A: presentation only | Beacon animation plays; power remains unchanged | Equipment remains available |
+| B: persistent trade-off | Beacon activates and consumes one power cell | Cell remains available and beacon stays inactive |
+
+Assume one cell at the start, and no other power source during the comparison. In version B the two outcomes are mutually exclusive. In version A the apparent expenditure has no mechanical cost. A player may reasonably interpret those versions differently even if the scene looks identical.
+
+The first version might be appropriate if the beacon is meant to be expressive rather than costly. The second might support responsibility or uncertainty about priorities. Neither guarantees that feeling.
+
+During testing, ask what the player believed they were committing to, what actually changed and why it mattered. If the reported concern disappears when the consequence is removed, that supports further investigation of the trade-off. It does not establish that presentation has no contribution.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design|emotional objectives]] to state the intended experience and [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency|player agency]] to examine which consequences the player can influence.
+
 ## Further reading
 
 - Hunicke, Robin, Marc LeBlanc and Robert Zubek. [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/). AAAI Workshop on Challenges in Game AI, 2004.

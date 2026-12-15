@@ -90,3 +90,22 @@ These examples illustrate design opportunities. They don't establish a universal
 Surprise and subversion can renew interest, but don't use them to undermine every reliable signal in the game. See [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise - A Delicate Dance]] and [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]].
 
 Observe the experience before changing the intensity. A longer encounter, louder cue or higher difficulty may address the wrong problem. Ask players which moments stood out, what made them meaningful and when the situation stopped being interesting. Compare those reports with the sequence they actually played, using the approach in [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]].
+
+
+## Give a repeated peak a different reason to matter
+
+A fictional mountain rescue game uses the same rope traversal mechanic in three encounters. The team wants each crossing to remain meaningful without continually raising difficulty.
+
+| Encounter | What changes | What remains dependable |
+|---|---|---|
+| First crossing | The player learns to read the wind | Rope controls and failure rules |
+| Second crossing | The player carries equipment needed by others | Rope controls and failure rules |
+| Third crossing | The player chooses whether to abandon equipment to save time | Rope controls and failure rules |
+
+The encounters can support different emotional opportunities because the stakes and decisions change. The third crossing does not need stronger wind simply because it appears later. If the player has mastered the rope, the new responsibility may be more interesting than demanding another execution test.
+
+Compare a version that increases wind strength with one that changes the consequence of arriving late. Keep the base route and control rules equivalent. Investigate whether participants describe a new reason to care or merely a harder version of the previous obstacle.
+
+After an important moment, consider what remains in the game: a changed relationship, an altered world state or knowledge the player can apply later. A meaningful aftermath can preserve the significance of a peak without extending the intense sequence.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping|journey mapping]] to place these changes in context and [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement|gameplay integration]] to establish how the consequences arise through play.

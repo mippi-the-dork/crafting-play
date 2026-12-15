@@ -159,6 +159,23 @@ Journey map
 
 Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design#Copy-ready emotional objective card\|the emotional objective card]] to define an individual moment, then place it into the journey.
 
+
+## Map the knowledge carried between encounters
+
+Imagine a fictional expedition with two optional routes to a shared refuge. One passes a damaged radio that explains why a rescue team is late. The other bypasses it. Both routes arrive at the same refuge, but the player's understanding of the situation may differ.
+
+| Prior event | Information available at arrival | Opportunity to investigate |
+|---|---|---|
+| Radio investigated | Rescue team encountered a problem | Concern about the missing team |
+| Radio bypassed | Rescue team is absent, reason unknown | Curiosity about the absence |
+| Player returns after a break | Previously learned information may be forgotten | Reorientation before the next decision |
+
+The shared scene needs to communicate enough information for its mandatory next action. It does not necessarily need to eliminate every difference in interpretation. Preserve differences that serve the intended experience and resolve differences that prevent meaningful participation.
+
+Record information exposure separately from comprehension. A triggered radio message is evidence that the game played a message, not that the player heard or understood it. During a playtest, ask what the player expects to find before entering the refuge and compare that expectation with their actual route.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Crafting and Navigating Player Expectations|player expectations]] to examine what the player brings into a moment and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics|success metrics]] to record the resulting evidence.
+
 ## Further reading
 
 - Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.

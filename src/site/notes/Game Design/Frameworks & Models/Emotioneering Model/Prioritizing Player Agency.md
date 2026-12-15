@@ -108,6 +108,25 @@ If the player wants to protect the residents and every supported action concerns
 
 [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] separates the available action, actual system response and the player's interpretation. [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] addresses expression through resource limits and alternate approaches.
 
+
+## Trace an intention through a constrained action space
+
+A fictional settlement offers three ways to resolve a broken water pump: spend a spare part, request help or ration the remaining supply. The player wants to protect the residents. The team considers adding another tool, but first checks whether the existing actions support that intention.
+
+| Action | Requirement | Actual influence |
+|---|---|---|
+| Repair | One spare part | Restores supply immediately |
+| Request help | Radio available | Restoration becomes possible later |
+| Ration | Residents informed | Extends the remaining supply without repairing the pump |
+
+Assume the player has no spare part, a working radio and the ability to inform residents. Two actions remain feasible. Adding a second repair tool that also requires a spare part would increase the option count without creating a new feasible approach under those conditions.
+
+Trace what the player wanted to accomplish, which actions were supported, which were feasible in the current state and what the player understood about their effects. A constraint can be meaningful if it leaves an understandable decision; the same constraint may be inappropriate if it contradicts a previously established promise.
+
+Test the case again after disabling the radio. Rationing remains feasible, but the player's immediate influence changes. Communicate that difference without implying the pump has been repaired.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|testing player agency]] to structure the comparison and [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement|gameplay integration]] to examine the meaning of the outcome.
+
 ## Further reading
 
 - Murray, Janet H. *Hamlet on the Holodeck: The Future of Narrative in Cyberspace*. 1997.

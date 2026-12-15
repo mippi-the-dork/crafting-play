@@ -102,6 +102,23 @@ Keep the reward and relationship context stable. In a follow-up test, change onl
 
 [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] helps determine which choices the player owns. The [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|success metrics chapter]] helps separate observations from interpretations.
 
+
+## Establish a relationship through reciprocal behavior
+
+A fictional mechanic companion repairs a damaged tool during an expedition. Later, the player discovers a spare part the companion could use. The team wants the relationship to matter beyond the benefits of having a useful NPC.
+
+Compare two sequences with the same mechanical reward. In the first, the repair occurs automatically at a checkpoint. In the second, the companion recognizes the player's damaged tool, offers help and later acknowledges the spare part if the player provides it.
+
+| Evidence to record | Competing explanation |
+|---|---|
+| Player remembers the earlier repair | The reward may have been mechanically valuable |
+| Player voluntarily returns the spare part | They may expect another reward |
+| Player describes the companion's purpose or needs | They may understand the character without feeling attached |
+
+Specify the companion's behavior and the persistent relationship facts before writing additional dialogue. If the companion forgets the player's help, more expressive animation will not repair that contradiction. Conversely, acknowledging a prior event does not require a new reward or an entire narrative branch.
+
+Use a neutral debrief question such as asking what the companion's actions meant to the player. Avoid leading the participant to describe affection. See [[Game Design/Narrative and Quest Design/Character Goals and Motivations|character goals and motivations]] for believable behavior and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics|success metrics]] for recording reports without treating them as proof of attachment.
+
 ## Further reading
 
 - Freeman, David E. [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070). New Riders, published 2003, copyright 2004.

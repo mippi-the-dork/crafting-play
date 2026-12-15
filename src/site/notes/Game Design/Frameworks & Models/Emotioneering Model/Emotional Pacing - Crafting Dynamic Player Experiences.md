@@ -129,6 +129,25 @@ Instead of timing every cue from the moment the player enters the area, decide w
 
 Test a fast crossing, a long wait and a retreat. Check whether warnings remain useful, whether the player can read a change in threat and whether the recovery opportunity occurs at the appropriate moment. This doesn't require every sound to be reactive. It requires the presentation to remain consistent with what the player is experiencing.
 
+
+## Separate a scheduled transition from a recovery opportunity
+
+A fictional encounter ends when the player secures a door. The next threat is scheduled to arrive 20 seconds later. The team wants the interval to give players time to understand what happened and prepare.
+
+Compare three players who need 8, 20 and 32 seconds to inspect their equipment and choose a route. They have 12, 0 and -12 seconds of preparation margin respectively under the fixed schedule. These are hypothetical task durations, not measurements of emotional recovery.
+
+| Timing policy | Consequence |
+|---|---|
+| Fixed 20-second interval | Predictable schedule, but preparation may be interrupted |
+| Next threat begins at a deliberate exit | Player controls when the next encounter begins |
+| Threat begins after preparation or a 35-second limit | Preparation has a bounded opportunity, but the limit still matters |
+
+Choose the policy according to the intended activity. If preparation under time pressure is the challenge, interruption may be desirable. If the interval is supposed to support reflection, a rigid schedule may undermine it.
+
+Test players who finish quickly, take their time or ignore preparation entirely. Observe whether the transition follows an understandable rule and ask whether the interval served a purpose. Do not infer relief from the amount of time spent in the room.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Sustaining Emotional Peaks|sustaining emotional peaks]] to review the significance of the following encounter and [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity|spatial pacing]] to implement the transition.
+
 ## Further reading
 
 - Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/). CHI PLAY, 2015.
