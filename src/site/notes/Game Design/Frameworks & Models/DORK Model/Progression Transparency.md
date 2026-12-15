@@ -70,7 +70,7 @@ Give feedback when progress is earned, explain delays or failures, and make impo
 
 ## Examples from existing games
 
-- *God of War Ragnarök* uses skill unlocks, equipment power and Skill Labors (objectives involving the use of particular skills). The official PlayStation guide and 2022 gameplay tips describe these systems. They show how character upgrades and practicing a particular move can coexist. The design question is whether players understand which activity advances which system.
+- *God of War Ragnarök* uses skill unlocks, equipment power and Skill Labors (objectives involving the use of particular skills). The official [PlayStation combat guide](https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-combat-refresher-course/) and [2022 gameplay tips](https://blog.playstation.com/2022/11/08/10-gameplay-tips-for-god-of-war-ragnarok-power-levels-skill-labors-armor-set-bonuses-and-more) describe these systems. They show how character upgrades and practicing a particular move can coexist. The design question is whether players understand which activity advances which system.
 - *Magic: The Gathering Arena* uses ranked tiers and seasonal rewards. Wizards of the Coast's official getting-started and ranked-season material explains the structure. The design question is how to communicate advancement, losses, reset timing and reward eligibility without confusing competitive rank with other progression systems.
 
 These are starting points for analysis, not claims that either implementation works perfectly for all players. More detailed case studies should document the version and actual interface being examined.
@@ -147,5 +147,5 @@ Test what the player predicts before completing the last site, immediately after
 
 - Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005), *ACM Computers in Entertainment*.
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).
-- PlayStation, *Fight Like a God: A Combat Guide for God of War Ragnarök* and *10 Gameplay Tips for God of War Ragnarök* (2022).
+- PlayStation, [*Fight Like a God: A Combat Guide for God of War Ragnarök*](https://www.playstation.com/en-us/games/god-of-war-ragnarok/god-of-war-combat-refresher-course/) and [*10 Gameplay Tips for God of War Ragnarök*](https://blog.playstation.com/2022/11/08/10-gameplay-tips-for-god-of-war-ragnarok-power-levels-skill-labors-armor-set-bonuses-and-more) (November 2022).
 - Wizards of the Coast, *Magic: The Gathering Arena*, getting-started and ranked-season documentation.

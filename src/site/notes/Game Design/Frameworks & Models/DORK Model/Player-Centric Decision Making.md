@@ -73,7 +73,7 @@ If cosmetics fund the game, ensure they don't create unfair visibility or mislea
 
 ## Gather evidence
 
-Stephen Boyd Davis and Christina Carini's *Constructing a Player-Centred Definition of Fun for Video Games Design* (2004 conference proceedings) describes research involving 27 players and two games. The study examines ways to investigate what players find enjoyable and the costs and limitations of the methods. It's a useful example of studying play directly, rather than treating fun as something a designer can settle by definition alone.
+Stephen Boyd Davis and Christina Carini's [*Constructing a Player-Centred Definition of Fun for Video Games Design*](https://link.springer.com/chapter/10.1007/1-84628-062-1_8) (HCI 2004 proceedings, copyright 2005) describes research involving 27 players and two games. The study examines ways to investigate what players find enjoyable and the costs and limitations of the methods. It's a useful example of studying play directly, rather than treating fun as something a designer can settle by definition alone.
 
 Different research methods answer different questions.
 
@@ -163,6 +163,6 @@ Use [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Th
 
 ## Further reading
 
-- Stephen Boyd Davis and Christina Carini, *Constructing a Player-Centred Definition of Fun for Video Games Design*, HCI 2004 proceedings.
+- Stephen Boyd Davis and Christina Carini, [*Constructing a Player-Centred Definition of Fun for Video Games Design*](https://link.springer.com/chapter/10.1007/1-84628-062-1_8), HCI 2004 proceedings, pp. 117–132 (copyright 2005).
 - Tracy Fullerton, [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009).
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006). See the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] for its application to player motivation.
