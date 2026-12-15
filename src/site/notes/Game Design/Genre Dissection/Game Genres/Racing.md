@@ -80,7 +80,7 @@ Coordinate physics, audio and input feedback. Tire grip, weight transfer and los
 
 **Games and related examples to study**
 
-**iRacing (2008 launch)**: Organized online racing and vehicle behavior support a study of race procedure, competition and driver consistency.
+**iRacing (2008 launch)**: Organized online racing and vehicle behavior support a study of race procedure, competition and driver consistency. The [official race-entry guide](https://support.iracing.com/support/solutions/articles/31000133590) and [iRating explanation](https://support.iracing.com/support/solutions/articles/31000133523) document service-level participation and skill matching; these are living documents, not records of the 2008 launch build.
 
 **Assetto Corsa Competizione (2019)**: Assetto Corsa Competizione focuses on GT racing, vehicle setup and changing track conditions.
 

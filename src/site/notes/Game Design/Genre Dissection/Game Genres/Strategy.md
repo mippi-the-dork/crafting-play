@@ -26,7 +26,7 @@ Test different openings, recovery paths and late-game states. A small economic a
 
 Build a small map with two resource sites, three unit roles and one objective. Compare an early attack with an economic opening and a defensive opening. Play from both sides, then change starting resources or visibility. If one opening always wins, investigate the timing windows and opportunity costs before adding more units.
 
-For further study, Subset Games' official Into the Breach description identifies telegraphed enemy attacks as a central feature. Study the game itself for how limited actions, movement and visible intent interact. See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|genre scope planning]].
+For further study, Subset Games' [official Into the Breach description](https://subsetgames.com/itb.html) identifies telegraphed enemy attacks as a central feature. Study the game itself for how limited actions, movement and visible intent interact. See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|genre scope planning]].
 
 **Games to study**
 

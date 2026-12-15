@@ -30,7 +30,7 @@ Read [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] for related
 
 **Games to study**
 
-**Baldur's Gate 3 (2023)**: An adaptation of Dungeons & Dragons uses dice checks, character builds, companions and tactical encounters. Study how the game offers several approaches to an obstacle.
+**Baldur's Gate 3 (2023)**: An adaptation of Dungeons & Dragons uses dice checks, character builds, companions and tactical encounters. Larian's [official feature overview](https://baldursgate3.game/about) and [2020 character creation development update](https://baldursgate3.game/news/community-update-8-character-creation_9) provide primary context for character choices and reactivity. The latter predates full release and should not establish final balance values. Study how the game offers several approaches to an obstacle.
 
 **Chrono Trigger (1995)**: Time travel, Active Time Battle combat and combined character techniques tie story progression to party decisions.
 

@@ -22,7 +22,7 @@ Design the reasons a player moves through the world, not only the size of the ma
 
 Build a small region with two landmarks, a problem with several approaches and a tool that works in more than one place. Test a player who ignores the intended path. Coordinate with engineering on streaming, AI, persistence and performance before scaling the region. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]], [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
-For a developer perspective, Takuhiro Dohta, Hidemaro Fujibayashi and Satoru Takizawa, *Change and Constant: Breaking Conventions with The Legend of Zelda: Breath of the Wild* (GDC 2017), discuss the changes to the series and their implementation.
+For a developer perspective, Takuhiro Dohta, Hidemaro Fujibayashi and Satoru Takizawa, [*Change and Constant: Breaking Conventions with The Legend of Zelda: Breath of the Wild*](https://www.gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions-with-The-Legend-of-Zelda-Breath-of-the-Wild) (GDC 2017), discuss the changes to the series and their implementation.
 
 **Games and related examples to study**
 
@@ -125,7 +125,7 @@ Keep travel, time and geographic representation aligned with the intended action
 
 **Microsoft Flight Simulator (2020)**: Large-scale geography provides context for navigation, weather and aircraft operation.
 
-**Kerbal Space Program (2015 full release)**: A solar system of bodies and orbital trajectories gives construction and planning consequences beyond launch.
+**Kerbal Space Program (2015 full release)**: A solar system of bodies and orbital trajectories gives construction and planning consequences beyond launch. The [publisher's game description](https://store.steampowered.com/app/220200/KerbalSpaceProgram/?l=english) distinguishes sandbox access to parts from the progression structures of other modes.
 
 **Elite Dangerous (2014)**: Elite Dangerous connects travel, trading and spacecraft control across a large galaxy.
 

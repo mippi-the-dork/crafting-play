@@ -159,7 +159,7 @@ Select the frame of reference and the simulation timescale. The player must unde
 
 **Elite Dangerous (2014)**: Elite Dangerous connects piloting, navigation, trade and exploration across a large modeled galaxy.
 
-**Kerbal Space Program (2015 full release)**: Vehicle construction, thrust, staging and orbital trajectories let players learn through experimentation.
+**Kerbal Space Program (2015 full release)**: Vehicle construction, thrust, staging and orbital trajectories let players learn through experimentation. The [publisher's game description](https://store.steampowered.com/app/220200/KerbalSpaceProgram/?l=english) describes spacecraft assembly and aerodynamic and orbital models; it does not independently validate their physical accuracy.
 
 **Star Citizen (playable development builds)**: A changing project that combines spacecraft operations, travel and on-foot play. Specify the build rather than treating planned features as completed.
 

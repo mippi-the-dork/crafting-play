@@ -24,7 +24,7 @@ Prototype a short match or single scoring opportunity before building leagues, r
 
 **Games and related examples to study**
 
-**Madden NFL 24 (2023)**: Madden NFL 24 connects playcalling, execution and team management.
+**Madden NFL 24 (2023)**: Madden NFL 24 connects playcalling, execution and team management. EA's 2023 [gameplay deep dive](https://www.ea.com/inside-ea/news/madden-24-gameplay) describes passing, defensive behavior and playbook changes; its [franchise deep dive](https://www.ea.com/inside-ea/news/madden-24-franchise-mode) separately documents management features.
 
 **NBA 2K24 (2023)**: NBA 2K24 combines positioning, shot timing, defensive choices and player abilities.
 
