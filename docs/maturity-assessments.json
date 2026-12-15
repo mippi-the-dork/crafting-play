@@ -10196,5 +10196,179 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope covers practical application, examples and limitations."
     }
+  },
+  "Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design.md": {
+    "sha256": "7e71b9a17e906db5d647f3b8ec4b51ee99371a1a2aa8a58011b0a06e99eacd0f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes local mechanic rules from systemic interactions and production ownership.",
+      "depth": "Connects learning, tuning, feedback, trade-offs and cross-feature consequences.",
+      "application": "Dash dependency review and links to original playable exercises.",
+      "examples": "Lantern and dash examples distinguish isolated correctness from contextual usefulness.",
+      "verification": "Integrated representative feature workflow not executed.",
+      "readability": "Source headings, introductory material, selected example tables and recent additions inspected; direct rendered review pending.",
+      "integration": "Inventoried 59 wiki occurrences; 4 section occurrences verified against exact pinned destination headings. Remaining page destination verification pending.",
+      "references": "Official publication destinations reconciled in pass 209; comprehensive claim review pending. Routledge direct accessibility remains unconfirmed where applicable.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Study path identifies broad foundations but specialized coverage remains open."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness.md": {
+    "sha256": "56df6fa6f1d1257ae2c22c4a6a287b4304a708a24c97f1230bc7f9dc97f91ab1",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes input interpretation, eligibility, commitment, motion and feedback.",
+      "depth": "Timing, forgiveness, contact, response diagnosis and presentation trade-offs.",
+      "application": "Use Signal Bench and compare buffered versus unbuffered action transitions.",
+      "examples": "Four inclusive expiry cases independently checked, including 300 ms request accepted at 400 ms.",
+      "verification": "Prior timing model evidence and four illustrative checks; real input, display, animation and accessibility behavior not tested.",
+      "readability": "Source headings, introductory material, selected example tables and recent additions inspected; direct rendered review pending.",
+      "integration": "Inventoried 27 wiki occurrences; 3 section occurrences verified against exact pinned destination headings. Remaining page destination verification pending.",
+      "references": "Official publication destinations reconciled in pass 209; comprehensive claim review pending. Routledge direct accessibility remains unconfirmed where applicable.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded game feel scope covers intent, diagnosis and practice."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation.md": {
+    "sha256": "1c06795f72687e066e05f6a524007df3171c56c0bb687f3a1f178eeac5241e61",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates intent, rule correctness and experience; specifies persistence and invariants.",
+      "depth": "Behavioral state contracts, acceptance, competing interpretations and tuning changes.",
+      "application": "Copy-ready mechanic contract and acceptance tests.",
+      "examples": "Six shield/health assertions rechecked; terminal timing change distinguishes intended effect from regression.",
+      "verification": "Selected example arithmetic checked; actual implementation, persistence and regression execution pending.",
+      "readability": "Source headings, introductory material, selected example tables and recent additions inspected; direct rendered review pending.",
+      "integration": "Inventoried 31 wiki occurrences; 3 section occurrences verified against exact pinned destination headings. Remaining page destination verification pending.",
+      "references": "Official publication destinations reconciled in pass 209; comprehensive claim review pending. Routledge direct accessibility remains unconfirmed where applicable.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded specification scope covers rules, handoff and validation."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise.md": {
+    "sha256": "aa18cd27dadb78e71281277e56d8b03cb69dde16549f7c283d6c63610d95a5df",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Preserves original Signal Station action costs, resource cap, terminal rules and scoring separation.",
+      "depth": "Explores feasible continuations, time constraints, recovery and tuning.",
+      "application": "Playable model, paper traces, rule variants and playtest plan.",
+      "examples": "Eight rule configurations reproduce 10/10/10/10 and 2/6/6/6; B-C-Recharge-Exit ends 2/0/7.",
+      "verification": "Exact current model checked across 24 rule/scoring configurations; prior 1111 combined assertions retained as bounded evidence; actual browser and player evidence pending.",
+      "readability": "Source headings, introductory material, selected example tables and recent additions inspected; direct rendered review pending.",
+      "integration": "Inventoried 18 wiki occurrences; 0 section occurrences verified against exact pinned destination headings. Remaining page destination verification pending.",
+      "references": "Original instructional prototype, no external named publication identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Complete bounded exercise with rules, controlled changes and interpretation limits."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge.md": {
+    "sha256": "263a89e18c83b142f880935484366fe5c4a70291defb474b3720672f5da0c198",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes functional execution from emotional interpretation and avoids moral inference from choices.",
+      "depth": "Last Ferry, controlled information timing, accommodations and interpretation.",
+      "application": "Compare fixed boarding alternatives across execution and information conditions.",
+      "examples": "Two valid boarding pairs under stated character rule; late information cannot inform earlier decision.",
+      "verification": "No actual participant study conducted; example is hypothetical.",
+      "readability": "Source headings, introductory material, selected example tables and recent additions inspected; direct rendered review pending.",
+      "integration": "Inventoried 11 wiki occurrences; 0 section occurrences verified against exact pinned destination headings. Remaining page destination verification pending.",
+      "references": "Official publication destinations reconciled in pass 209; comprehensive claim review pending. Routledge direct accessibility remains unconfirmed where applicable.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded treatment covers decision, execution and evidence limitations."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Player Expression and Constraints.md": {
+    "sha256": "bb7418d8f5c5ea8cfab14bf86835b1a0886f670bf1031c6256f87354cfe8408f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes expression, agency, feasibility and preference without universal scoring.",
+      "depth": "Constraint design, shared objectives, incentives and consequence acknowledgement.",
+      "application": "Harbor Relay with three budgets and separately recognized effects.",
+      "examples": "Exact current model produces 5, 7 and 8 distinct departed optional-task combinations at budgets 3, 4 and 5.",
+      "verification": "Bounded model checks and prior reachable-state evidence retained; actual player preferences and browser inspection pending.",
+      "readability": "Source headings, introductory material, selected example tables and recent additions inspected; direct rendered review pending.",
+      "integration": "Inventoried 9 wiki occurrences; 0 section occurrences verified against exact pinned destination headings. Remaining page destination verification pending.",
+      "references": "Official publication destinations reconciled in pass 209; comprehensive claim review pending. Routledge direct accessibility remains unconfirmed where applicable.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded scope covers expression through constraints and consequences."
+    }
   }
 }

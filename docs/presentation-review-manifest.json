@@ -4580,6 +4580,84 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design.md",
+      "sha256": "7e71b9a17e906db5d647f3b8ec4b51ee99371a1a2aa8a58011b0a06e99eacd0f",
+      "url": "/game-design/core-mechanics-and-systems-design/core-mechanics-and-systems-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness.md",
+      "sha256": "56df6fa6f1d1257ae2c22c4a6a287b4304a708a24c97f1230bc7f9dc97f91ab1",
+      "url": "/game-design/core-mechanics-and-systems-design/game-feel-and-responsiveness/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation.md",
+      "sha256": "1c06795f72687e066e05f6a524007df3171c56c0bb687f3a1f178eeac5241e61",
+      "url": "/game-design/core-mechanics-and-systems-design/mechanic-specifications-and-system-validation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise.md",
+      "sha256": "aa18cd27dadb78e71281277e56d8b03cb69dde16549f7c283d6c63610d95a5df",
+      "url": "/game-design/core-mechanics-and-systems-design/systems-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge.md",
+      "sha256": "263a89e18c83b142f880935484366fe5c4a70291defb474b3720672f5da0c198",
+      "url": "/game-design/core-mechanics-and-systems-design/emotional-and-functional-challenge/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Player Expression and Constraints.md",
+      "sha256": "bb7418d8f5c5ea8cfab14bf86835b1a0886f670bf1031c6256f87354cfe8408f",
+      "url": "/game-design/core-mechanics-and-systems-design/player-expression-and-constraints/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
