@@ -203,3 +203,24 @@ Inventoried six remaining unassessed chapters; five reference-bearing chapters, 
 - https://gala.gre.ac.uk/id/eprint/36658/
 - https://eprints.whiterose.ac.uk/id/eprint/130555/
 - https://dl.digra.org/index.php/dl/article/view/1158
+
+## Learning Game Design reference reconciliation, pass 213
+
+Inventoried six unassessed chapters; two contain external citations and four contain original guidance or exercises. Added eight inline research attribution links and updated four existing destinations (Xbox guidelines, Adams/Dormans publisher, Ryan et al. publisher abstract, Roediger/Karpicke PubMed). 16 distinct external destinations across two chapters. Greenwich and DiGRA values-driven abstracts, Springer motivation and reflective-design abstracts, and White Rose metadata inspected; UCL, Elsevier, DiGRA disruption and Frome, Microsoft and PubMed indexed records checked. GameFlow DOI confirmed from indexed bibliographic and abstract records; direct ACM retrieval failed, explicitly marked unconfirmed. Existing AAAI and OUP URLs could not be directly retrieved, Clarity page returned no readable text; retained rather than inventing replacements. Existing Houde/Hill DOI and previously reconciled Peachpit publisher destination retained or normalized; not re-opened this pass. No full-paper or book review claimed. Refined recall evidence to distinguish immediate from delayed retention. Existing assessed Game Design Critique source unchanged; no public maturity changes. Next: six remaining formal maturity assessments.
+
+- https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/
+- https://link.springer.com/article/10.1007/s11031-006-9051-8
+- https://clarity.design/documentation/
+- https://academic.oup.com/book/26677
+- https://doi.org/10.1016/B978-044481862-1/50082-0
+- https://learn.microsoft.com/en-us/gaming/accessibility/guidelines
+- https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946698
+- https://doi.org/10.1145/1077246.1077253
+- https://gala.gre.ac.uk/id/eprint/36658/
+- https://eprints.whiterose.ac.uk/id/eprint/130555/
+- https://dl.digra.org/index.php/dl/article/view/636
+- https://discovery.ucl.ac.uk/id/eprint/10076986/
+- https://link.springer.com/chapter/10.1007/978-981-10-1891-6_1
+- https://dl.digra.org/index.php/dl/article/view/1158
+- https://dl.digra.org/index.php/dl/article/view/325
+- https://pubmed.ncbi.nlm.nih.gov/16507066/

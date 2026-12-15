@@ -20,7 +20,7 @@ These sources answer different questions. A book on usability helps you design a
 
 The [original MDA paper](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) introduces Mechanics, Dynamics and Aesthetics as a way to examine games. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|The handbook's MDA guide]] applies those terms to design reviews and fictional examples. Those exercises are ours, not experiments reported in the paper.
 
-The [2006 study by Ryan, Rigby and Przybylski](https://doi.org/10.1007/s11031-006-9051-8) investigated motivation and psychological need satisfaction in games. The [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS guide]] uses that research to raise questions about player experience. An informal checklist is not the same as a validated questionnaire, and a change in retention does not establish why people played again.
+The [2006 study by Ryan, Rigby and Przybylski](https://link.springer.com/article/10.1007/s11031-006-9051-8) investigated motivation and psychological need satisfaction in games. The [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS guide]] uses that research to raise questions about player experience. An informal checklist is not the same as a validated questionnaire, and a change in retention does not establish why people played again.
 
 [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] is an original Crafting Play model. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] adapts ideas from the [Clarity Design System](https://clarity.design/documentation/) to games. The [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation Framework]], [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|Collision Matrix]], [[Game Design/Genre Dissection/The Convention Subversion Framework\|Convention Subversion Framework]] and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|Scoping Blueprint]] are Crafting Play tools. Research can inform these models without validating their ratings or worksheets.
 
@@ -32,8 +32,8 @@ Try these starting points:
 
 - [Games User Research](https://academic.oup.com/book/26677), edited by Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke. Start with the chapter that matches your research method.
 - [What Do Prototypes Prototype?](https://doi.org/10.1016/B978-044481862-1/50082-0), Stephanie Houde and Charles Hill. Choose what the prototype must answer.
-- [Xbox Accessibility Guidelines](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), Microsoft. Look up the specific barrier you are addressing.
-- [Game Mechanics: Advanced Game Design](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273), Ernest Adams and Joris Dormans. Examine the rules that connect system behavior.
+- [Xbox Accessibility Guidelines](https://learn.microsoft.com/en-us/gaming/accessibility/guidelines), Microsoft. Look up the specific barrier you are addressing.
+- [Game Mechanics: Advanced Game Design](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946698), Ernest Adams and Joris Dormans. Examine the rules that connect system behavior.
 
 You don't need to follow every reference before trying an exercise. Pick a source because it helps you resolve a question.
 
@@ -74,13 +74,13 @@ The goal is not to prove that a framework is right. It's to make a better decisi
 
 ## Read the method before using a finding
 
-Three papers can use the word challenge while providing different kinds of evidence.
+Three publications can use the word challenge while providing different kinds of evidence. The GameFlow comparison is an expert evaluation, not a controlled player study; the workshop publication proposes discussion rather than reporting a comparative intervention.
 
 | Paper | What the researchers did | What you can take into a review |
 | --- | --- | --- |
-| Sweetser and Wyeth, *GameFlow* (2005) | Proposed criteria and compared two strategy games through expert review. | Identify areas to examine in a playable build. |
-| Cole, Cairns and Gillies, *Emotional and Functional Challenge in Core and Avant-garde Games* (2015) | Examined the language of critics' reviews. | Separate kinds of challenge in an encounter hypothesis. |
-| Mekler and colleagues, *Designing for Emotional Complexity in Games* (2016) | Proposed a workshop on mixed emotional experiences. | Ask about competing and simultaneous reactions. |
+| Sweetser and Wyeth, [*GameFlow*](https://doi.org/10.1145/1077246.1077253) (2005; publisher access not confirmed) | Proposed criteria and compared two strategy games through expert review. | Identify areas to examine in a playable build. |
+| Cole, Cairns and Gillies, [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://gala.gre.ac.uk/id/eprint/36658/) (2015) | Examined the language of critics' reviews. | Separate kinds of challenge in an encounter hypothesis. |
+| Mekler and colleagues, [*Designing for Emotional Complexity in Games*](https://eprints.whiterose.ac.uk/id/eprint/130555/) (2016) | Proposed a workshop on mixed emotional experiences. | Ask about competing and simultaneous reactions. |
 
 None of these methods measures how a change to your own prototype affects your players. Follow the [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow review]] or [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Last Ferry exercise]] to see how the ideas become original Crafting Play tests rather than claims that a study proved the example.
 
@@ -88,11 +88,11 @@ None of these methods measures how a change to your own prototype affects your p
 
 A theoretical framework can help us identify an expectation. A study comparing two designed activities can help us investigate how particular design changes affect observed learning-related behavior. Neither guarantees that a player learned the rule in your game.
 
-Howell, Stevens and Eyles (2014) propose a model of disruption and knowledge construction. Gauthier and Jenkinson (2018) analyze recordings from a randomized comparison of a serious game and simulation. Khaled (2018) proposes a design approach for reflective experiences. These are three different kinds of research contributions. For examples of using them in design practice, see [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] and [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]].
+Howell, Stevens and Eyles ([2014](https://dl.digra.org/index.php/dl/article/view/636)) propose a model of disruption and knowledge construction. Gauthier and Jenkinson ([2018](https://discovery.ucl.ac.uk/id/eprint/10076986/)) analyze recordings from a randomized comparison of a serious game and simulation. Khaled ([2018](https://link.springer.com/chapter/10.1007/978-981-10-1891-6_1); publisher abstract, full chapter requires access) proposes a design approach for reflective experiences. These are three different kinds of research contributions. For examples of using them in design practice, see [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] and [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]].
 
 ## Distinguish a design proposal from evidence of player agency
 
-Jerrett, Howell and Dansey (2020) consolidate design principles for values-driven games. Frome (2007) proposes a descriptive model of emotional responses. These are useful ways to frame questions about what a choice expresses and how players interpret its result. Neither establishes that your own alternative produces a particular value judgment. See [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for original exercises that turn those questions into tests.
+Jerrett, Howell and Dansey ([2020](https://dl.digra.org/index.php/dl/article/view/1158)) consolidate design principles for values-driven games. Frome ([2007](https://dl.digra.org/index.php/dl/article/view/325)) proposes a descriptive model of emotional responses. These are useful ways to frame questions about what a choice expresses and how players interpret its result. Neither establishes that your own alternative produces a particular value judgment. See [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for original exercises that turn those questions into tests.
 
 ## Keep a trace from the source to the proposed feature
 

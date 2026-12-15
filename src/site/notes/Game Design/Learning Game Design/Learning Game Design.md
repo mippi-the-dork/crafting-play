@@ -61,7 +61,7 @@ If you need background material, use the links on the exercise page. You don't n
 
 Before opening a chapter, write down what you want to be able to do differently. After reading it, put the material aside and explain the idea with an example of your own. If you can't, return to the part you're unsure about and try again.
 
-Henry L. Roediger III and Jeffrey D. Karpicke's study [*Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention*](https://doi.org/10.1111/j.1467-9280.2006.01693.x) (2006) found that recalling studied material could improve later retention compared with additional study. That's useful background for learning definitions and rules, but remembering a definition isn't the same as knowing how to design with it. Apply what you remember to a playable example.
+Henry L. Roediger III and Jeffrey D. Karpicke's study [*Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention*](https://pubmed.ncbi.nlm.nih.gov/16507066/) (2006) found that testing recall of studied prose improved retention on delayed tests compared with repeated study; repeated study performed better on the immediate five-minute test. That's useful background for learning definitions and rules, but remembering a definition isn't the same as knowing how to design with it. Apply what you remember to a playable example.
 
 > [!TIP] A finished chapter isn't a finished skill
 > Try explaining a mechanic to another person, predicting its behavior at a boundary and testing a change. Those are different abilities, and all are worth practicing.
