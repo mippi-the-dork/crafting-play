@@ -214,3 +214,23 @@ Define what changes one player can make to another's space, resources or progres
 **Ark: Survival Evolved (2017 full release)**: Taming, building, resources and server settings create different relationships between cooperation and conflict.
 
 [[Game Design/World Design and Environmental Systems/Open Linear and Hub-Based Worlds\|World structures]], [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|exploration loops]] and [[Game Design/World Design and Environmental Systems/World Density and Content Distribution\|world density]] expand the world-design questions raised by this genre.
+
+
+## Test a self-directed goal against persistent world rules
+
+A fictional open world lets players transport supplies, build small bridges and open shortcuts. One player wants to establish a reliable route to a remote workshop rather than immediately follow the main quest.
+
+| World event | Expected systemic consequence |
+|---|---|
+| Player builds a bridge | Crossing becomes possible for permitted actors |
+| Player removes the bridge | Crossing is no longer supported |
+| Player travels away and returns | The authored persistence policy determines whether the bridge remains |
+| A quest begins near the crossing | Quest logic respects the actual crossing state or provides a documented alternative |
+
+The player's self-directed goal depends on the interaction of construction, navigation and persistence. A bridge that works only during its tutorial is an authored interaction, not necessarily a reusable world rule.
+
+Prototype a small area with two destinations, one crossing and a route alternative. Test construction, removal, leaving the area, returning and beginning a quest in each relevant world state. Check that actors cannot use a removed bridge and that mandatory progression does not require a bridge the player was permitted to destroy without a recovery option.
+
+Observe whether players formulate goals using the shared rules rather than waiting for a quest marker. A larger map or more buildable objects cannot compensate for rules that do not carry meaningful consequences between situations.
+
+Use [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence|systemic design]] to define shared interactions and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths and optional exploration]] to protect required progression without eliminating player freedom.

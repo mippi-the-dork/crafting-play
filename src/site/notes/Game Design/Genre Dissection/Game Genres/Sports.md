@@ -204,3 +204,21 @@ Design motion tracking, calibration and safe space requirements as core interact
 **Yourself! Fitness (2004)**: A guided exercise application with scheduled activities. Study communication and flexibility rather than assuming health outcomes.
 
 **Ring Fit Adventure (2019)**: Movement-based inputs combine with RPG encounters, exploration and adjustable activity demands.
+
+
+## Define what the player controls when possession changes
+
+A fictional team sports prototype lets the player directly control one athlete. Other teammates move using AI. When possession changes, the player can either remain with their current athlete or request a switch.
+
+| Situation | Proposed responsibility |
+|---|---|
+| Player-controlled athlete has possession | Player chooses the action and direction |
+| Teammate receives possession | AI maintains a legal, useful receiving action until control changes |
+| Opponent intercepts | Player can pursue, mark a threat or switch athletes |
+| Switch requested during an action | Control transfers according to a documented transition rule |
+
+Compare automatic switching to explicit switching with the same team behavior and rules. Automatic switching may reduce input burden, but it can also change the meaning of a held movement direction at the wrong moment. Explicit switching preserves a decision but may require additional attention during a fast exchange.
+
+Record which athlete the player believes they control, what they intend to do and what the system executes. Test a pass, interception, unsuccessful switch request and recovery after a stoppage. A low scoring rate alone cannot distinguish poor tactical judgment from unexpected control ownership.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach|intuitive controls]] to specify transitions and [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|AI decision architecture]] to define teammate responsibilities. The sport's rules establish the exchange; the input design establishes which part of it belongs to the player.

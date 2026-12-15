@@ -206,3 +206,22 @@ Test an early threat, a delayed threat and a threat whose timing is explicitly u
 A purchase that dominates all three situations may leave little strategic judgment. But an option can legitimately be a beginner-friendly default if the wider game supports more expressive alternatives.
 
 Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|trade-offs]] and [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|economy modeling]] to separate numerical affordability from the value of the choice.
+
+
+## Determine when an investment pays back its opportunity cost
+
+A fictional turn-based settlement game begins with eight supplies. The player can spend six on a workshop that adds two supplies at the end of every subsequent round. Alternatively, they can retain the six supplies for immediate needs. Assume the workshop is completed before the first income event, ordinary income is identical between plans, and there are no maintenance costs.
+
+| Completed income events | Extra supplies generated | Net advantage relative to saving |
+|---|---:|---:|
+| 0 | 0 | -6 |
+| 1 | 2 | -4 |
+| 2 | 4 | -2 |
+| 3 | 6 | 0 |
+| 4 | 8 | +2 |
+
+The investment recovers its initial cost after three income events. It does not become strictly more profitable until the fourth. If the settlement must purchase a four-supply defense before the first income event, the workshop leaves only two supplies and prevents that purchase.
+
+Compare an early threat with a later threat while retaining the same income rules. If the workshop is always the better choice despite the initial restriction, reconsider the significance of immediate spending. If players never survive long enough to benefit, reconsider the investment's role rather than merely advertising its eventual return.
+
+Use [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|economy modeling]] to extend the calculation with upkeep and uncertain production and [[Game Design/Genre Dissection/The Hybridization Collision Matrix|the collision matrix]] to investigate how other reward loops affect the decision.

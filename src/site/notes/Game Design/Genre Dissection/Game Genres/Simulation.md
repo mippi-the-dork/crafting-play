@@ -178,3 +178,22 @@ Define a small set of verbs that work on several object types. If electricity ca
 **Prey (2017)**: Tools, abilities, physical objects and environmental access can turn the same obstacle into different problems.
 
 [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles\|Environmental cycles]] and [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules\|NPC schedules]] give examples of choosing the right detail for a simulation.
+
+
+## Compare simulation fidelity against a decision boundary
+
+A fictional irrigation simulation models a reservoir and two fields. The reservoir starts with ten water units, receives three per day and can supply either two or four units per field. Assume no evaporation, leakage or capacity limit in the first prototype, and apply daily inflow before withdrawals.
+
+| Daily allocation | Total withdrawal | Net reservoir change per day |
+|---|---:|---:|
+| Low to both fields | 4 | -1 |
+| High to one, low to the other | 6 | -3 |
+| High to both fields | 8 | -5 |
+
+After two days of high allocation to both fields, the reservoir is empty. A third identical allocation is infeasible with only three units of new inflow. Define what happens when demand exceeds available water; do not let a negative reservoir silently authorize consumption.
+
+A more detailed version might add evaporation or soil retention. Include the additional variable if it changes decisions the player needs to make, such as choosing irrigation times, investing in storage or selecting a crop. If it changes only background numbers without affecting meaningful decisions, a simpler model may be more useful.
+
+Compare the two models at a scarcity boundary and check conservation at every transition. Ask whether players can explain the change in available options, not whether they believe the simulation looks more realistic.
+
+Use [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|economy modeling]] and [[Game Design/Frameworks & Models/SSM Framework/SSM Framework|the SSM Framework]] to separate the underlying simulation from the information available to players.

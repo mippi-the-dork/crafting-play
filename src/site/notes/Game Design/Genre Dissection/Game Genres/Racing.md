@@ -227,3 +227,21 @@ Decide whether movement remains constrained to a track or allows flight through 
 **Redout (2016)**: Antigravity motion and track geometry create handling and visual anticipation challenges.
 
 [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration, braking and momentum]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]] are useful when studying vehicle control and advance visibility.
+
+
+## Evaluate a corner through its exit, not just its apex
+
+A fictional test track has a tight corner followed by a straight. Two driving approaches trade time in the corner against speed on exit. Assume the following measured times are hypothetical prototype data, with identical start and end markers.
+
+| Approach | Corner segment | Following straight | Combined time |
+|---|---:|---:|---:|
+| Late braking | 3.0 s | 6.2 s | 9.2 s |
+| Earlier braking | 3.5 s | 5.3 s | 8.8 s |
+
+The first approach is faster through the corner by half a second, but the second gains nine tenths on the straight. Across the combined segment, the second is faster by four tenths. A timing gate placed immediately after the apex could encourage an approach that loses time over the complete sequence.
+
+Use equivalent vehicles, starting speeds, track conditions and assist settings when comparing approaches. Record speed at the exit and the driver's explanation of their intended line. Check repeated attempts rather than interpreting a single mistake as evidence that a handling model is poor.
+
+If the following segment is another tight corner instead of a straight, repeat the comparison. The preferred approach can change with the geometry ahead. This is why a track needs decisions that relate to neighboring segments rather than a collection of isolated obstacles.
+
+Use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum|acceleration and momentum]] to investigate handling and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework|player fantasy]] to decide how much driving precision the experience should demand.

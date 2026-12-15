@@ -199,3 +199,20 @@ Test encounter order and card pools together. A counter to poison that arrives b
 **Wildfrost (2023)**: Countdown-based actions and board position create timing considerations alongside card selection and upgrades.
 
 [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro progression]] and [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|social NPCs]] address connections between quests, world access and character relationships.
+
+
+## Test whether specialization survives character progression
+
+A fictional RPG offers a guardian build and a scout build. Both can complete an expedition. The guardian can absorb a hazardous passage by spending one shield charge. The scout can take an alternate route by spending one mobility charge.
+
+| Progression state | Guardian opportunity | Scout opportunity |
+|---|---|---|
+| Early | Protect the group through a dangerous passage | Find and traverse an alternate route |
+| Middle | Protect against a new combination of threats | Choose between several reachable routes |
+| Late | Decide when protection is worth a limited charge | Decide when mobility is worth a limited charge |
+
+Now suppose a universal upgrade grants unlimited protection against every passage hazard. It may improve both builds numerically while making the guardian's defining decision irrelevant. The issue is not necessarily unequal damage output; the progression reward has removed a reason to specialize.
+
+Prototype one early and one late encounter using the same build identities. Record which actions remain useful, which decisions disappear and whether the player has a reason to change their approach. Equal completion rates do not establish distinct play styles if both builds use the same dominant action.
+
+Use [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization|character builds and specialization]] to document the intended capabilities and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework|player fantasy]] to determine which decisions should survive progression.
