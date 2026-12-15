@@ -111,3 +111,24 @@ A live overlay alone can make the rejection look incorrect. A short event record
 This distinction applies to collision, AI decisions, resource transactions and animation notifications. Avoid recording every internal value indiscriminately; choose the values needed to explain the feature's contract. Engineering owns the instrumentation and retention cost. Design owns which outcomes must be understandable.
 
 See [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging behavior]].
+
+## Indicate when the evidence is incomplete
+
+A combat overlay shows that an attack was rejected because the target was outside range. The target's position is available, but the tool did not capture the attack origin at the moment of evaluation. Drawing a line from the attacker's current position could make the explanation appear more certain than the recorded evidence supports.
+
+Distinguish the values that were observed from those that are reconstructed.
+
+| Evidence | Presentation |
+|---|---|
+| Captured evaluation position | Recorded value |
+| Position inferred from nearby samples | Estimated value |
+| Missing origin or target identity | Unknown |
+| Current actor position | Live state, not historical evidence |
+
+When the origin is missing, the tool can still show the recorded rejection reason. It cannot independently establish the distance calculation from that record. A reconstructed origin may be useful for investigation, provided the reconstruction is identified.
+
+Consider a bounded debug recording that drops older events when it fills. Indicate the recording window and missing event count if available. A missing event is not proof that an action did not occur.
+
+Create a fixture with a moving attacker and deliberately omit its evaluation position from the recording. Verify that the overlay does not present the current position as the original evidence.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics|event identity and observation windows]] when deciding what the debug record needs to retain.

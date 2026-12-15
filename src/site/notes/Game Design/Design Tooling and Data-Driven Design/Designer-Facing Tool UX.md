@@ -93,3 +93,24 @@ Suppose the supported maximum is 8.5 m/s. Multiplying the third speed by 1.1 exc
 Show the selected count, proposed changes and any failures. Keep the original values available for undo. If the selection includes inherited values, clarify whether the operation changes their base or creates local overrides.
 
 Test mixed selection, a single item, an invalid result and an undo that restores both the numbers and their inheritance state. Keyboard and mouse workflows should produce the same committed operation. See [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges|tuning ranges]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules|validation rules]].
+
+## Preserve context when the author is interrupted
+
+A level designer selects six encounter spawners, previews a batch edit and receives a message about an unrelated bug. They inspect another actor and return to the tool. The original selection may have changed while the proposed edit remains open.
+
+The tool needs a clear contract for whether a pending operation targets a captured selection or the current selection. Applying the preview to a different selection without indicating the change is particularly dangerous.
+
+| State | Useful information |
+|---|---|
+| Preview created | Target IDs, operation and proposed values |
+| Selection changed | Whether the original targets remain captured |
+| Target deleted or changed | Which part of the preview is no longer valid |
+| Apply requested | Exact targets and current validation result |
+
+An author should be able to abandon the preview without altering content. If the tool supports retaining a captured selection, show how many targets remain valid. Revalidate before applying if the underlying content can change.
+
+Test this workflow with a keyboard user and a mouse user. Change selection, undo an unrelated operation, delete a target and close the editor with an unapplied preview. Establish which state is restored on reopening.
+
+Do not confuse a persistent preference, such as the chosen display unit, with an uncommitted edit to gameplay data. Their recovery requirements differ.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|revision-aware workflows]] for related conflict handling.

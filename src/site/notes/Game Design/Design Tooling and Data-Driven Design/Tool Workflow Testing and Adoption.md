@@ -87,3 +87,22 @@ Compare the previous ten-correct-output workflow (240 minutes) with the new auth
 
 Use comparable tasks, representative content and equivalent quality criteria. Record one-time implementation costs separately from recurring workflow costs. The fixture is an accounting model, not a prediction of actual staff productivity.
 
+## Decide whether a tool should be maintained, replaced or retired
+
+A custom encounter editor saved time during production of the first region. Later, the standard editor gains equivalent bulk editing and validation features. Maintaining both workflows now costs time and creates uncertainty over which one is authoritative.
+
+Evaluate the remaining useful lifetime of the custom editor, rather than treating its original development cost as a reason to retain it.
+
+Suppose retaining the custom editor costs four staff hours of support per month. Moving to the standard editor requires 12 staff hours of migration and training, followed by one staff hour of support per month. Assuming equivalent authoring outcomes and no other costs, the transition breaks even after four months.
+
+| Months remaining | Retain | Replace |
+|---:|---:|---:|
+| 2 | 8 h | 14 h |
+| 4 | 16 h | 16 h |
+| 8 | 32 h | 20 h |
+
+The estimate does not include differences in iteration speed, migration risk or missing functionality. Test those before deciding.
+
+Retirement also needs an owner. Existing content must remain usable, documentation needs updating, and authors need to know where to report problems. If the custom tool provides a unique operation that remains valuable, moving that operation into a smaller supported extension may be preferable to keeping the entire editor.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals|tool investment]] for the initial investment decision. Review the decision again when the production context changes.

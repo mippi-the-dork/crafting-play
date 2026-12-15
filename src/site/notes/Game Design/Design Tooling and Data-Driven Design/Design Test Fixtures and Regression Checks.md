@@ -118,3 +118,26 @@ A fixture can check a relationship across many cases without requiring the desig
 > If a generated case exposes a bug, record the exact input and starting state. Add it to the permanent regression suite so future changes don't depend on rediscovering it.
 
 See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]] for the distinction between all-or-nothing and partial transfers.
+
+## Record the conditions that make a failing test reproducible
+
+A generated encounter fixture fails once in 50 runs. Repeating the test with the same named encounter does not reproduce the failure because the generator selected a different enemy composition.
+
+Capture enough information to recreate the relevant conditions. A seed may be useful, but it does not by itself guarantee identical results after a generator change or when other systems consume random values in a different order.
+
+| Condition | Example |
+|---|---|
+| Fixture revision | encounter_test_v3 |
+| Generator revision | composition_rules_v2 |
+| Input and seed | budget 12, seed 42 |
+| Resolved content | IDs and counts of selected enemies |
+| Execution conditions | Starting state and relevant update ordering |
+| Failure | Expected maximum 12, actual cost 13 |
+
+Keep a fixed resolved fixture for the failing composition as well as the generated test. The resolved fixture isolates the downstream behavior, while the generated test can exercise the selection rules that produced it.
+
+If a failure depends on timing, concurrency or another uncontrolled condition, record that limitation. A reproducible logical model and a nondeterministic runtime defect require different investigation methods.
+
+A retry that passes should not erase the original failing evidence. Report the instability separately, then determine whether the fixture, the implementation or the execution environment is responsible.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|diagnostic recording]] for evidence that can help isolate the failure.

@@ -168,3 +168,23 @@ xychart-beta
 The first line is linear and the second is logarithmic. The underlying authored value is still a duration in seconds. Give the designer a numeric field for precise entry. If zero has a special meaning such as disabling an effect, provide a separate explicit choice; a logarithmic mapping cannot include zero.
 
 Choose the mapping based on actual tuning tasks. A narrow interval with meaningful equal increments may work better with a linear control. Test the control with the people who tune the feature. See [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX|editor UX]].
+
+## Expose dependencies between controls
+
+Two individually reasonable parameters can create an unreasonable combination. Consider an enemy that fires a burst of three shots with a 0.2-second interval between consecutive shots. Its burst starts at time zero, with subsequent shots at 0.2 and 0.4 seconds.
+
+Suppose the designer specifies a cooldown of 0.3 seconds between burst starts. The next burst would begin before the previous one finishes. Whether that is allowed depends on the weapon's behavior contract.
+
+| Burst start interval | Result if overlap is prohibited |
+|---:|---|
+| 0.3 s | Invalid |
+| 0.4 s | Boundary: requires defined same-time ordering |
+| 0.6 s | 0.2 s between last shot and next start |
+
+A different contract might measure cooldown from the final shot instead. In that case a 0.3-second cooldown produces a 0.7-second interval between burst starts. Label the control according to its meaning, not merely its unit.
+
+Show the derived burst duration next to the editable fields. If the number of shots is one, the duration between first and last shot is zero. If the count can be zero, define whether this disables firing or is an invalid definition.
+
+Try changing the shot count while keeping the shot interval constant. Identify which configurations become invalid and whether a designer can predict that before testing in a level.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules|validation rules]] to enforce the selected contract rather than silently adjusting another parameter.

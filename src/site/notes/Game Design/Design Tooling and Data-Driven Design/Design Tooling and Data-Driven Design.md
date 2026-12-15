@@ -88,3 +88,21 @@ For example, a placed enemy might have an override that survives changes to its 
 Work through [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models|the balance model]], [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions|the definition contract]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|runtime inspection]] as one workflow. Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise|Workshop Ledger]] to test the authoring side before connecting a more complicated feature.
 
 A good tooling investment shortens this complete loop, not just the time needed to type a value. If a faster importer makes it harder to identify the value actually used by a character, the designer may spend more time testing and repairing content than before.
+
+## Decide who owns each part of the authoring loop
+
+A designer needs to change the behavior of a patrol without requesting a code change for every experiment. That does not mean the designer should own the serialization format, deployment system or editor infrastructure. Independence comes from a dependable boundary between responsibilities.
+
+| Responsibility | Typical owner |
+|---|---|
+| Intended patrol behavior and meaningful tuning controls | Design |
+| Runtime implementation and data contract enforcement | Engineering |
+| Reusable editor interactions and authoring infrastructure | Tools engineering or technical design |
+| Reproduction and regression coverage | Design, engineering and QA |
+| Shared workflow priorities and maintenance capacity | Discipline leads and production |
+
+These are responsibilities rather than required job titles. On a small team, one person may own several. Establish who can change the contract, who can approve content and who responds when the workflow breaks.
+
+For a practical study, author a patrol with two variants, change the base definition, inspect the effective values in the level, and deliberately introduce an invalid reference. Record where each problem is detected and who can resolve it. If the designer cannot distinguish an invalid definition from a runtime bug, the workflow still needs improvement.
+
+Use the [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption|workflow adoption chapter]] to evaluate the entire task, including recovery. The success condition is more dependable iteration on the game, not more features in the editor.

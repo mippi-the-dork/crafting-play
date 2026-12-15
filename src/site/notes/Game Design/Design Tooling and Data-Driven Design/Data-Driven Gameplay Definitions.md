@@ -100,3 +100,24 @@ flowchart TD
 Test the two child definitions before and after changing the base. Save, export and reimport them. Check both the resolved value and whether the override exists. A test that compares only the resolved cost at one moment cannot distinguish a copied value from a live inheritance relationship.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX|designer-facing editing]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].
+
+## Decide when an instance receives a definition change
+
+A shared definition specifies a shield's maximum durability. An instance has already taken damage. Changing the definition from 100 to 80 does not establish what should happen to that existing instance. The implementation needs an explicit update policy.
+
+Suppose the shield currently has 60 durability out of 100.
+
+| Policy | Result after change |
+|---|---|
+| Apply to new instances only | Existing shield remains 60/100 |
+| Preserve current amount, capped at new maximum | 60/80 |
+| Preserve current proportion | 48/80 |
+| Preserve amount of damage taken | 40/80 |
+
+Each result can be appropriate. Preserving damage taken might support a repair system where damage has a persistent meaning. Preserving proportion might be appropriate for a temporary capacity modifier. Neither is a universal rule for applying new authored data.
+
+Decide when the change is observed: immediately, at a safe transition, on next spawn or after loading a new session. Consider zero capacity separately if calculating proportions, and define what happens when a capacity reduction would destroy an object.
+
+Test an untouched instance, a damaged instance and a newly created instance against the same new definition. Repeat after saving and loading if the feature supports persistence. The editor should make it clear which values belong to the definition and which belong to the running instance.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|runtime inspection]] to expose the resolved definition and the instance's actual state.

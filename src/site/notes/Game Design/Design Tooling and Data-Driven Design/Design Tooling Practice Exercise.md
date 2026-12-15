@@ -147,3 +147,32 @@ Each case below starts from the original revision 1.
 > Delete lamp while replacing coil's prerequisite with an empty value. The final table is valid even though deleting lamp on its own would be rejected. Both operations must be committed together.
 
 This extension deliberately validates the final candidate instead of requiring every intermediate operation to produce a valid table. A real importer needs additional rules for permissions, storage and external references. See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|import contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression checks]].
+
+## Variant: recover from an ambiguous publication result
+
+Extend Workshop Ledger with a publication acknowledgement that can be lost. The purpose is to distinguish an unsuccessful operation from an unsuccessful notification of its result.
+
+Start with an accepted table at revision 4. Submit a valid candidate based on revision 4 using request identity import_01. For this exercise, a successful publication advances the accepted revision to 5 and records the request identity with its result.
+
+| Scenario | Expected outcome |
+|---|---|
+| Simulated failure before publication | Revision 4 remains accepted |
+| Successful publication | Revision 5 becomes accepted |
+| Publication succeeds but response is lost | Revision 5 remains accepted |
+| Retry import_01 with the same candidate | Return its original result; do not publish again |
+| Reuse import_01 with a different candidate | Reject identity conflict |
+| New request based on revision 4 | Reject stale revision |
+
+Keep the accepted table and recorded request results together in the simulated commit. Otherwise, a failure between those two writes can undermine the retry policy.
+
+### Verify the recovery contract
+
+- [ ] No simulated pre-publication failure changes the accepted table or revision.
+- [ ] A lost acknowledgement does not reverse successful publication.
+- [ ] Repeating the same successful request does not advance the revision again.
+- [ ] A reused request identity with different content is rejected.
+- [ ] A new request with an outdated base revision cannot overwrite newer work.
+
+This is a deliberately bounded exercise, not a production transaction implementation. Real storage and concurrent requests require engineering verification of the atomicity and identity guarantees.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|import recovery]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]].

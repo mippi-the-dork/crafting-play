@@ -114,3 +114,26 @@ Use these small formula-based CSV worksheets as starting points for your own des
 | [Puzzle recovery margin](/downloads/puzzle-recovery.csv) | Six actions remain, zero recovery margin |
 
 The original four downloadable XLSX workbooks and the existing Google Sheets exercises remain available through their current chapters. Validate any model against your own gameplay rules before using it to make production decisions.
+
+## Test how much a recommendation depends on its assumptions
+
+A balance model recommends an upgrade priced at 120 resources because the assumed reward per run is 30. With no starting resources, no other purchases and no reward variance, the player can afford it after four successful runs.
+
+Change the assumption rather than the recommendation first.
+
+| Reward per run | Successful runs needed |
+|---:|---:|
+| 20 | 6 |
+| 25 | 5 |
+| 30 | 4 |
+| 40 | 3 |
+
+The number of runs is rounded upward. A model that recommends a price of 120 only under the assumption of 30 resources per run has not established a robust progression target.
+
+Now introduce a mandatory cost of 10 resources per successful run, paid from that run's reward before saving for the upgrade. At a reward of 30, the net gain is 20 and the upgrade takes six runs. If net gain is zero or negative, there is no finite number of runs that reaches the target from zero under these assumptions.
+
+Keep the original assumptions visible alongside the alternate cases. Record which values are authored rules, which are hypothetical scenarios and which come from measured gameplay. Do not change an assumed reward rate and a measured reward rate interchangeably.
+
+This is a sensitivity check, not a forecast of how many sessions players will actually need. Failed runs, starting inventory and optional spending would change the model.
+
+See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] before substituting observed values for assumptions.

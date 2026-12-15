@@ -96,3 +96,21 @@ Define what the duplicate operation does to outgoing references. A copied reward
 Test duplication of a single record and a connected group. Compare the new IDs, internal references, external references and the original records. Reopen a saved claim associated with the original reward and verify that it still resolves there. The correct behavior depends on whether the new content represents a new entitlement.
 
 See [[Game Design/Technical Game Design/Game State Across Saves and Sessions|persistent gameplay state]] and [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|versioned imports]].
+
+## Retain enough information to diagnose a migrated reference
+
+A migration that runs without an error is not necessarily a correct migration. Suppose an old save contains the reward ID reward_07. The new data library replaces it with reward_12. A migration record needs to describe why that replacement is valid, not merely that both records have a similar name.
+
+| Old value | Migration policy |
+|---|---|
+| reward_07 | Map to reward_12 if the entitlement is unchanged |
+| reward_08 | Retain as a retired entitlement if already claimed |
+| Unknown ID | Report unresolved identity; do not invent a replacement |
+
+Keep the original identifier in diagnostic evidence where appropriate. If the migration fails, the team needs to distinguish a missing mapping from a corrupted source record or an unsupported source version.
+
+Test direct migration from each supported source version, or explicitly require a sequence of supported intermediate versions. Applying the migration again must not award a previously claimed reward a second time. Rejecting an already migrated document can also be a valid policy if that behavior is explicit and leaves the document intact.
+
+Before removing a compatibility mapping, establish which saved data, authored dependencies and supported versions still need it. A successful scan of current assets does not establish that old player saves are safe.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|versioned data workflows]] for the publication and recovery side of the migration.

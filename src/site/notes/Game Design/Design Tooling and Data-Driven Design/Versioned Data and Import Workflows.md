@@ -96,3 +96,22 @@ flowchart TD
 ```
 
 Validate the final combined table, not just the changed rows. A patch that deletes lamp can invalidate an unchanged coil. Test unknown IDs, explicit deletion, an empty patch and an empty replacement separately. See [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise|the Workshop Ledger exercise]] for a controlled extension.
+
+## Recover from a failure after validation succeeds
+
+An importer validates 60 equipment definitions and begins writing them. The operation fails after writing 25. A green validation result is not evidence that the complete new revision was published.
+
+For an atomic import, define the accepted state as either the original complete revision or the complete validated replacement. Intermediate writes must not become an accepted revision. The implementation may use a database transaction, a staged artifact with an atomic publication operation, or another mechanism appropriate to the storage system.
+
+| Failure point | Expected accepted state |
+|---|---|
+| Before validation | Previous revision |
+| During staging | Previous revision |
+| Publication fails before commit | Previous revision |
+| Publication succeeds, acknowledgement is lost | New revision; verify before retrying |
+
+The last case matters because the author may see an error even though publication succeeded. Retrying blindly can repeat side effects or overwrite newer work. Associate the operation with a unique request identity and expose the accepted revision so the author can determine what happened.
+
+Ask engineering to exercise failures at the actual persistence boundary, not just simulate an invalid spreadsheet. Design should specify the intended authoring outcome: no partially accepted table, an understandable error and a clear recovery route.
+
+Extend the [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise|Workshop Ledger exercise]] with a simulated publication failure before connecting it to production storage.
