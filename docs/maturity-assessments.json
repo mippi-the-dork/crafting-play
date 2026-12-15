@@ -10370,5 +10370,179 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Bounded scope covers expression through constraints and consequences."
     }
+  },
+  "Game Design/Learning Game Design/Learning Game Design.md": {
+    "sha256": "06d12fc3c94a20155c280cffe842a6f74a57e1b4391eee6ed7ebca0ed2c1d0d0",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes recall, prediction, application and transfer; retention study scoped to studied prose.",
+      "depth": "Multiple learning routes, examples, practice selection and evidence records.",
+      "application": "Skill-gap selection, Signal Station, Relay Workshop and linked practice records.",
+      "examples": "Original examples connect resource predictions to observation without equating feasibility and preference.",
+      "verification": "No representative learner study or complete study-path execution.",
+      "readability": "Source headings, prior inspected sections and recent additions reviewed; direct rendered review pending.",
+      "integration": "Inventoried 38 wiki occurrences; verified 5 of 8 section occurrences against exact headings in the six pinned sources. Remaining destinations pending.",
+      "references": "Pass 213 recorded 16 external destinations across two chapters; comprehensive claim and accessibility review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Open-ended study path explicitly remains in development."
+    }
+  },
+  "Game Design/Learning Game Design/Game Design in Practice.md": {
+    "sha256": "347850be57056623365e8f0af7b6c1c25311a9a90e492618c5c475e3fd43d1f5",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes design ownership, observation, hypotheses and implementation decisions.",
+      "depth": "Production responsibilities, portfolio evidence, cross-discipline communication and preserved contracts.",
+      "application": "Copy-ready change handoff and fictional door diagnosis.",
+      "examples": "Repeated input does not establish that opening duration causes the issue.",
+      "verification": "No representative handoff or author usability study.",
+      "readability": "Source headings, prior inspected sections and recent additions reviewed; direct rendered review pending.",
+      "integration": "Inventoried 18 wiki occurrences; verified 2 of 4 section occurrences against exact headings in the six pinned sources. Remaining destinations pending.",
+      "references": "No directly attributed external publication identified in source; original exercises and internal framework links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded introductory professional practice scope covered."
+    }
+  },
+  "Game Design/Learning Game Design/Beginner Study Path.md": {
+    "sha256": "6717b2b207c2b9d2409e9f74ccfc8bebab5a4f530f847554bdb6e3b34f51c021",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes rule knowledge, implementation, observed experience and transfer.",
+      "depth": "Six staged assignments, readiness questions, feedback and transfer practice.",
+      "application": "Copy-ready practice record and alternative-context tasks.",
+      "examples": "Jump-to-steering transfer illustrates limits of an analogy.",
+      "verification": "No representative learner completion or transfer evidence.",
+      "readability": "Source headings, prior inspected sections and recent additions reviewed; direct rendered review pending.",
+      "integration": "Inventoried 47 wiki occurrences; verified 1 of 1 section occurrences against exact headings in the six pinned sources. Remaining destinations pending.",
+      "references": "No directly attributed external publication identified in source; original exercises and internal framework links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Suggested beginner sequence and progression guidance complete within stated scope."
+    }
+  },
+  "Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise.md": {
+    "sha256": "3e8173e8807b44dc1ddc61d2bc06a5cd3b9c909f4ab327bd364a1e6ff16dfe52",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates graph rules, interaction state, presentation and production change contract.",
+      "depth": "Route variants, resource commitment, cancellation, cross-discipline integration and timing thresholds.",
+      "application": "Three embedded labs and production acceptance exercises.",
+      "examples": "Four route lengths 6/4/7/4 and original/proposed restoration threshold examples rechecked.",
+      "verification": "308 selected assertions across current route and comparison models passed; prior 36121 comparison assertions retained; existing restoration model and full integrated build not rerun.",
+      "readability": "Source headings, prior inspected sections and recent additions reviewed; direct rendered review pending.",
+      "integration": "Inventoried 23 wiki occurrences; verified 0 of 7 section occurrences against exact headings in the six pinned sources. Remaining destinations pending.",
+      "references": "No directly attributed external publication identified in source; original exercises and internal framework links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded original exercise and distinct production variants covered."
+    }
+  },
+  "Game Design/Learning Game Design/Reading Game Design Research.md": {
+    "sha256": "56bcef325db07febc8b14dda5409384f3c4bbeb51489511488f6a86af8aae125",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates source type, reported result, interpretation, proposed change and unmeasured outcomes. Full source-claim review pending.",
+      "depth": "Method comparison, research applicability, citation access and falsifiable follow-up.",
+      "application": "Copy-ready evidence record and fictional recognition-study example.",
+      "examples": "Distinguishes expert review, review analysis, workshop and controlled comparisons.",
+      "verification": "Full primary-source claim verification and representative learner exercise pending.",
+      "readability": "Source headings, prior inspected sections and recent additions reviewed; direct rendered review pending.",
+      "integration": "Inventoried 22 wiki occurrences; verified 0 of 0 section occurrences against exact headings in the six pinned sources. Remaining destinations pending.",
+      "references": "Pass 213 recorded 16 external destinations across two chapters; comprehensive claim and accessibility review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded research-literacy scope includes method, applicability and provenance."
+    }
+  },
+  "Game Design/Learning Game Design/Interactive Design Tools.md": {
+    "sha256": "df8bfbb500d42a1d420aeb6975b19b719bdb4f578e757efecb76614878278b1f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes modeled outcomes from empirical player evidence.",
+      "depth": "Categorized directory, guided practice pairs, comparisons and transfer records.",
+      "application": "Guided tool routes and change-contract practice.",
+      "examples": "Three practice routes explicitly connect distinct skills and model limitations.",
+      "verification": "Registry count of 80 confirmed; full directory-to-registry coverage and all browser interactions not verified.",
+      "readability": "Source headings, prior inspected sections and recent additions reviewed; direct rendered review pending.",
+      "integration": "Inventoried 86 wiki occurrences; verified 4 of 36 section occurrences against exact headings in the six pinned sources. Remaining destinations pending.",
+      "references": "No directly attributed external publication identified in source; original exercises and internal framework links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Directory completeness pending until registry-to-directory coverage is reconciled."
+    }
   }
 }

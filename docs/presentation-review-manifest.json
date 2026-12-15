@@ -4658,6 +4658,84 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Learning Game Design/Learning Game Design.md",
+      "sha256": "06d12fc3c94a20155c280cffe842a6f74a57e1b4391eee6ed7ebca0ed2c1d0d0",
+      "url": "/game-design/learning-game-design/learning-game-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Learning Game Design/Game Design in Practice.md",
+      "sha256": "347850be57056623365e8f0af7b6c1c25311a9a90e492618c5c475e3fd43d1f5",
+      "url": "/game-design/learning-game-design/game-design-in-practice/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Learning Game Design/Beginner Study Path.md",
+      "sha256": "6717b2b207c2b9d2409e9f74ccfc8bebab5a4f530f847554bdb6e3b34f51c021",
+      "url": "/game-design/learning-game-design/beginner-study-path/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise.md",
+      "sha256": "3e8173e8807b44dc1ddc61d2bc06a5cd3b9c909f4ab327bd364a1e6ff16dfe52",
+      "url": "/game-design/learning-game-design/cross-discipline-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Learning Game Design/Reading Game Design Research.md",
+      "sha256": "56bcef325db07febc8b14dda5409384f3c4bbeb51489511488f6a86af8aae125",
+      "url": "/game-design/learning-game-design/reading-game-design-research/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Learning Game Design/Interactive Design Tools.md",
+      "sha256": "df8bfbb500d42a1d420aeb6975b19b719bdb4f578e757efecb76614878278b1f",
+      "url": "/game-design/learning-game-design/interactive-design-tools/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
