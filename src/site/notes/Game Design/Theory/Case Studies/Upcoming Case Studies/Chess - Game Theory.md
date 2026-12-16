@@ -96,6 +96,23 @@ Actual branching factors vary with the position. Pruning and repeated positions 
 
 When you tune an opponent, compare its choice at two search budgets against the same test positions. Also measure response time, the ability to recover after mistakes and whether the opponent's decisions look consistent with the intended skill level. [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|AI decision making]] discusses other approaches to choosing behavior.
 
+## Distinguish a search cutoff from a terminal outcome
+
+Imagine a fictional turn-based board game. A maximizing player can choose Advance or Prepare. A shallow evaluation assigns Advance a value of 6 and Prepare a value of 3. Neither value is a terminal result.
+
+Looking one reply further reveals the following terminal utilities on the same numerical scale:
+
+| Initial move | Opponent reply 1 | Opponent reply 2 | Minimax value |
+|---|---:|---:|---:|
+| Advance | -4 | 8 | -4 |
+| Prepare | 2 | 5 | 2 |
+
+The shallow search prefers Advance. The deeper search prefers Prepare because the opponent can punish Advance. The reversal illustrates how a cutoff can hide a consequence beyond the current search horizon. It does not establish that every deeper search will improve an imperfect evaluation, and the numbers do not represent a chess position.
+
+For your own strategy game, keep a fixture for each position where a chosen move changes between search budgets. Save the relevant state and history, the legal actions, the estimated values, the search budget and the actual terminal result when known. Include positions where a shallow search is sufficient, so increasing difficulty doesn't become synonymous with delaying every response.
+
+A designer should define the intended opponent behavior, readable mistakes and response-time expectations. Engineering determines how to implement the search within those constraints. Compare evaluation changes separately from search depth. See [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|AI decision making]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|test fixtures]].
+
 ### References
 
 International Chess Federation (FIDE), [*Laws of Chess*](https://handbook.fide.com/chapter/e012023) (2023). John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). The game tree is original and does not describe a specific actual chess position.

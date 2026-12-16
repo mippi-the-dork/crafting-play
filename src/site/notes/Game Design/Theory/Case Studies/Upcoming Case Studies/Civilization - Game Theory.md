@@ -88,6 +88,26 @@ A harsh response can discourage defection but also make recovery from a misunder
 
 See [[Game Design/Theory/Repeated Games and Strategies|Repeated Games and Strategies]] for finite and repeated interactions.
 
+## Test imperfect treaty enforcement
+
+Return to the fictional treaty that subtracts two utility units from a player who arms unilaterally. Suppose the penalty is applied only when the breach is detected, with probability d. Assume no false reports, no additional future effects and risk-neutral expected payoff accounting.
+
+Against a developing neighbor, developing yields 4. Arming yields an expected 5 - 2d. Developing is at least as valuable when d is at least 0.5.
+
+| Detection probability | Expected payoff for unilateral arming | Payoff for developing |
+|---:|---:|---:|
+| 0% | 5 | 4 |
+| 25% | 4.5 | 4 |
+| 50% | 4 | 4 |
+| 75% | 3.5 | 4 |
+| 100% | 3 | 4 |
+
+Mutual development becomes a Nash equilibrium at the threshold, but mutual arming remains an equilibrium under these assumptions because the treaty doesn't penalize mutual arming in this model. Exactly at the threshold, a player facing development is indifferent.
+
+This is not a description of Civilization VI's treaty system. It shows why specifying a penalty without specifying how it is triggered leaves a strategic model incomplete.
+
+Prototype the same agreement with reliable and imperfect detection. Communicate the rule, record intended actions and actual enforcement, and distinguish a deliberate violation from an ambiguous observation. If legitimate defensive preparation can trigger a penalty, add that possibility to the model rather than increasing severity blindly. See [[Game Design/Theory/Repeated Games and Strategies|repeated games]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems|reputation systems]].
+
 ### References
 
 Firaxis Games and 2K, [*Civilization VI Online Manual*](https://cdn.akamai.steamstatic.com/steam/apps/289070/manuals/CIV_VI_25TH_ONLINE_MANUAL_ENG.pdf) (2016), and [*Gathering Storm* expansion overview](https://newsroom.2k.com/games/sid-meiers-civilization-vi-gathering-storm) (2019). Numerical payoffs are hypothetical.

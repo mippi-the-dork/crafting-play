@@ -85,6 +85,24 @@ In a greybox, put a recognizable destination at the end of each route. Give the 
 
 Record the route selected, start time, actual arrival time, position changes and available recovery actions. Don't classify every late arrival as a route balance problem. The player may have misunderstood the countdown, waited deliberately, or been prevented from moving. See [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|traversal routes]] for the spatial problem and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|behavior observation]] for recording decisions.
 
+## Preserve a recovery option before a route becomes irreversible
+
+Return to the fictional shrinking-area exercise with an 18-second deadline, a 10-second exposed route and a 15-second sheltered route. Each route requires two additional seconds of preparation.
+
+Suppose the exposed route has a junction reached after four seconds. At that junction a player can continue along the six-second remainder or switch to a nine-second connector that reaches the same destination. Assume switching itself takes no additional time.
+
+| Choice at junction | Total travel and preparation | Remaining margin |
+|---|---:|---:|
+| Continue | 12 s | 6 s |
+| Switch | 15 s | 3 s |
+| Switch after waiting 4 s | 19 s | -1 s |
+
+The connector is useful only while enough time remains. The latest timely switch begins seven seconds after the original departure, including the four seconds already spent reaching the junction. A warning received after that time cannot make the connector a timely recovery option under these assumptions.
+
+This fictional layout is not a Fortnite map or a claim about actual Storm timings. It illustrates how route topology and information timing interact. An alternate path is not meaningful recovery if players learn about it only after its usable window closes.
+
+In a greybox, vary the location of the warning without changing the route lengths. Record whether players notice the connector, when they commit, whether they can still switch, and whether the alternate route changes the outcome. Check the readability of the junction and destination separately from the warning. See [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|traversal networks]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model|Clarity]].
+
 ### References
 
 Epic Games, [official *Fortnite Battle Royale* mode description](https://www.fortnite.com/@epic/battle-royale). The route model is a fictional example, not match data.

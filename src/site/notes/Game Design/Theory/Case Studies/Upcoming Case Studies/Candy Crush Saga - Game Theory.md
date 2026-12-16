@@ -116,6 +116,29 @@ Use identical failed board states when comparing the presentation of these optio
 
 This exercise tests a design hypothesis. It doesn't estimate King’s commercial outcomes or establish how its board generator works.
 
+## Measure whether the player can recognize the useful follow-up
+
+Return to the two-move setup example. The first move exposes blockers with probability 0.6 and leaves them covered with probability 0.4. The best follow-up succeeds with probability 0.75 in the exposed state and 0.25 in the covered state.
+
+Suppose each state also offers a less useful but plausible follow-up with a completion probability of 0.10. Assume players identify the better follow-up with probability r in either state. The completion probability becomes:
+
+$$
+P(\text{win})=0.55r+0.10(1-r)
+$$
+
+| Recognition rate | Completion probability |
+|---:|---:|
+| 0% | 10% |
+| 50% | 32.5% |
+| 75% | 43.75% |
+| 100% | 55% |
+
+The earlier direct plan has a completion probability of 40%. The setup plan exceeds that value only when recognition is greater than two-thirds, assuming the direct plan's success rate remains unchanged.
+
+This separates the mathematical value of the best available action from the player's ability to find it. These probabilities are fictional, not measurements of Candy Crush Saga boards or player behavior.
+
+In a paper prototype, present the same resolved board with and without a useful goal cue. Record which legal action the player selects before resolving the move. Separate failure to recognize the opportunity from bad luck after selecting it. A more generous refill distribution might increase completion without addressing the recognition problem. See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|behavior observation]].
+
 ### References
 
 King, official Candy Crush Saga Help Center articles linked throughout the chapter. These describe player-facing features, which can vary by event and account. The probabilities and payoff models are fictional teaching examples.
