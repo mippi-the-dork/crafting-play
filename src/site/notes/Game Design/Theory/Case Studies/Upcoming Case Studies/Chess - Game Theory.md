@@ -70,13 +70,13 @@ If you're designing an opponent with adjustable difficulty, separate search dept
 
 Try the same small board position with two different search limits. Record which moves change and whether those changes look believable to a player. See [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI and NPC behavior practice exercise]].
 
-For the search method, see Donald E. Knuth and Ronald W. Moore, *An Analysis of Alpha-Beta Pruning* (1975), Artificial Intelligence 6(4), pp. 293-326 ([publisher record and purchase options](https://doi.org/10.1016%2F0004-3702%2875%2990019-3)). The first part describes the search method and proves its correctness under its assumptions.
+For the search method, see Donald E. Knuth and Ronald W. Moore, *An Analysis of Alpha-Beta Pruning* (1975), Artificial Intelligence 6(4), pp. 293-326 ([publisher record and purchase options](https://doi.org/10.1016%2F0004-3702%2875%2990019-3)). The [publisher abstract](https://www.sciencedirect.com/science/article/abs/pii/0004370275900193) identifies the correctness proof and analysis of search behavior. This supports the method, not a claim that a particular commercial chess engine uses it.
 
 ## The board isn't always the whole state
 
 FIDE's 2023 Laws of Chess distinguish a claim of a draw based on three occurrences of an equivalent position from the automatic draw at five occurrences (Articles 9.2 and 9.6). Equivalence depends on the player to move and the moves available, not just where the pieces are drawn. Castling rights and en passant possibilities can matter. These are rule-defined history conditions, not observations about how often players repeat moves.
 
-A board game prototype with repetition rules therefore needs enough state to determine whether a move is legal and whether play should end.
+Consult the [FIDE rule text, Articles 9.2.2 and 9.6.1](https://handbook.fide.com/chapter/e012023) for the position-equivalence and automatic repetition conditions. The distinction is a rule requirement rather than a heuristic for an opponent's search. A board game prototype with repetition rules therefore needs enough state to determine whether a move is legal and whether play should end.
 
 | State to retain | Why it matters |
 |---|---|

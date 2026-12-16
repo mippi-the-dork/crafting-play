@@ -8,7 +8,7 @@
 
 Candy Crush Saga (King, 2012) gives the player a board, a limited number of moves and an objective. The player chooses a swap, the board resolves matching pieces and new pieces may appear. Level goals differ, and special candies and boosters can alter the board in different ways. For a contrast with strategic interaction under perfect information, see the [[Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory\|chess case study]]. Both involve planning on a board, but one doesn't require an adversary making choices.
 
-King's help articles [*Controls: How to Switch and Match Candies*](https://candycrush.zendesk.com/hc/en-us/articles/360000750278-Controls-how-to-switch-and-match-candies), [*Which Game Modes Will I Find?*](https://candycrush.zendesk.com/hc/en-us/articles/360000754897-Which-game-modes-will-I-find) and [*What Are Boosters?*](https://candycrush.zendesk.com/hc/en-us/articles/360000750998-What-are-Boosters) describe the player-facing rules. The exact board-generation implementation, probabilities and commercial systems aren't established by those descriptions.
+King's help articles [*Controls: How to Switch and Match Candies*](https://candycrush.zendesk.com/hc/en-us/articles/360000750278-Controls-how-to-switch-and-match-candies), [*Which Game Modes Will I Find?*](https://candycrush.zendesk.com/hc/en-us/articles/360000754897-Which-game-modes-will-I-find) and [*What Are Boosters?*](https://candycrush.zendesk.com/hc/en-us/articles/360000750998-What-are-Boosters) describe the player-facing rules. The controls guide documents matching, refill and the move budget; the booster guide distinguishes pre-level and in-level assistance and notes that availability can vary by level. Neither establishes the board-generation algorithm or the probabilities in our examples.
 
 ## Where game theory applies
 
@@ -141,4 +141,4 @@ In a paper prototype, present the same resolved board with and without a useful 
 
 ### References
 
-King, official Candy Crush Saga Help Center articles linked throughout the chapter. These describe player-facing features, which can vary by event and account. The probabilities and payoff models are fictional teaching examples.
+King, official Candy Crush Saga Help Center articles linked throughout the chapter, including the [Episode Race rules](https://candycrush.zendesk.com/hc/en-us/articles/360001846038--Episode-Race) and [lives and retry guidance](https://candycrush.zendesk.com/hc/en-us/articles/360000750878-How-do-lives-work). The documented retry and purchase options should be distinguished from the fictional costs in the paper exercise. These describe player-facing features, which can vary by event and account. The probabilities and payoff models are fictional teaching examples.

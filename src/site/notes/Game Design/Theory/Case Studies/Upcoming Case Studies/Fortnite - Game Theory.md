@@ -8,7 +8,7 @@
 
 Fortnite Battle Royale asks players to survive a match while moving through an area constrained by a closing Storm. Loot, combat, movement, cover and player decisions affect whether they reach the end. Build-enabled and Zero Build modes can present different ways to respond to danger. Compare the fixed objective structure covered in the [[Game Design/Theory/Case Studies/Call of Duty - Game Theory\|Call of Duty case study]]. Use [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] to examine the choices created by that format.
 
-Epic's official Battle Royale description identifies survival through the Storm and competition to become the last remaining player or winning group. Specific player counts, item availability and timing rules vary. See [[Game Design/Genre Dissection/Game Genres/Action#Battle Royale\|Battle Royale]].
+Epic's [official Battle Royale description](https://www.fortnite.com/%40epic/battle-royale?lang=en-US) identifies the shrinking Storm and survival objective, and distinguishes Zero Build as a format without building mechanics. The mode description is not a historical record of every season's rules. Specific player counts, item availability and timing rules vary. See [[Game Design/Genre Dissection/Game Genres/Action#Battle Royale\|Battle Royale]].
 
 ## Strategic decisions under incomplete information
 
@@ -105,4 +105,4 @@ In a greybox, vary the location of the warning without changing the route length
 
 ### References
 
-Epic Games, [official *Fortnite Battle Royale* mode description](https://www.fortnite.com/@epic/battle-royale). The route model is a fictional example, not match data.
+Epic Games, [official *Fortnite Battle Royale* mode description](https://www.fortnite.com/@epic/battle-royale). The route model is a fictional example, not match data. Record the season, mode and available movement mechanics when collecting observations; the official mode description does not establish the route timings or utilities in the exercise.

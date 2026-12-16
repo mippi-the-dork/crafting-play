@@ -8,7 +8,7 @@
 
 A Civilization match asks players to make decisions whose consequences might not become apparent for many turns. Settling a city, developing infrastructure, researching a technology or committing an army changes future opportunities. Other civilizations pursue their own goals while those decisions unfold. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft case study]] provides a different example of individual contributions and shared or competing interests over time.
 
-Civilization VI includes several victory routes, diplomacy, city development and military competition. The original 2016 manual describes multiple victory paths. Gathering Storm adds a World Congress and diplomatic victory, as described in the publisher's expansion announcement. See [[Game Design/Genre Dissection/Game Genres/Strategy#4X\|4X strategy]].
+Civilization VI includes several victory routes, diplomacy, city development and military competition. The original 2016 manual describes multiple victory paths. Gathering Storm adds a World Congress and diplomatic victory, as documented in the [publisher's expansion overview](https://newsroom.2k.com/games/sid-meiers-civilization-vi-gathering-storm) and [release announcement](https://newsroom.2k.com/news/sid-meiers-civilizationr-vi-gathering-storm-now-available). See [[Game Design/Genre Dissection/Game Genres/Strategy#4X\|4X strategy]].
 
 ## Opportunity cost and strategic interdependence
 
@@ -110,4 +110,4 @@ Prototype the same agreement with reliable and imperfect detection. Communicate 
 
 ### References
 
-Firaxis Games and 2K, [*Civilization VI Online Manual*](https://cdn.akamai.steamstatic.com/steam/apps/289070/manuals/CIV_VI_25TH_ONLINE_MANUAL_ENG.pdf) (2016), and [*Gathering Storm* expansion overview](https://newsroom.2k.com/games/sid-meiers-civilization-vi-gathering-storm) (2019). Numerical payoffs are hypothetical.
+Firaxis Games and 2K, [*Civilization VI Online Manual*](https://cdn.akamai.steamstatic.com/steam/apps/289070/manuals/CIV_VI_25TH_ONLINE_MANUAL_ENG.pdf) (2016), and [*Gathering Storm* expansion overview](https://newsroom.2k.com/games/sid-meiers-civilization-vi-gathering-storm) (2019). The [official Gathering Storm FAQ](https://support.civilization.com/hc/en-us/articles/37663317924883-Civilization-VI-Gathering-Storm-FAQ) provides additional context for Congress voting, ties and special sessions. These expansion rules are distinct from the fictional treaty penalty and repeated-game payoffs. Numerical payoffs are hypothetical.
