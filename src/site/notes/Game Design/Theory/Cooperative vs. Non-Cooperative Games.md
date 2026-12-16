@@ -402,8 +402,8 @@ See [[Game Design/Multiplayer Design/Shared Objectives and Resources#Settle a sh
 ## Further Reading
 
 - Nash, John F. (1951). [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529). Annals of Mathematics, 54(2), 286-295.
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapters 13 and 14 for the core and Shapley value. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
-- Shapley, Lloyd S. (1953). [*A Value for n-Person Games*](https://doi.org/10.1515/9781400881970-018). In *Contributions to the Theory of Games II*, 307-318. Princeton University Press.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapters 13 and 14 for the core and Shapley value. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a [table of contents](https://www.economics.utoronto.ca/osborne/cgt/TOC.html). Sections 13.1–13.3 cover transferable payoff and core feasibility; chapter 14's Shapley value discussion begins on page 289.
+- Shapley, Lloyd S. (1953). [*A Value for n-Person Games*](https://doi.org/10.1515/9781400881970-018). In *Contributions to the Theory of Games II*, 307-318. Princeton University Press. A [Cambridge University Press reprint record](https://www.cambridge.org/core/books/abs/shapley-value/value-for-nperson-games/1AA9D343DE7A87A97F69E999D329B57A) provides the introduction and identifies the transferable-utility assumptions; the reprint appeared in 1988. The salvage allocations here are original examples.
 - Games in the examples are Crafting Play's illustrative design readings, not claims about the developers' use of formal game theory. Exact rules vary by edition and mode.
 
 ## Separate contribution-based allocation from coalition stability

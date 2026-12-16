@@ -160,9 +160,9 @@ The exercises use fictional values so you can change one assumption at a time. F
 
 ## Further Reading
 
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://www.economics.utoronto.ca/osborne/cgt/). Authorized electronic-access site; see the chapters on strategic and extensive games.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://www.economics.utoronto.ca/osborne/cgt/). Authorized electronic-access site; use the [table of contents](https://www.economics.utoronto.ca/osborne/cgt/TOC.html) to locate chapters 2–3 for strategic and mixed strategies, 6 for sequential decisions, 8 for repeated games and 13–14 for coalitional models.
 
-- Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press.
+- Osborne, Martin J. (2004). [*An Introduction to Game Theory*](https://www.economics.utoronto.ca/osborne/igt/). Oxford University Press. The author's companion page identifies the introductory level, prerequisites and reading sequence.
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
 
 ## Decide what belongs in the model before choosing the mathematics

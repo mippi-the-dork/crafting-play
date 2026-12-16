@@ -294,10 +294,10 @@ See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Dist
 
 ## Further Reading
 
-- Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press.
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
+- Osborne, Martin J. (2004). [*An Introduction to Game Theory*](https://www.economics.utoronto.ca/osborne/igt/). Oxford University Press. Author's companion page and introductory reading guidance.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a [table of contents](https://www.economics.utoronto.ca/osborne/cgt/TOC.html). Section 2.6 introduces Bayesian strategic games; chapter 6 treats sequential decisions with perfect information. The shield example in this chapter is a conditional decision model, not a solved Bayesian game.
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
-- Bartle, Richard (1996). [*Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*](https://mud.co.uk/richard/hcds.htm). Journal of MUD Research, 1(1).
+- Bartle, Richard (1996). [*Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*](https://mud.co.uk/richard/hcds.htm). Journal of MUD Research, 1(1). The author-hosted text discusses MUD play styles; it is not a validation of a universal player taxonomy.
 - Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press. Separate player-centered design and testing methods.
 
 ## Find out whether information is worth its cost

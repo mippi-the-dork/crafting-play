@@ -357,10 +357,12 @@ See [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Impor
 
 ## References
 
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://www.economics.utoronto.ca/osborne/cgt/). The authors provide authorized electronic access. See sections 2.2 and 6.2 for Nash equilibrium and subgame perfection.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://www.economics.utoronto.ca/osborne/cgt/). The authors provide authorized electronic access. See the [table of contents](https://www.economics.utoronto.ca/osborne/cgt/TOC.html): sections 2.2 and 2.4 for definition and existence, 3.1 for mixed strategies, 3.3 for correlated equilibrium, and 6.2 for subgame perfection.
 
 - Nash, John F., Jr. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
 - Nash, John (1951). [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529). Annals of Mathematics, 54(2), 286-295.
+
+- Aumann, Robert J. (1974). [*Subjectivity and correlation in randomized strategies*](https://doi.org/10.1016/0304-4068(74)90037-8). Journal of Mathematical Economics, 1(1), 67–96. Original publication record for the distinction between independent and correlated strategies; see also Osborne and Rubinstein, section 3.3.
 
 The game design examples and payoff tables on this page are illustrative Crafting Play applications, not findings reported by Nash.
 
