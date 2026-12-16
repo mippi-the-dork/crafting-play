@@ -86,6 +86,23 @@ Test the same objective with and without a supporting player. Track resources lo
 
 See [[Game Design/Multiplayer Design/Team Composition and Player Roles|team roles]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared objectives]].
 
+## A coordination signal needs to change a usable belief
+
+Return to the original contest-or-farm matrix. Suppose a teammate will contest with probability 0.4. Before receiving any signal, contesting has expected utility 2 and farming has expected utility 2.4.
+
+Imagine an optional readiness cue that appears for 80% of teammates who will contest and 20% of teammates who will farm. These are invented probabilities, not measurements of League of Legends pings or player behavior.
+
+| Teammate action | Cue appears | Cue absent |
+|---|---:|---:|
+| Contest | 0.32 | 0.08 |
+| Farm | 0.12 | 0.48 |
+
+Given the cue, the probability of a teammate contesting is 0.32/0.44, or approximately 72.7%. Without it, the probability is 0.08/0.56, or approximately 14.3%. The original payoff threshold is 50%, so the cue can change the preferred action.
+
+This is a decision model against a fixed distribution of teammate behavior, not a solution for strategic signaling. If a teammate can send the cue without committing or can change their mind afterward, the probabilities need to reflect that behavior.
+
+Test the difference between an intention signal and a confirmed arrival. Keep the objective rewards unchanged and record whether the signal was understood, whether the teammate followed through, and whether the receiver could still act before the opportunity expired. A signal that is accurate but arrives too late may not solve coordination. See [[Game Design/Multiplayer Design/Player Communication|player communication]] and [[Game Design/Theory/Nash Equilibrium#A mixed equilibrium is not a target selection rate|joint behavior]].
+
 ### References
 
 Riot Games, [*How to Play League of Legends*](https://www.leagueoflegends.com/en-us/how-to-play/) and [*2026 Season One Gameplay Preview*](https://www.leagueoflegends.com/en-us/news/dev/dev-2026-season-one-gameplay-preview/) (vision and ward changes in that season). The model describes a simplified coordination problem, not empirical League of Legends rewards or developer intent.

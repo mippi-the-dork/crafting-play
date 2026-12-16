@@ -106,6 +106,21 @@ The customer may value a specific quality, a predictable delivery time or workin
 
 For your economy prototype, write down who supplies each material, the fee, the commission, the resulting item quality and what happens if nobody accepts the order. Test public and restricted orders separately. See [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems|Crafting and Conversion Systems]] and [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange|Currencies Prices and Exchange]].
 
+## A backup cannot resolve every shared cause of failure
+
+Return to the fictional encounter with an intercept and a console. Instead of assuming independent console failures, suppose 5% of attempts contain a shared cue problem that prevents both console operators from succeeding. In the remaining 95%, each operator independently succeeds with probability 0.90. The intercept succeeds independently with probability 0.90 in all attempts.
+
+| Console arrangement | Console success | Encounter success |
+|---|---:|---:|
+| One operator | 85.5% | 76.95% |
+| Operator and backup | 94.05% | 84.645% |
+
+The backup improves encounter success by 7.695 percentage points, but cannot recover the shared cue failure. With arbitrarily many independent backups in the usable-cue condition, console success would approach 95%, and encounter success would approach 85.5%.
+
+If the shared cue problem is removed while keeping one operator, encounter success becomes 81%. Fixing communication and providing redundancy therefore address different causes of failure. Neither change is automatically the better production investment; compare the actual failure modes, implementation cost and intended encounter experience.
+
+These numbers are fictional and do not represent World of Warcraft raid statistics. Test isolated execution failures separately from a cue misunderstood by the entire group. Record whether the backup had different information, enough time to act and no conflicting duty. See [[Game Design/Combat Design/Telegraphing and Combat Readability|telegraphing]] and [[Game Design/Multiplayer Design/Team Composition and Player Roles|team roles]].
+
 ### References
 
 Blizzard Entertainment, [*Getting Started on your Free Trial*](https://worldofwarcraft.blizzard.com/en-us/start). The payoff matrix models a fictional contribution problem rather than an actual World of Warcraft reward system.

@@ -102,6 +102,23 @@ Compared with the best uninformed choice worth 3, the imperfect information is w
 
 In a fictional encounter, compare a reliable cue, an ambiguous cue and no cue. Keep the underlying enemy state fixed for matched tests. Measure whether players recognize the cue, whether it changes their choice, and whether they can explain why. Use [[Game Design/Mathematics for Game Designers/Probability and Random Events|probability]] and [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]] to plan the test.
 
+## Check whether information remains useful when the player commits
+
+Return to the imperfect scouting example. A warning gives a 4/7 probability of an alerted enemy; no warning gives a 1/13 probability. The direct route is preferable below an alert probability of 2/7.
+
+Suppose the enemy state can change between observation and commitment. In a fictional model, an unaware enemy becomes alerted with probability 0.30, while an alerted enemy remains alerted with probability 0.80. These transition probabilities apply regardless of the observed cue or intended route.
+
+The updated probability of alert at commitment is 0.30 + 0.50p, where p is the probability of alert at observation.
+
+| Observation | Alert at observation | Alert at commitment |
+|---|---:|---:|
+| Warning | 57.1% | 58.6% |
+| No warning | 7.7% | 33.8% |
+
+Both updated estimates exceed the route threshold. The alternate route is preferable in either case. Without scouting, the updated prior is 42.5%, also favoring the alternate route. Under these assumptions the old cue no longer improves the route decision, even though it still carries information about the enemy.
+
+This is a fictional state-transition model, not an account of Breath of the Wild AI. Scouting may still be useful for other decisions. In your prototype, vary the time between observation and commitment while preserving the underlying cue reliability. Record which state was observed, when it changed, and whether the player could obtain an updated observation. See [[Game Design/Mathematics for Game Designers/Probability and Random Events|probability]] and [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|AI behavior]].
+
 ### References
 
 Nintendo, [*The Legend of Zelda: Breath of the Wild* official features overview](https://zelda.nintendo.com/features/). Dohta, Fujibayashi and Takizawa (2017), GDC presentation named above. The numerical decision model is a fictional teaching example.

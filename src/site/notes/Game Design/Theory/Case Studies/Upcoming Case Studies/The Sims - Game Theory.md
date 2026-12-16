@@ -93,6 +93,23 @@ If the player can manually redirect a character, define whether the redirection 
 
 See [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared resource reservations]] and [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|AI decision making]].
 
+## A reservation is useful only while it protects a feasible schedule
+
+Return to the workstation with two tasks. A needs three minutes and must finish by minute four. B needs two minutes and must finish by minute seven. Both are initially available.
+
+Now suppose A reserves the workstation but cannot reach it until minute two. If its reservation blocks B until A arrives, A finishes at minute five and B finishes at minute seven. A misses its deadline. If B uses the workstation from minute zero to two, A still finishes at minute five, but B finishes earlier.
+
+| Policy | A finishes | B finishes | Deadlines met |
+|---|---:|---:|---:|
+| Wait for reserved A | 5 | 7 | 1 |
+| B uses idle time | 5 | 2 | 1 |
+
+Neither policy can recover A's deadline: the earliest possible completion is already minute five. The second policy improves B's completion time without delaying A.
+
+This fictional example assumes instant handoff and no interruption or setup costs. If B's activity takes longer than expected or cannot be interrupted, using the idle time could delay A further. The right policy depends on those constraints and the intended player experience.
+
+For a prototype, distinguish a reservation from actual occupancy and record arrival estimates, latest useful start times, cancellations and completion. A timeout alone doesn't establish whether the held resource remains useful to the claimant. Design specifies the priority, interruption and cancellation rules; engineering ensures state transitions honor them. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|test fixtures]].
+
 ### References
 
 Maxis and Electronic Arts, [*The Sims 4 Player's Guide*](https://cdn-assets-ts4.pulse.ea.com/Guide/TheSims4_Players_Guide.pdf) (2014) and [*Whims, Aspirations, and Goals: A Quick Guide*](https://www.ea.com/games/the-sims/the-sims-4/news/whims-aspirations-goals) (2014). These describe the original release. The household payoff matrix is a hypothetical example, not the game's AI implementation.

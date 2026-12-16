@@ -96,6 +96,23 @@ Run a fixed approach to an invented threat with several warning durations. Recor
 
 If success increases after lengthening the warning, compare whether the attacker can still create an opportunity through timing or resource management. Counterplay isn't the same thing as guaranteed immunity. See [[Game Design/Combat Design/Defense and Counterplay|defense and counterplay]] and [[Game Design/Combat Design/Telegraphing and Combat Readability|combat telegraphing]].
 
+## Measure counterplay across the entire response chain
+
+Return to the fictional defensive-item exercise. Suppose a player has the appropriate item in 60% of encounters. Conditional on having it, they recognize the threat in 80% of encounters. Among those who have the item and recognize the threat, 75% activate their defense in time.
+
+| Response stage | Encounters remaining out of 100 |
+|---|---:|
+| Threat occurs | 100 |
+| Appropriate item available | 60 |
+| Threat recognized | 48 |
+| Defense activated in time | 36 |
+
+The combined probability is 0.6 times 0.8 times 0.75, or 36%. These are conditional rates, so the multiplication does not require assuming the stages are independent. If activation always succeeds in preventing the modeled hit, this is also the defense success rate. Otherwise record the effect separately.
+
+Increasing timely activation from 75% to 100% would raise the combined rate to 48%, not 100%. The other barriers remain.
+
+These values are fictional and do not describe Mario Kart item probabilities or human reaction-time measurements. For a prototype, instrument item availability, cue recognition, attempted response, active defensive state and actual effect as separate events. Identify the first failed condition before changing warning length. A player who saved the wrong resource faces a different design problem from a player who correctly reacted but whose defense activated too late. See [[Game Design/Combat Design/Defense and Counterplay|counterplay]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].
+
 ### References
 
 Nintendo, [*Beginner Basics for Mario Kart 8 Deluxe: Fundamental Techniques for Getting the Lead on Your Rivals*](https://www.nintendo.com/jp/ichikara/aabpa/index_en.html) [*Learn useful techniques to aim first place*](https://www.nintendo.com/jp/ichikara/aabpa/02_en.html), and [*How to Start a Local or Online Multiplayer Game*](https://en-americas-support.nintendo.com/app/answers/detail/a_id/29175/) for race settings. The payoff matrix is original and hypothetical.
