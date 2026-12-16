@@ -16,6 +16,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Map interacting mechanics and investigate the consequences of changing shared rules | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook\|Systems & Dependencies Workbook]] |
 | Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook\|Feature Design & Specification Workbook]] |
 | Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook\|Playtest Planning & Iteration Workbook]] |
+| Adjust established parameters and preserve intended option relationships | [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook\|Balance & Tuning Workbook]] |
 | Expand a working activity into a sustainable family of content | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook\|Content Design & Scaling Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
@@ -76,6 +77,14 @@ Plan and conduct a focused playtest, preserve the evidence, compare explanations
 - Output: a Playtest & Iteration Brief.
 - Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook#Quick worksheet: turn an observation into a test|Playtest investigation card]].
 
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook|Balance & Tuning Workbook]]**
+
+Define intended option relationships, reproduce a baseline, investigate mechanical thresholds and compare bounded tuning candidates against protected cases.
+
+- Bring: an established rule set, parameter revision, intended relationship and representative situations.
+- Output: a Balance & Tuning Brief.
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook#Quick worksheet: investigate one balance relationship|Balance investigation card]].
+
 **[[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]]**
 
 Define content families, meaningful variation, supported combinations, coverage, authoring capacity and representative acceptance.
@@ -117,7 +126,7 @@ Keep the same question ID when you move between workbooks. Don't copy the entire
 
 ## Connect the deliverables without duplicating the work
 
-You don't need nine separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
+You don't need ten separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
 
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
@@ -127,11 +136,12 @@ You don't need nine separate documents for every project. A small prototype may 
 | Feature Design Specification | Shared rules, open decisions and acceptance cases | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook\|Systems & Dependencies Workbook]] |
 | Systems Dependency Brief | Affected relationships, invariants and combination cases | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook\|Content Design & Scaling Workbook]] |
 | Playtest & Iteration Brief | Observations, evidence limits and next decision | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
+| Balance & Tuning Brief | Parameter revision, protected relationships, comparison cases and regression obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook\|Playtest Planning & Iteration Workbook]] |
 | Content Design Framework | Supported content, coverage and workflow obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Mid-Dev Design Health Brief | Diagnosis, decisions, unresolved risks and regression evidence | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 | Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |
 
-These are possible handoffs, not a required sequence. A feature contract may be needed before a prototype; a systemic question may precede an individual feature. Return to whichever record owns the decision when evidence changes it.
+When an established mechanic needs a tuning investigation, carry its current rules and representative cases from the feature or systems brief into the Balance & Tuning Workbook. Carry the candidate and remaining experience questions into the playtest brief. These are possible handoffs, not a required sequence. A feature contract may be needed before a prototype; a systemic question may precede an individual feature. Return to whichever record owns the decision when evidence changes it.
 
 For Marsh Warden's MW-01, keep one decision record for the recommendation question. The context brief owns the original intent; the prototype and playtest records describe the comparison and its evidence; the feature contract records the currently supported rules; the systems and content records identify affected relationships and placements. If a later observation changes the decision, update its authoritative record and notify the affected owners. A hypothetical outcome in one workbook is not evidence that a real test occurred in another.
 

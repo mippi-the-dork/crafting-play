@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "bba3766b4f4aa043700974008b979fbf2c695a99c53c9b253ebae5a9a6009427",
+    "sha256": "1c68ad6be0fdcc82ec09eabd2547c8fa99acb2aa3b0c72dc3052f065c7184e65",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13472,16 +13472,16 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Prior eight descriptions reviewed; added Content Design & Scaling description checked against manuscript.",
+      "accuracy": "Prior eight descriptions reviewed; added Content Design & Scaling description checked against manuscript. Pass 286: added Balance & Tuning directory description checked against manuscript.",
       "depth": "Explains stage and problem-based selection, scope, small worksheets and continuity within directory scope.",
-      "application": "Direct paths to full workbooks and four copy-ready worksheets.",
+      "application": "Direct paths to full workbooks and four copy-ready worksheets. Added Balance investigation quick-card route and master brief handoff.",
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Pass 280 collection review: 38 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
+      "integration": "Pass 280 collection review: 38 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope. Pass 286: tenth workbook added with find, stage, quick and deliverable links; table aliases escaped and quick heading matched in source.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
-      "presentation": "Capture request rebound after collection navigation changes; rendered review pending. Pass 285 source correction: escaped all 18 table wiki aliases; destinations matched against the nine registered workbook paths. Deployed rendering and remaining responsive/accessibility checks pending.",
-      "completeness": "All nine current workbooks represented; unpublished candidates excluded."
+      "presentation": "Capture request rebound after collection navigation changes; rendered review pending. Pass 285 source correction: escaped all 18 table wiki aliases; destinations matched against the nine registered workbook paths. Deployed rendering and remaining responsive/accessibility checks pending. Pass 286: new directory source hash rebound; deployed review pending.",
+      "completeness": "All ten current workbooks represented; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
@@ -13627,6 +13627,35 @@
       "references": "Original instructional examples and internal links; no external attributed claims.",
       "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "Five-phase workflow, master artifact, worked case, ownership, limits and handoff included."
+    }
+  },
+  "Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook.md": {
+    "sha256": "1338a3111413d798859b8217866c71aa9e316b8851cde66c7324c245888b1598",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Pass 286 authoring-side review of balance targets, action costs, hit-count thresholds and opportunity distribution; independent subject review pending.",
+      "depth": "Five phases cover target and protected roles, baseline and breakpoints, sensitivity and strategy, controlled tuning, validation and regression.",
+      "application": "Quick card, pencil-and-paper turn record, five phase entries, ten resolution protocols and master brief; independent learner completion pending.",
+      "examples": "Fictional Crossfire rules A/B/C, six primary cases and two added regression cases, two illustrative opportunity mixes and worked CF-01 record. No playtest or actual production evidence claimed.",
+      "verification": "Compared arithmetic action scheduling with separate state search for 1,728 weapon/version/distance/HP combinations (1–8 tiles, 1–24 HP, three weapons and three variants), checked 64 printed table items; independent learner, functional engine and player tests pending.",
+      "readability": "Source heading hierarchy verified with no skips or internal H1; compact tables and fenced Markdown records; deployed presentation not reviewed.",
+      "integration": "19 wiki occurrences match registered note paths; directory find/stage/quick/deliverable routes integrated; quick heading text verified in source.",
+      "references": "Original fictional exercise; internal references only, no attributed external research claims.",
+      "presentation": "New source registered for presentation review. Rendered links, responsive readability, keyboard, clipboard and theme checks pending.",
+      "completeness": "Five-phase workflow, reproducible fixture, conditional diagnostics, master brief, worked example, change ownership, evidence limits and handoff."
     }
   }
 }

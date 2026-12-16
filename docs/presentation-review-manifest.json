@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "bba3766b4f4aa043700974008b979fbf2c695a99c53c9b253ebae5a9a6009427",
+      "sha256": "1c68ad6be0fdcc82ec09eabd2547c8fa99acb2aa3b0c72dc3052f065c7184e65",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6106,6 +6106,19 @@
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook.md",
       "sha256": "248736c5f822a2dd1bde64ea6e2ac905fb4d41c00f655b5f4960d196b2ae5c4f",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/content-design-and-scaling-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook.md",
+      "sha256": "1338a3111413d798859b8217866c71aa9e316b8851cde66c7324c245888b1598",
+      "url": "/game-design/workbooks-and-tools/production-and-maintenance/balance-and-tuning-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",
