@@ -5789,6 +5789,45 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Among Us - Game Theory.md",
+      "sha256": "f520b68fea9a00f3e70fa49ece670b28c024a8a45d182672a84a1a4a3788a3d0",
+      "url": "/game-design/theory/case-studies/among-us-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Call of Duty - Game Theory.md",
+      "sha256": "d17d870672d1d6fc51cecb6d553101ea20441d98ccf911a589e73187e3819c8b",
+      "url": "/game-design/theory/case-studies/call-of-duty-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Minecraft - Game Theory.md",
+      "sha256": "79b3609eb5f2172d1feeac005c31a65544233ae71fe2aa6c9c0835b6dbc550b7",
+      "url": "/game-design/theory/case-studies/minecraft-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
