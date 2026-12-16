@@ -12661,5 +12661,121 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Applied guidance present; full editorial and representative practical verification pending."
     }
+  },
+  "Game Design/Theory/Game Theory.md": {
+    "sha256": "19816ffe113d5eda51a8921910ba50391165655c2309615dd550d02186d4df37",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and previous batch mathematical checks; exhaustive formal, historical and research-claim verification pending.",
+      "depth": "Distinguishes strategic interaction from decisions under uncertainty and constrained optimization; planned topics explicitly marked.",
+      "application": "Use extraction scenario to select model, identify agents and remove assumptions.",
+      "examples": "Three extraction variants and model-selection study map.",
+      "verification": "Pass 250 recorded 55 selected mathematical assertions across this four-note batch; not an individual comprehensive verification or empirical test.",
+      "readability": "Source headings and instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "65/65 wiki occurrences matched against assessment registry or remaining inventory; 8/8 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "4 HTTP occurrences inventoried; previous targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Planned topic coverage and prerequisites remain incomplete; study map is not a complete course."
+    }
+  },
+  "Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance.md": {
+    "sha256": "0ea4e6a23b48f4c232093962d6aad2b60667baa42dfd4cee4ee84b46fbba79a3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and previous batch mathematical checks; exhaustive formal, historical and research-claim verification pending.",
+      "depth": "Separates strategic decisions, conditional decisions, information timing and model assumptions.",
+      "application": "Compare cue reliability and inspection cost; record whether the cue can change a decision before commitment.",
+      "examples": "Shield detection posterior and net value of information; sequential commitment model.",
+      "verification": "Pass 250 recorded 55 selected mathematical assertions across this four-note batch; not an individual comprehensive verification or empirical test.",
+      "readability": "Source headings and instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "22/22 wiki occurrences matched against assessment registry or remaining inventory; 2/2 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "7 HTTP occurrences inventoried; previous targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Fullerton publisher access and broader claims about motivation and retention remain outstanding."
+    }
+  },
+  "Game Design/Theory/Nash Equilibrium.md": {
+    "sha256": "e96e17a6ae0a4786f69f3394b9313f7d6a61b1d4c94260d88bb6e043d5e28512",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and previous batch mathematical checks; exhaustive formal, historical and research-claim verification pending.",
+      "depth": "Defines unilateral best responses, pure/mixed equilibria, correlation and credible threats; distinguishes equilibrium from desirable outcomes.",
+      "application": "Compare paired route choices and test signal usability; vary rewards and available actions.",
+      "examples": "Coordination, matching pennies, unequal route values, shared defense and credible threats.",
+      "verification": "Pass 250 recorded 55 selected mathematical assertions across this four-note batch; not an individual comprehensive verification or empirical test.",
+      "readability": "Source headings and instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "22/22 wiki occurrences matched against assessment registry or remaining inventory; 2/2 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "7 HTTP occurrences inventoried; previous targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Full theoretical proof review, representative prototype validation and direct rendered inspection pending."
+    }
+  },
+  "Game Design/Theory/Cooperative vs. Non-Cooperative Games.md": {
+    "sha256": "9689aba794d170bb82c2bf3fda2ed9129853ab79bcefb95d5189b42bb2b3d3af",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and previous batch mathematical checks; exhaustive formal, historical and research-claim verification pending.",
+      "depth": "Distinguishes binding agreements, transferable utility, coalition constraints and contribution-based allocation.",
+      "application": "Compare reward policies, enforceability and leaving incentives; record alternatives and player perceptions.",
+      "examples": "Three-role salvage example, Shapley calculations and stable alternative distribution.",
+      "verification": "Pass 250 recorded 55 selected mathematical assertions across this four-note batch; not an individual comprehensive verification or empirical test.",
+      "readability": "Source headings and instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "14/14 wiki occurrences matched against assessment registry or remaining inventory; 1/1 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "15 HTTP occurrences inventoried; previous targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Commercial rule sources and full academic verification remain incomplete."
+    }
   }
 }

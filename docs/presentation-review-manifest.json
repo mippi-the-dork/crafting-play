@@ -5685,6 +5685,58 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Theory/Game Theory.md",
+      "sha256": "19816ffe113d5eda51a8921910ba50391165655c2309615dd550d02186d4df37",
+      "url": "/game-design/theory/game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance.md",
+      "sha256": "0ea4e6a23b48f4c232093962d6aad2b60667baa42dfd4cee4ee84b46fbba79a3",
+      "url": "/game-design/theory/game-theory-in-video-game-design-an-overview-of-importance/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Nash Equilibrium.md",
+      "sha256": "e96e17a6ae0a4786f69f3394b9313f7d6a61b1d4c94260d88bb6e043d5e28512",
+      "url": "/game-design/theory/nash-equilibrium/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Cooperative vs. Non-Cooperative Games.md",
+      "sha256": "9689aba794d170bb82c2bf3fda2ed9129853ab79bcefb95d5189b42bb2b3d3af",
+      "url": "/game-design/theory/cooperative-vs-non-cooperative-games/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
