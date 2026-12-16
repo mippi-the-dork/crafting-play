@@ -229,8 +229,8 @@ Use [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#An agreement is o
 ## Further Reading
 
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapters 2 and 3 for strategic games and equilibrium, including zero-sum games. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
-- Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press. A more introductory route through strategic, extensive and coalitional games.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapters 2 and 3 for strategic games and equilibrium, including zero-sum games. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a [table of contents](https://www.economics.utoronto.ca/osborne/cgt/TOC.html). Use the formal treatment of strategic and mixed strategies rather than treating a fixed prize as sufficient evidence of opposed utilities.
+- Osborne, Martin J. (2004). [*An Introduction to Game Theory*](https://www.economics.utoronto.ca/osborne/igt/toc.html). Oxford University Press. A more introductory route through strategic, extensive and coalitional games.
 
 ## Exercise: classify the payoff, not the activity name
 

@@ -205,9 +205,9 @@ For a general critique method that separates observation, interpretation and eva
 
 ### Further reading
 
-- Martin J. Osborne, *An Introduction to Game Theory* (2004).
+- Martin J. Osborne, [*An Introduction to Game Theory*](https://www.economics.utoronto.ca/osborne/igt/toc.html) (2004). Author-hosted contents for selecting a model appropriate to the decision problem.
 - Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
-- Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
+- Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004). The AAAI publication record includes the authors' abstract and a download link. MDA is an analysis framework for connecting mechanics, dynamics and aesthetics, not evidence that any particular mechanic caused commercial success.
 - The individual case studies list sources for the game-specific rules and their illustrative models.
 
 ## Check whether the lesson survives a change of context

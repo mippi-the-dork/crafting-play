@@ -388,7 +388,8 @@ For a worked distinction between a rule and a model, see [[Game Design/Theory/Ca
 - John Maynard Smith and George R. Price, *The Logic of Animal Conflict* (1973).
 - Thomas C. Schelling, *The Strategy of Conflict* (1960).
 - Oriol Vinyals et al., [*Grandmaster Level in StarCraft II Using Multi-Agent Reinforcement Learning*](https://www.nature.com/articles/s41586-019-1724-z) (2019).
-- The Royal Swedish Academy of Sciences, Economic Sciences prize information (1994 and 2005).
+- The Royal Swedish Academy of Sciences, Economic Sciences prize information (1994 and 2005), linked in the chronology. The official prize material is retrospective historical context, not a substitute for original papers.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://www.economics.utoronto.ca/osborne/cgt/). The authors' [introduction](https://www.economics.utoronto.ca/osborne/cgt/INTRO.html) discusses the scope and applications of the formal models. Use it to distinguish modern definitions from historical terminology.
 
 [^bankruptcy]: Aumann and Maschler (1985), [*Game Theoretic Analysis of a Bankruptcy Problem from the Talmud*](https://www.sciencedirect.com/science/article/pii/0022053185901024), Journal of Economic Theory 36(2), pp. 195-197, Table I. The three allocations are reported there. Sections 3-6 explain the general rule and its connection to the nucleolus.
 
