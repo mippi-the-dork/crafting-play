@@ -10,7 +10,25 @@ test("content keeps browser smoke",()=>assert.deepEqual(classify("push",["src/si
 test("new presentation request",()=>assert.deepEqual(classify("push",["docs/presentation-review-manifest.json"],old,newer),{mode:"incremental",notes:["Game Design/B.md"],changedNotes:[]}));
 test("changed request",()=>assert.deepEqual(classify("push",["docs/presentation-review-manifest.json"],old,{...old,pages:[{...entry,sha256:"c"}]}),{mode:"incremental",notes:[entry.note],changedNotes:[]}));
 test("global rendering changes",()=>assert.equal(classify("push",["src/site/styles/main.scss"],old,old).mode,"full"));
-test("unknown docs path fails open",()=>assert.equal(classify("push",["docs/unknown.md"],old,old).mode,"full"));
+test("new and existing root editorial Markdown take the metadata path",()=>{
+  for(const file of ["docs/workbook-authoring-standard.md","docs/maturity-policy.md","docs/editorial-checkpoint.md","docs/future-editorial-plan.md"])
+    assert.deepEqual(classify("push",[file],old,old),{mode:"metadata",notes:[]});
+});
+test("documentation and assessment metadata can be combined",()=>assert.deepEqual(classify("push",["docs/workbook-authoring-standard.md","docs/maturity-assessments.json"],old,old),{mode:"metadata",notes:[]}));
+test("unknown docs file types and nested paths fail open",()=>{
+  for(const file of ["docs/unknown.json","docs/example.js","docs/nested/unknown.md","docs/../package.md","docs/.hidden.md"])
+    assert.equal(classify("push",[file],old,old).mode,"full");
+});
+test("documentation cannot hide published content changes",()=>assert.deepEqual(classify("push",["docs/workbook-authoring-standard.md","src/site/notes/Game Design/A.md"],old,old),{mode:"incremental",notes:[],changedNotes:["src/site/notes/Game Design/A.md"]}));
+test("documentation cannot hide infrastructure or interactive changes",()=>{
+  for(const file of [".github/workflows/build.yml","scripts/ci-audit-policy.cjs","src/site/scripts/play-lab.js","package.json","src/site/styles/main.scss"])
+    assert.equal(classify("push",["docs/workbook-authoring-standard.md",file],old,old).mode,"full");
+});
+test("documentation cannot suppress presentation requests",()=>assert.deepEqual(classify("push",["docs/workbook-authoring-standard.md","docs/presentation-review-manifest.json"],old,newer),{mode:"incremental",notes:["Game Design/B.md"],changedNotes:[]}));
+test("metadata with changed viewports or non-push event remains comprehensive",()=>{
+  assert.equal(classify("push",["docs/workbook-authoring-standard.md"],old,{...old,viewports:[390]}).mode,"full");
+  assert.equal(classify("schedule",["docs/workbook-authoring-standard.md"],old,old).mode,"full");
+});
 test("viewport changes",()=>assert.equal(classify("push",["docs/presentation-review-manifest.json"],old,{...old,viewports:[390]}).mode,"full"));
 test("manual schedule PR and missing history",()=>{for(const event of ["workflow_dispatch","schedule","pull_request"])assert.equal(classify(event,[],old,old).mode,"full");assert.equal(classify("push",null,null,old).mode,"full");});
 

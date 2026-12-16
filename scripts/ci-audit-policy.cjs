@@ -3,14 +3,17 @@ const fs = require("node:fs");
 const cp = require("node:child_process");
 const path = require("node:path");
 const manifestPath = "docs/presentation-review-manifest.json";
-const metadata = new Set(["docs/editorial-checkpoint.md","docs/reference-review.md","docs/remaining-knowledge-inventory.md","docs/maturity-assessments.json"]);
+// Root-level Markdown under docs/ is internal editorial material, outside Eleventy's src/site input.
+// Non-Markdown metadata remains explicitly enumerated; nested/unknown paths fail open.
+const metadata = new Set(["docs/maturity-assessments.json"]);
+const isMetadata = p => metadata.has(p) || /^docs\/[A-Za-z0-9][A-Za-z0-9._-]*\.md$/.test(p);
 function classify(event, changed, previous, current) {
   if (event !== "push" || !Array.isArray(changed) || !previous || !current) return { mode:"full", notes:[] };
   const notes = current.pages.filter(item => !previous.pages.some(old => old.note === item.note && JSON.stringify(old) === JSON.stringify(item))).map(item=>item.note);
   // All unknown paths and configuration changes fail open to the comprehensive audit.
-  if (changed.some(p=>!metadata.has(p)&&p!==manifestPath&&!/^src\/site\/notes\/.*\.md$/.test(p))) return {mode:"full",notes:[]};
+  if (changed.some(p=>!isMetadata(p)&&p!==manifestPath&&!/^src\/site\/notes\/.*\.md$/.test(p))) return {mode:"full",notes:[]};
   if (JSON.stringify(previous.viewports)!==JSON.stringify(current.viewports)) return {mode:"full",notes:[]};
-  if (changed.every(p=>metadata.has(p)) && notes.length===0) return {mode:"metadata",notes:[]};
+  if (changed.every(isMetadata) && notes.length===0) return {mode:"metadata",notes:[]};
   return {mode:"incremental",notes,changedNotes:changed.filter(p=>/^src\/site\/notes\/.*\.md$/.test(p))};
 }
 // Select browser targets without repeating unrelated interactive scenarios on editorial pushes.
