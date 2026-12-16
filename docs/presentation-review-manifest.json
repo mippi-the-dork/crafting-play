@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "578c6e92aee64e41236733afbaa53b57cc5c3fbe115f323f50224e654c14eed7",
+      "sha256": "08d9a79244cf24d7f4a779458e5cbaf8bfdfa6f63e9d431887f767ff9e30d6f1",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6093,6 +6093,19 @@
       "note": "Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook.md",
       "sha256": "2488e91a4a6a2a05a5c5cfa9a588f16efce6f9e203ba0cb3f37b5f59c6cee731",
       "url": "/game-design/workbooks-and-tools/pre-production/systems-and-dependencies-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook.md",
+      "sha256": "ed26eda3a688d85edbdff83962738d5e31870a22c1b4f080c5c1b76eb983c5b5",
+      "url": "/game-design/workbooks-and-tools/production-and-maintenance/content-design-and-scaling-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

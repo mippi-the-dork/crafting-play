@@ -16,6 +16,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Map interacting mechanics and investigate the consequences of changing shared rules | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] |
 | Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] |
 | Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] |
+| Expand a working activity into a sustainable family of content | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] |
 
@@ -74,6 +75,14 @@ Plan and conduct a focused playtest, preserve the evidence, compare explanations
 - Bring: a design question, testable artifact, relevant participants and known constraints.
 - Output: a Playtest & Iteration Brief.
 - Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook#Quick worksheet: turn an observation into a test|Playtest investigation card]].
+
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]]**
+
+Define content families, meaningful variation, supported combinations, coverage, authoring capacity and representative acceptance.
+
+- Bring: an established activity, content promise, shared rules, representative content and capacity assumptions.
+- Output: a Content Design Framework.
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook#Quick worksheet: define a reusable content family|Content family card]].
 
 **[[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]]**
 
