@@ -10,15 +10,15 @@ You don't need to finish a workbook to start making a game. Use one when it help
 
 | If you're trying to... | Start with |
 |---|---|
-| Sort ideas into a coherent vision and identify what's still unknown | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump|Unfiltered Ideation & The Context Dump]] |
-| Stress-test a pitch before committing to production | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] |
-| Investigate a design assumption before committing development resources | [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] |
-| Map interacting mechanics and investigate the consequences of changing shared rules | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] |
-| Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] |
-| Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] |
-| Expand a working activity into a sustainable family of content | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]] |
-| Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
-| Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] |
+| Sort ideas into a coherent vision and identify what's still unknown | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |
+| Stress-test a pitch before committing to production | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] |
+| Investigate a design assumption before committing development resources | [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook\|Prototype Planning & Evaluation Workbook]] |
+| Map interacting mechanics and investigate the consequences of changing shared rules | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook\|Systems & Dependencies Workbook]] |
+| Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook\|Feature Design & Specification Workbook]] |
+| Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook\|Playtest Planning & Iteration Workbook]] |
+| Expand a working activity into a sustainable family of content | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook\|Content Design & Scaling Workbook]] |
+| Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
+| Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 
 ## Workbooks by development stage
 
@@ -121,15 +121,15 @@ You don't need nine separate documents for every project. A small prototype may 
 
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
-| Living Context Brief | Intent, boundaries and unresolved question | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] |
-| Concept Stress-Test Brief | Risk, prediction and decision criteria | [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] |
-| Prototype Evaluation Brief | Tested conditions, limitations and candidate rules | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] |
-| Feature Design Specification | Shared rules, open decisions and acceptance cases | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] |
-| Systems Dependency Brief | Affected relationships, invariants and combination cases | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]] |
-| Playtest & Iteration Brief | Observations, evidence limits and next decision | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
-| Content Design Framework | Supported content, coverage and workflow obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
-| Mid-Dev Design Health Brief | Diagnosis, decisions, unresolved risks and regression evidence | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] |
-| Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump|Unfiltered Ideation & The Context Dump]] |
+| Living Context Brief | Intent, boundaries and unresolved question | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] |
+| Concept Stress-Test Brief | Risk, prediction and decision criteria | [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook\|Prototype Planning & Evaluation Workbook]] |
+| Prototype Evaluation Brief | Tested conditions, limitations and candidate rules | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook\|Feature Design & Specification Workbook]] |
+| Feature Design Specification | Shared rules, open decisions and acceptance cases | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook\|Systems & Dependencies Workbook]] |
+| Systems Dependency Brief | Affected relationships, invariants and combination cases | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook\|Content Design & Scaling Workbook]] |
+| Playtest & Iteration Brief | Observations, evidence limits and next decision | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
+| Content Design Framework | Supported content, coverage and workflow obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
+| Mid-Dev Design Health Brief | Diagnosis, decisions, unresolved risks and regression evidence | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
+| Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |
 
 These are possible handoffs, not a required sequence. A feature contract may be needed before a prototype; a systemic question may precede an individual feature. Return to whichever record owns the decision when evidence changes it.
 

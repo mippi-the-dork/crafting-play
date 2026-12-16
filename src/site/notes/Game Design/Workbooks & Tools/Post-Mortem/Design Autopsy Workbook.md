@@ -4,7 +4,7 @@
 
 > **Status: Needs Polish.** Run the diagnostics as questions, not verdicts. The sample tables and percentages are teaching examples. Label observations, hypotheses, confirmed findings and proposals separately. External teardowns cannot establish internal production causes or private telemetry.
 
-# How to Use This Workbook
+## How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Forensic Approach
 
@@ -135,7 +135,7 @@ If the follow-up was never run, record the lesson as a hypothesis rather than a 
 
 The autopsy is ready to hand off when its conclusions distinguish observations from interpretations, its recommendations state their applicability, and unresolved questions have a next action or an explicit reason for deferral.
 
-# Phase 1: Core Fantasy & Load-Bearing Wins
+## Phase 1: Core Fantasy & Load-Bearing Wins
 
 ### Step 1: Concept Guardrail
 

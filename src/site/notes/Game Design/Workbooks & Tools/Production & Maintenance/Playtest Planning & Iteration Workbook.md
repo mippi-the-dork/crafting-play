@@ -4,7 +4,7 @@
 
 > **Status: Needs Polish.** This workbook guides a formative playtest and design iteration. All participant records, builds, counts and outcomes in the worked example are invented for instruction. They are not findings from human participants or universal acceptance thresholds.
 
-# How to Use This Workbook
+## How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Evidence-Driven Iteration
 
@@ -91,7 +91,7 @@ This is not a requirement to use stealth mechanics. The same process can investi
 
 The prediction concerns comprehension, not completion alone. Use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|Research Questions and Design Hypotheses]] to sharpen the question.
 
-# Phase 1: Deconstructing the Design Question
+## Phase 1: Deconstructing the Design Question
 
 ### Step 1: Concept Guardrail
 
@@ -162,7 +162,7 @@ A player who waits could be confused or deliberately cautious. A neutral predict
 - Limits of the investigation:
 ```
 
-# Phase 2: Test Design & Participant Selection
+## Phase 2: Test Design & Participant Selection
 
 ### Step 1: Concept Guardrail
 
@@ -250,7 +250,7 @@ For a repeated within-participant task, vary order when appropriate and use comp
 - Deviations that invalidate the comparison:
 ```
 
-# Phase 3: Observation & Evidence Capture
+## Phase 3: Observation & Evidence Capture
 
 ### Step 1: Concept Guardrail
 
@@ -341,7 +341,7 @@ If two observers disagree, preserve both interpretations alongside the shared ob
 
 Copy one entry per session or important observation. Keep personal identifiers out of the shared design brief unless there is a justified and approved reason to include them.
 
-# Phase 4: Diagnosis & Prioritizing the Change
+## Phase 4: Diagnosis & Prioritizing the Change
 
 ### Step 1: Concept Guardrail
 
@@ -424,7 +424,7 @@ If the issue is missing information, preserve the detection rules and improve co
 - Rejected or deferred alternatives:
 ```
 
-# Phase 5: Controlled Iteration & Revalidation
+## Phase 5: Controlled Iteration & Revalidation
 
 ### Step 1: Concept Guardrail
 
@@ -492,7 +492,7 @@ A cue that explicitly reveals the best crossing time might increase completion w
 - Decision status / next review:
 ```
 
-# Master Deliverable: The Playtest & Iteration Brief
+## Master Deliverable: The Playtest & Iteration Brief
 
 ### How to Synthesize Your Results
 

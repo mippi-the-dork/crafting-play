@@ -4,7 +4,7 @@
 
 > **Status: Needs Polish.** This is a Crafting Play workbook for concept validation. The thresholds and worked example are illustrative, not validated diagnostic cutoffs.
 
-# How to Use This Workbook
+## How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Architectural Stress-Test
 
@@ -111,7 +111,7 @@ Choose the version and the interpretation in advance. If neither provides readab
 
 When a playable build exists, unresolved questions and observed problems go to [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision\|the health check worksheet]].
 
-# Phase 1: Unpacking the Raw Pitch (Deconstruction)
+## Phase 1: Unpacking the Raw Pitch (Deconstruction)
 
 ### Step 1: Concept Guardrail
 
@@ -207,7 +207,7 @@ Copy the block into your notes with your current assumptions, decisions and ques
 - **When to revisit:**
 ```
 
-# Phase 2: Player Fantasy & Motivation Alignment
+## Phase 2: Player Fantasy & Motivation Alignment
 
 ### Step 1: Concept Guardrail
 
@@ -310,7 +310,7 @@ Record the intended fantasy, pacing choice and remaining uncertainties in the te
 - **When to revisit:**
 ```
 
-# Phase 3: Hybridization & Collision Matrix
+## Phase 3: Hybridization & Collision Matrix
 
 ### Step 1: Concept Guardrail
 
@@ -420,7 +420,7 @@ Record the candidate interaction rules and the tests you need to run. Leave unve
 - **When to revisit:**
 ```
 
-# Phase 4: The 80/20 Innovation Budget
+## Phase 4: The 80/20 Innovation Budget
 
 ### Step 1: Concept Guardrail
 
@@ -508,7 +508,7 @@ Copy the block into your notes after deciding which innovations to test, retain 
 - **When to revisit:**
 ```
 
-# Phase 5: Minimum Viable Genre (MVG) Scope Stress-Test
+## Phase 5: Minimum Viable Genre (MVG) Scope Stress-Test
 
 ### Step 1: Concept Guardrail
 
@@ -623,7 +623,7 @@ When the team agrees on a testable scope, copy the block. Record the hypothesis,
 - **When to revisit:**
 ```
 
-# Master Deliverable: The Complete Preproduction Brief
+## Master Deliverable: The Complete Preproduction Brief
 
 ### How to Synthesize Your Results
 

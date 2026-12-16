@@ -4,7 +4,7 @@
 
 > **Status: Needs Polish.** Use these diagnostics to find the next test or decision. Thresholds and sample inputs are illustrative, not universal production standards. Record the build, evidence, target behavior, owner, review plan and acceptance test for each change.
 
-# How to Use This Workbook
+## How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Mid-Dev Reality Check
 
@@ -124,7 +124,7 @@ Record the build, conditions, observed result and evidence for each check. If th
 
 Before handing off the health brief, identify which decisions are supported, which require another test, and which are deferred with an owner and reason. Revisit the original experience goal whenever the proposed recovery would remove a meaningful decision.
 
-# Phase 1: Core Loop & Playtest Reception Audit
+## Phase 1: Core Loop & Playtest Reception Audit
 
 ### Step 1: Concept Guardrail
 
@@ -230,7 +230,7 @@ Once Phase 1 is validated and resolved, copy the code block below into your team
 
 
 
-# Phase 2: Hybridization Friction & Cognitive Overload Diagnostic
+## Phase 2: Hybridization Friction & Cognitive Overload Diagnostic
 
 ### Step 1: Concept Guardrail
 
@@ -338,7 +338,7 @@ Once Phase 2 is resolved, copy the code block below into your team's project wor
 
 
 
-# Phase 3: Design Debt & Parasite Feature Elimination
+## Phase 3: Design Debt & Parasite Feature Elimination
 
 ### Step 1: Concept Guardrail
 
@@ -434,7 +434,7 @@ Once Phase 3 is completed, copy the code block below into your team's project wo
 
 
 
-# Phase 4: The Surgical Cut & Dependency Matrix
+## Phase 4: The Surgical Cut & Dependency Matrix
 
 ### Step 1: Concept Guardrail
 
@@ -533,7 +533,7 @@ Once Phase 4 is resolved, copy the code block below into your team's project wor
 
 
 
-# Phase 5: Production Choke Points & Alpha Hardening
+## Phase 5: Production Choke Points & Alpha Hardening
 
 ### Step 1: Concept Guardrail
 
@@ -632,7 +632,7 @@ Once Phase 5 is resolved, copy the code block below into your team's project wor
 
 
 
-# Master Deliverable: The Mid-Dev Design Health Brief
+## Master Deliverable: The Mid-Dev Design Health Brief
 
 ### How to Synthesize Your Diagnostic Results
 

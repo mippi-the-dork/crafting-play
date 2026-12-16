@@ -4,7 +4,7 @@
 
 > **Status: Needs Polish.** This workbook guides the design and sustainable expansion of a content family. Its case study, costs and acceptance criteria are fictional teaching examples, not measured studio throughput or player findings.
 
-# How to Use This Workbook
+## How to Use This Workbook
 
 ### 1. Purpose & Mindset: Scaling the Experience
 
@@ -94,7 +94,7 @@ The paper exercise is a deliberately small model of the route decisions. It does
 
 If you can't describe what differs between the content pieces without listing their asset names, begin by clarifying the intended variation. A different visual identity may be the purpose, but say so explicitly.
 
-# Phase 1: The Content Promise & Meaningful Variation
+## Phase 1: The Content Promise & Meaningful Variation
 
 ### Step 1: Concept Guardrail
 
@@ -169,7 +169,7 @@ Use [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Sp
 - Supporting evidence / assumptions:
 ```
 
-# Phase 2: Reusable Foundations & Legal Combinations
+## Phase 2: Reusable Foundations & Legal Combinations
 
 ### Step 1: Concept Guardrail
 
@@ -264,7 +264,7 @@ Create a second piece with the same primitives and no new code. If it requires e
 - Tool and implementation dependencies:
 ```
 
-# Phase 3: Coverage, Progression & Repetition
+## Phase 3: Coverage, Progression & Repetition
 
 ### Step 1: Concept Guardrail
 
@@ -371,7 +371,7 @@ Use [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning &
 - Coverage gaps / next investigation:
 ```
 
-# Phase 4: Authoring Capacity & Sustainable Scale
+## Phase 4: Authoring Capacity & Sustainable Scale
 
 ### Step 1: Concept Guardrail
 
@@ -488,7 +488,7 @@ If W2 and W4 are essential to the player promise, the four-piece plan is insuffi
 - Unresolved staffing and delivery dependencies:
 ```
 
-# Phase 5: Representative Acceptance & Expansion Review
+## Phase 5: Representative Acceptance & Expansion Review
 
 ### Step 1: Concept Guardrail
 
@@ -577,7 +577,7 @@ Use [[Game Design/Game Design Production and Collaboration/Milestones and Readin
 - Approval scope / next review:
 ```
 
-# Master Deliverable: The Content Design Framework
+## Master Deliverable: The Content Design Framework
 
 ### How to Synthesize Your Results
 

@@ -13340,7 +13340,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump.md": {
-    "sha256": "375b117ce49eaae9d634b2e32512ecee6d85d5c4e76fe59f6614c8c614b4c913",
+    "sha256": "a760c481ed1460ef859a99aa5c1cead6a804ca0f5b841190737f1526cf6a4b64",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13364,12 +13364,12 @@
       "readability": "Source headings, instructions, templates and example handoff reviewed; rendered inspection pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
       "integration": "Pass 280 collection review: 17 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
       "references": "Original workbook and fictional examples, no external attributed research claims.",
-      "presentation": "Rebound after template usability edits; rendered review pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "Stated workbook scope includes inputs, process, output, illustrative example and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook.md": {
-    "sha256": "59ad6085412335f019ff682b8ee15ddaeaa94bd23bae341675a9cf36975aa0f4",
+    "sha256": "02c3533f805cf1e6c505c3598daddb16e43dbc2187adfc7a41b169379ad5e8f2",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13393,12 +13393,12 @@
       "readability": "Source headings, instructions, templates and example handoff reviewed; rendered inspection pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
       "integration": "Pass 280 collection review: 39 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
       "references": "1 HTTP occurrences inventoried; Fullerton and Guardiola attribution require independent bibliographic verification. Pass 282 public publisher/AAAI listing metadata checked; Fullerton and Swink destinations updated where applicable. Full book text not reviewed; publication-year convention for Swink (2008 release/2009 copyright) retained pending edition-level reconciliation.",
-      "presentation": "Rebound after template usability edits; rendered review pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "Stated workbook scope includes inputs, process, output, illustrative example and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook.md": {
-    "sha256": "b3f0ea6829cb31808fccc19af07b6c8e1257c56261ec0e879ffb04b5952e2048",
+    "sha256": "840aabddcf9b0c62b7e6a1f4a17ee22dee8b2dd1f8f506f47e5c7aa2bc54f89d",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13422,12 +13422,12 @@
       "readability": "Source headings, templates and new worked example reviewed; rendered review pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
       "integration": "Pass 280 collection review: 32 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
       "references": "1 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending. Pass 282 public publisher/AAAI listing metadata checked; Fullerton and Swink destinations updated where applicable. Full book text not reviewed; publication-year convention for Swink (2008 release/2009 copyright) retained pending edition-level reconciliation.",
-      "presentation": "Rebound after template usability edits; rendered review pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "Includes purpose, prerequisites, guided diagnostics, templates, worked example, completion criteria and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook.md": {
-    "sha256": "2555282c2ceaa0900bcbab3bd37b92c8b9e47c3e4d2611e50660b43df8af5bae",
+    "sha256": "5237ad50ef65fe799ffee4ab3e86951771d28b4ff386d72c170ed2a0f914fb52",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13451,12 +13451,12 @@
       "readability": "Source headings, templates and new worked example reviewed; rendered review pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
       "integration": "Pass 280 collection review: 24 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
       "references": "2 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending. Pass 282 public publisher/AAAI listing metadata checked; Fullerton and Swink destinations updated where applicable. Full book text not reviewed; publication-year convention for Swink (2008 release/2009 copyright) retained pending edition-level reconciliation.",
-      "presentation": "Rebound after template usability edits; rendered review pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "Includes purpose, prerequisites, guided diagnostics, templates, worked example, completion criteria and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "39eda2fabc722026906894c281893bb8c6f19445ff217e047e24e7add1b6a4c0",
+    "sha256": "bba3766b4f4aa043700974008b979fbf2c695a99c53c9b253ebae5a9a6009427",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13480,12 +13480,12 @@
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
       "integration": "Pass 280 collection review: 38 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
-      "presentation": "Capture request rebound after collection navigation changes; rendered review pending.",
+      "presentation": "Capture request rebound after collection navigation changes; rendered review pending. Pass 285 source correction: escaped all 18 table wiki aliases; destinations matched against the nine registered workbook paths. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "All nine current workbooks represented; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
-    "sha256": "00ed2849cef9ad28e30fb16642e1708ac53c1103c806e727d29b5f8fa3131d7f",
+    "sha256": "ec27c8bc03c443106470a1671f4c323a597cf1e47f6a5076144d69d5d06f44f7",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13509,12 +13509,12 @@
       "readability": "Compared all four original workbook sources; matched diagnostic heading levels and added explicit mindset anchors, clarified table baselines. Rendered review pending.",
       "integration": "24/24 wiki occurrences reconciled; directory quick worksheet heading text unchanged.",
       "references": "Original instructional examples and contextual internal links; no external attributed claims.",
-      "presentation": "Rebound after template usability edits; rendered review pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "All five phases and synthesis, worked candidate, boundaries, owner and handoff included; independent use pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook.md": {
-    "sha256": "15f7c49b916e9c29a1de40af334307f94eb0a271f07590aaf81e7af14761aa79",
+    "sha256": "1da92bece8c0b2f24e8994fc0ccc4b9e4bd20beabedc3bb4de631719a302e18b",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13538,12 +13538,12 @@
       "readability": "Uses established diagnostic hierarchy, explicit mindset and concise tables; direct rendered review pending.",
       "integration": "16/16 wiki occurrences matched to current registry; no section links within workbook; directory quick heading checked.",
       "references": "Original instructional examples, internal chapter links, no external attributed claims.",
-      "presentation": "Rebound after template usability edits; rendered review pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "Complete five-phase workflow with master artifact, filled example, ownership, limitations and handoff."
     }
   },
   "Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook.md": {
-    "sha256": "8de74761e64cdb41eaf238071edc4276a6f2d717dd40231b4410d595d023cb9d",
+    "sha256": "db786ed4ebdfa3e80bd2622903fa7847e11585ec70687f047747be15a2308fd1",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13567,12 +13567,12 @@
       "readability": "Established diagnostic hierarchy, mindset, compact tables and vertical Mermaid; direct rendered review pending.",
       "integration": "15/15 internal occurrences matched to current registry; directory quick heading checked.",
       "references": "Original instructional examples and internal links; no external attributed claims.",
-      "presentation": "Rebound after template usability edits; rendered review pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "Five-phase workflow with master artifact, worked case, explicit disposition, owner and remaining risks."
     }
   },
   "Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook.md": {
-    "sha256": "ff81bc50437c5fd0bed7d091afb6ff5602917aaf8e2b64f1813acd2782d2e4b0",
+    "sha256": "39fddd68f1c72308cadaa624d9f49605ad304778b21d42fed3eed1aef4a17cd9",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13596,12 +13596,12 @@
       "readability": "Established diagnostic hierarchy, compact tables, vertical Mermaid; direct rendered review pending.",
       "integration": "16/16 internal occurrences matched to current registry; directory quick heading checked.",
       "references": "Original instructional examples and internal chapter links; no external attributed claims.",
-      "presentation": "Rebound after template usability edits; rendered review pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "Five-phase workflow with master artifact, filled case, explicit ownership, limitations and decision record."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook.md": {
-    "sha256": "1b474dd573d5af063f1d4a4c7daf5677e8803c2bac7aebf277cdc83035e6a371",
+    "sha256": "248736c5f822a2dd1bde64ea6e2ac905fb4d41c00f655b5f4960d196b2ae5c4f",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13625,7 +13625,7 @@
       "readability": "Established diagnostic hierarchy, compact tables, vertical Mermaid; direct rendered review pending.",
       "integration": "21/21 wiki occurrences matched to current registry; directory quick heading checked.",
       "references": "Original instructional examples and internal links; no external attributed claims.",
-      "presentation": "Rebound after template usability edits; rendered review pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
       "completeness": "Five-phase workflow, master artifact, worked case, ownership, limits and handoff included."
     }
   }

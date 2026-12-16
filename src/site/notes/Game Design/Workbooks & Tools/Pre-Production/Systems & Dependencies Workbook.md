@@ -4,7 +4,7 @@
 
 > **Status: Needs Polish.** This workbook guides an audit of interacting gameplay systems. Its worked case is fictional, and its numerical rules are teaching examples. Results from its paper model establish properties of that model, not player enjoyment or production readiness.
 
-# How to Use This Workbook
+## How to Use This Workbook
 
 ### 1. Purpose & Mindset: Designing the Relationships
 
@@ -96,7 +96,7 @@ The worked paper model uses abstract turns and fully visible information. It doe
 
 The answer depends on the rules, not on whether the workshop produces enough material during ordinary play. Trace the damaged state before approving the recovery loop.
 
-# Phase 1: System Boundaries & Dependency Mapping
+## Phase 1: System Boundaries & Dependency Mapping
 
 ### Step 1: Concept Guardrail
 
@@ -190,7 +190,7 @@ Use [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game Sta
 - System owners:
 ```
 
-# Phase 2: Shared Rules, Resources & Invariants
+## Phase 2: Shared Rules, Resources & Invariants
 
 ### Step 1: Concept Guardrail
 
@@ -289,7 +289,7 @@ Record the candidate before implementing it. The following phases retain the ori
 - Boundary cases:
 ```
 
-# Phase 3: Feedback Loops & Cascading Consequences
+## Phase 3: Feedback Loops & Cascading Consequences
 
 ### Step 1: Concept Guardrail
 
@@ -373,7 +373,7 @@ The candidate also creates a different player decision: give up a signal interva
 - Remaining uncertainty / next test:
 ```
 
-# Phase 4: Emergent Interactions & Combination Testing
+## Phase 4: Emergent Interactions & Combination Testing
 
 ### Step 1: Concept Guardrail
 
@@ -472,7 +472,7 @@ Record the affected systems and test the change in contrasting contexts. Use [[G
 - Combination tests and evidence:
 ```
 
-# Phase 5: Change Propagation & Integration Review
+## Phase 5: Change Propagation & Integration Review
 
 ### Step 1: Concept Guardrail
 
@@ -565,7 +565,7 @@ If the structural change survives the review, use [[Game Design/Workbooks & Tool
 - Approval scope / open questions / next review:
 ```
 
-# Master Deliverable: The Systems Dependency Brief
+## Master Deliverable: The Systems Dependency Brief
 
 ### How to Synthesize Your Results
 

@@ -4,7 +4,7 @@
 
 > **Status: Needs Polish.** This workbook guides you through specifying a playable feature. Its case study and numerical values are fictional teaching examples, not validated tuning targets or evidence from a shipped game.
 
-# How to Use This Workbook
+## How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Player-Facing Contract
 
@@ -95,7 +95,7 @@ Choose one action with a meaningful outcome. Write enough of the rule that anoth
 
 The distance and charge rules are illustrative. The two commitment interpretations are both mechanically possible, but they create different opportunities for risk and recovery. If the team hasn't decided which experience it wants, don't disguise that uncertainty by writing "consume charge on use."
 
-# Phase 1: Intent & Feature Boundaries
+## Phase 1: Intent & Feature Boundaries
 
 ### Step 1: Concept Guardrail
 
@@ -178,7 +178,7 @@ Ask level design which existing placements assume a different movement model. If
 - Evidence or assumptions supporting scope:
 ```
 
-# Phase 2: Observable Behavior & State
+## Phase 2: Observable Behavior & State
 
 ### Step 1: Concept Guardrail
 
@@ -282,7 +282,7 @@ On a solo project, write expected outcomes from the spec, put the document aside
 - Unresolved behavior / owner:
 ```
 
-# Phase 3: Interactions & Exceptions
+## Phase 3: Interactions & Exceptions
 
 ### Step 1: Concept Guardrail
 
@@ -368,7 +368,7 @@ For a different genre, a crafting queue may reserve ingredients while an item is
 - Affected content and integration cases:
 ```
 
-# Phase 4: Acceptance & Interpretation
+## Phase 4: Acceptance & Interpretation
 
 ### Step 1: Concept Guardrail
 
@@ -457,7 +457,7 @@ For supported configurations, agree which differences may affect the result. A d
 - Follow-up decision:
 ```
 
-# Phase 5: Ownership & Handoff
+## Phase 5: Ownership & Handoff
 
 ### Step 1: Concept Guardrail
 
@@ -534,7 +534,7 @@ For a local change to a cue asset, review whether the required information remai
 - Change notification and next review:
 ```
 
-# Master Deliverable: The Feature Design Specification
+## Master Deliverable: The Feature Design Specification
 
 ### How to Synthesize Your Results
 

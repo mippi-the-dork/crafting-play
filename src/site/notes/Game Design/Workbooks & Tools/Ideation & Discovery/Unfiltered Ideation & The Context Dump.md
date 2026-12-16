@@ -11,7 +11,7 @@ The trick is to get the ideas out of your head before you decide what to build. 
 Use this worksheet to capture raw concepts, then sort them into a brief that tells collaborators what the game is trying to be and what's still unknown.
 
 
-> ### **Worksheet Objectives**
+> ## **Worksheet Objectives**
 > 
 > 1. **Externalize High-Level Vision:** Turn abstract "maybe" ideas into documented design intent.
 >     

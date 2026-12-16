@@ -4,7 +4,7 @@
 
 > **Status: Needs Polish.** This workbook guides the planning, construction and evaluation of design prototypes. The example rules, costs and review criteria are illustrative. The worked paper model can be reproduced; its results are not human playtest findings or evidence of production readiness.
 
-# How to Use This Workbook
+## How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Cheapest Credible Experiment
 
@@ -91,7 +91,7 @@ We'll start with a pencil-and-paper model. You don't need an engine or a printed
 
 Start with the paper route model. If the rules don't create meaningful alternatives, a prettier vehicle won't solve that structural problem. If the model produces promising alternatives, the playable gym may be the next useful artifact. The first test doesn't establish that driving the vehicle feels good.
 
-# Phase 1: Load-Bearing Assumptions & Decision Scope
+## Phase 1: Load-Bearing Assumptions & Decision Scope
 
 ### Step 1: Concept Guardrail
 
@@ -165,7 +165,7 @@ Separate the work required for the experiment from the work that would be justif
 - Scope of any resulting approval:
 ```
 
-# Phase 2: Prototype Fidelity & Artifact Selection
+## Phase 2: Prototype Fidelity & Artifact Selection
 
 ### Step 1: Concept Guardrail
 
@@ -241,7 +241,7 @@ Do not change the battery economy and spatial presentation simultaneously if you
 - Next fidelity question:
 ```
 
-# Phase 3: Minimum Test Fixture & Functional Contract
+## Phase 3: Minimum Test Fixture & Functional Contract
 
 ### Step 1: Concept Guardrail
 
@@ -353,7 +353,7 @@ If you're comparing resource costs, preserve the route layout, reward values and
 - Defects / repaired version / invalidated results:
 ```
 
-# Phase 4: Evidence, Evaluation & Interpretation
+## Phase 4: Evidence, Evaluation & Interpretation
 
 ### Step 1: Concept Guardrail
 
@@ -454,7 +454,7 @@ Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Tra
 - Evidence location and limitations:
 ```
 
-# Phase 5: Retain, Revise, Abandon or Increase Fidelity
+## Phase 5: Retain, Revise, Abandon or Increase Fidelity
 
 ### Step 1: Concept Guardrail
 
@@ -531,7 +531,7 @@ Use the [[Game Design/Game Design Production and Collaboration/Feature Handoff a
 - Approval scope / revisit condition:
 ```
 
-# Master Deliverable: The Prototype Evaluation Brief
+## Master Deliverable: The Prototype Evaluation Brief
 
 ### How to Synthesize Your Results
 
