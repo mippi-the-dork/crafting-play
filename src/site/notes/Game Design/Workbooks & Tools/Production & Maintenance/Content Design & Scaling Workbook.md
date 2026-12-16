@@ -119,7 +119,7 @@ Use [[Game Design/Procedural Content Design/Meaningful Variation and Repetition|
 | Introduce | Read the powered route's cost and compare it with ordinary travel. |
 | Practice | Repeat the rule in a different location without introducing a new constraint. |
 | Prioritize | Meet a deadline that may make spending charge necessary. |
-| Evaluate an optional reward | Consider whether a detour's reward is worth its time and charge cost. |
+| Evaluate an optional reward | Consider whether a detour's reward is worth its additional time and whether the chosen route's charge cost is justified. |
 | Transfer | Apply the established rule in an unfamiliar combination of conditions. |
 | Provide a change of atmosphere | Change presentation without requiring a different solution. |
 
@@ -202,11 +202,11 @@ The starting charge values are 1 and 2. The objective cards are:
 - **Explore (E):** Reach the exit within 8 time units.
 - **Urgent (U):** Reach the exit within 4 time units.
 
-Every encounter begins with the stated charge, time 0 and no optional reward. The player chooses either route. A route is eligible if the player has enough charge and can reach the exit by the objective's inclusive deadline. An ineligible attempt changes no state. An accepted route spends its charge once and advances time by its listed cost.
+Every encounter begins with the stated charge, time 0 and no optional reward. The player chooses either route. A route without a detour is eligible if the player has enough charge and can reach the exit by the objective's inclusive deadline. Choosing a route for preview does not commit it. Only submitting an eligible combined plan commits its effects.
 
-After choosing an eligible route, the player may take an optional detour before reaching the exit. It costs 2 additional time and no charge, and grants 1 reward point. The detour is available on either route if the resulting total time fits the deadline. The player chooses route and detour together in this paper model. No partial route or detour is resolved if the combined plan is ineligible.
+When preparing the plan, the player may include an optional detour before reaching the exit. It costs 2 additional time and no charge, and grants 1 reward point. The detour is available on either route if the resulting total time fits the deadline. The player chooses route and detour together in this paper model. No partial route or detour is resolved if the combined plan is ineligible. An accepted plan spends the route's charge once, advances time by the combined cost and grants the optional reward once if included.
 
-The encounter ends on arrival. Record time, remaining charge and reward. Remaining charge is intended to carry into later opportunities in the game, but this fixture tests independent encounters from explicit starting values. It does not establish campaign-wide resource balance.
+The encounter ends on arrival; later requests change no state. Record time, remaining charge and reward. Remaining charge is intended to carry into later opportunities in the game, but this fixture tests independent encounters from explicit starting values. It does not establish campaign-wide resource balance.
 
 There are 3 layouts × 2 starting charge values × 2 objective cards = 12 theoretical configurations.
 

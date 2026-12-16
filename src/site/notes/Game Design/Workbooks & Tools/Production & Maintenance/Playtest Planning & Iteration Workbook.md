@@ -111,14 +111,14 @@ An exploratory session asks what happens and why it might matter. A comparison a
 
 | **Candidate explanation** | **Evidence that distinguishes it** |
 |---|---|
-| Preparation cue is misread | Player predicts detection while the sentinel is preparing but not detecting. |
+| Preparation cue is misread | Player identifies the preparation state as active detection, or predicts an immediate detection event before the active state begins. Correctly predicting detection later in a crossing is not evidence of this misunderstanding. |
 | Crossing execution is too demanding | Player correctly predicts the interval but cannot cross it using supported controls. |
 | Player sees no benefit to crossing | Player understands the opportunity but chooses another route for a reason consistent with their goal. |
 | Detection rule is defective | Controlled fixture detects a player outside the agreed detection state or area. |
 
 For LR-01, the question is comprehension of the patrol state. The candidate hypothesis is that separating the preparation and active detection cues will improve unassisted first predictions. The designer will record crossing success separately.
 
-Use a concrete observation criterion: before the first crossing, ask the same neutral question in both versions, "What do you expect the sentinel to do next, and what does that mean for crossing?" Score whether the response identifies both the current state and whether crossing now triggers detection, given the marked crossing lane and the current patrol state. Record the question as an intervention common to both versions. It may itself direct attention toward patrol behavior, so the result doesn't establish spontaneous comprehension.
+Use a concrete observation criterion: before the first crossing, ask the same question in both versions, "What is the sentinel doing now, and what do you expect would happen if you started crossing now?" Record the patrol phase at the prompt as the prediction reference; do not score against the phase at the end of the response. Score whether the answer identifies the current state and predicts whether a full crossing starting at that reference would overlap active detection. If the reference phase cannot be established, mark the prediction unscorable. Record the question as an intervention common to both versions. It may itself direct attention toward patrol behavior, so the result doesn't establish spontaneous comprehension.
 
 For this invented exercise, plan four independent first-time participants per version. The candidate continuation criterion is at least three scorable predictions per version, at least 75% correct in B and a higher observed proportion than A. If fewer than three are scorable in either version, the fixture fails, or the comparison conditions differ materially, record the comparison as inconclusive. Even if the criterion is met, retain the candidate for another test, not final approval. These thresholds are local planning choices, not statistical significance tests or recommended sample sizes.
 
@@ -286,7 +286,7 @@ The table below is a teaching dataset for eight planned first-time sessions. Eac
 |---|---|---|
 | A01 / A | Correct | Unassisted success |
 | A02 / A | Incorrect | Detected; mistimed start |
-| A03 / A | Incorrect | Assisted success after explanation |
+| A03 / A | Incorrect | First attempt detected; assisted success on a later attempt |
 | A04 / A | Correct | Detected; started late after prediction |
 | B01 / B | Correct | Unassisted success |
 | B02 / B | Correct | Unassisted success |
@@ -295,7 +295,7 @@ The table below is a teaching dataset for eight planned first-time sessions. Eac
 
 This invented dataset assumes the fixture passed and conditions were comparable. B04 is not a failed prediction or a failed crossing. A03's initial prediction is independently scorable because it occurred before the explanation; its later success is assisted. A04 and B03 demonstrate that a correct prediction does not ensure successful execution.
 
-Record the sequence behind the row. For B03, the fictional record might read: at the observation point the sentinel is turned away; participant correctly predicts a safe start; participant hesitates until the preparation state; then starts crossing and is detected. The interpretation that hesitation caused the late start is provisional. The record supports investigating decision timing; it doesn't establish why the participant hesitated.
+Record the sequence behind the row. For B03, the fictional record might read: at the observation point the sentinel is turned away; participant correctly predicts a safe start; participant hesitates until the preparation state; then starts crossing and is detected. The observed delay precedes the late start. Whether uncertainty, deliberate caution or another factor explains the delay is provisional. The record supports investigating decision timing; it doesn't establish why the participant hesitated.
 
 #### Red Flag Diagnostic 3.1: The Moderator's Solution
 

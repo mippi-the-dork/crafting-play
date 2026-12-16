@@ -83,7 +83,7 @@ Choose one action with a meaningful outcome. Write enough of the rule that anoth
 | Field | Candidate entry |
 |---|---|
 | Intended experience | Read the terrain and decide which gap is worth crossing. |
-| Eligibility | Grounded, one or more charges, eligible anchor within 12 m and clear traversal corridor. |
+| Eligibility | Ready, grounded, one or more charges, eligible anchor within 12 m inclusive, clear traversal corridor and available landing point. |
 | Commitment point | Spend one charge when the traversal request is accepted. |
 | Accepted result | Enter Traversing and move toward the selected anchor's landing point. |
 | Rejected result | No traversal and no charge spent. |
@@ -249,6 +249,9 @@ Test the smallest change in conditions that should alter the result. For the exa
 | Baseline, anchor at 12.1 m | Rejected; Ready, 1 charge |
 | Baseline, 0 charges | Rejected; Ready, 0 charges |
 | Baseline, obstructed corridor | Rejected; Ready, 1 charge |
+| Baseline, not grounded | Rejected; Ready, 1 charge |
+| Baseline, landing unavailable | Rejected; Ready, 1 charge |
+| Baseline, anchor not eligible | Rejected; Ready, 1 charge |
 | Traversing, 2 remaining charges, repeat request | No new traversal; 2 charges |
 
 In this table, the first row is the baseline. Every Baseline row changes only the stated condition; the 12.1 m distance does not carry into the zero-charge or obstruction cases. Assume the anchor is eligible and the landing available unless the case says otherwise.
@@ -386,7 +389,7 @@ The feature designer defines the expected behavior. QA determines appropriate ve
 
 | **Fixture / action** | **Required assertions** |
 |---|---|
-| Ready, grounded, 1 charge, valid anchor at 12 m; activate | Traversing; charge 0; selected anchor locked |
+| Ready, grounded, 1 charge, eligible anchor at 12 m, clear corridor and available landing; activate | Traversing; charge 0; selected anchor locked |
 | Baseline at 12.1 m; activate | Ready; charge 1; rejection communicated |
 | Accepted attempt; repeat activation | No duplicate movement or payment |
 | Accepted attempt; new obstruction | No passage through obstruction; safe recovery; no refund |

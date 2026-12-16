@@ -227,7 +227,7 @@ The following rules define the paper fixture used throughout the workbook. They 
 | Storm | Adds 1 flood unit at resolution. |
 | Terminal state | At flood 6, no further interval may begin. |
 
-For this fixture, an interval is a deliberate discrete turn rather than real time. At its beginning, the player may request a repair. A valid repair commits immediately and supplies the restored capacity for the allocation in that interval. An invalid repair changes nothing. The player then submits an allocation. An over-capacity allocation is rejected, without resolving the interval. An empty allocation is legal and advances the interval.
+For this fixture, an interval is a deliberate discrete turn rather than real time. For each interval, the repair opportunity precedes allocation; an invalid request can be corrected without advancing time. A successful repair cannot be repeated, because the generator is now Healthy. At its beginning, the player may request a repair. A valid repair commits immediately and supplies the restored capacity for the allocation in that interval. An invalid repair changes nothing. The player then submits an allocation. An over-capacity allocation is rejected, without resolving the interval. An empty allocation is legal and advances the interval.
 
 Once accepted, apply workshop and beacon outputs once, and resolve flood as the previous flood plus 1 storm unit minus 2 if the pump is powered, bounded below by 0 and above by 6. This is a net change at the interval boundary; there is no intermediate failure check before pumping. Check terminal failure after resolution. A repair committed before allocation rejection remains committed. No automatic damage or random event occurs in the paper fixture.
 
@@ -405,6 +405,8 @@ Use [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergenc
 | Pump at flood 5 | Net flood becomes 4; no intermediate terminal failure. |
 | Repair at materials 1 | Rejected; capacity and material unchanged. |
 | Valid repair, rejected allocation | Repair remains committed; no storm or device output yet. |
+| Damaged, flood 4, materials 2; repair, request all devices | Healthy, flood 4, materials 0; allocation rejected, same interval. |
+| Retry that allocation with Pump + Workshop | Healthy, flood 3, materials 1; exactly one interval resolved. |
 
 The order of the pump and storm arithmetic would produce different results at flood 0 if you clamped after each operation. Under the declared net-resolution rule, flood remains 0 when the pump is powered. A rule that processes pumping before the storm and clamps immediately would instead leave flood 1. Neither model is automatically correct; they are different contracts.
 
@@ -503,7 +505,7 @@ Candidate B retains every baseline rule and adds the Critical-only manual salvag
 
 #### Bounded Recovery Comparison
 
-Define recovery for this exercise as reaching a Healthy generator before terminal failure. Use a six-interval horizon and start with zero materials. Compare Critical states across the valid nonterminal flood range.
+Define recovery for this exercise as completing a resolved interval with a Healthy generator and flood below 6. A repair committed before a rejected allocation does not by itself finish the recovery test; the player must still resolve an interval without terminal failure. Use a six-interval horizon and start with zero materials. Compare Critical states across the valid nonterminal flood range.
 
 | **Starting flood** | **Baseline A** | **Candidate B** |
 |---|---|---|

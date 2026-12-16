@@ -373,7 +373,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Desi
 
 #### Phase 4 Audit Table (Floodline Route Evaluation)
 
-The following routes are legal returning examples under A. They are not a list of every legal sequence.
+The following routes are legal returning examples under A. They are not a list of every legal sequence. To check the complete set on paper, branch from D along each affordable connection, subtract the cost and stop a branch on its first return to D or when no affordable move remains. Count each distinct returning sequence once; do not count rejected requests as new route steps or a decision not to depart as a returning route.
 
 | **Route** | **Delivered value** | **Battery left** |
 |---|---:|---:|
@@ -405,7 +405,7 @@ Suppose the design proposes a visible bonus for returning with at least 3 batter
 | D-B-C-D | 12 | 12 |
 | D-A-B-C-D | 15 | 15 |
 
-B still has a maximum combined value of 15. The bonus changes the relative ranking of several routes but does not establish that saving battery is preferable to collecting every site. If the goal were to make the reserve route competitive for a player maximizing this combined score, the 8-value route with 3 battery would need a 7-point bonus to tie the 15-value route, or more than 7 to exceed it. Check all routes before claiming that either is uniquely optimal.
+B still has a maximum combined value of 15. Across all 17 legal returning sequences, the distinct non-dominated (delivered value, battery remaining) pairs in A are (3, 6), (5, 4), (8, 3), (12, 1) and (15, 0). The best delivered value among routes qualifying for the reserve bonus is 8. This comparison excludes declining the expedition, which retains 10 battery but delivers no salvage. The bonus changes the relative ranking of several routes but does not establish that saving battery is preferable to collecting every site. If the goal were to make the reserve route competitive for a player maximizing this combined score, the 8-value route with 3 battery would need a 7-point bonus to tie the 15-value route, or more than 7 to exceed it. Check all routes before claiming that either is uniquely optimal.
 
 A larger bonus may simply reverse the dominant choice. That is why tuning a single payoff is not necessarily sufficient to create the experience. A decision can become interesting through changing circumstances, uncertain costs, future opportunities or different player goals. Each of those additions changes the design question.
 
