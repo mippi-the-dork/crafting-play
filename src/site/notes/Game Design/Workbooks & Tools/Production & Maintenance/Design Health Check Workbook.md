@@ -106,6 +106,22 @@ Suppose the functional check passes. A plausible next test is a cue that communi
 
 This is an illustrative investigation, not a real playtest finding. After the fix, rerun the task with comparable conditions and include a new crossing. When the milestone closes, carry only supported findings into [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook#Quick worksheet: extract a lesson you can reuse\|the autopsy worksheet]].
 
+## Close the decision, not just the task
+
+Carry MW-01 from the concept stress-test into the health card. The original question was whether recommending a lure placement replaces meaningful observation. The current problem is that the player cannot see the creature's response. Don't treat that symptom as evidence that the recommendation is needed.
+
+| Acceptance check | Marsh Warden example |
+|---|---|
+| Functional | The grazer responds to a valid lure placement according to the existing rules |
+| Feedback | The response can be perceived using supported feedback settings |
+| Player experience | The player can explain the response and chooses a crossing independently |
+| Transfer | The player interprets behavior on an unfamiliar crossing |
+| Regression | The cue does not reveal the safest route or change the lure's rules |
+
+Record the build, conditions, observed result and evidence for each check. If the implementation works but the player still cannot interpret the reaction, keep MW-01 open. If the cue reveals the answer, revise the cue rather than declaring the observation problem solved. The implementation task can be complete while the design investigation remains open.
+
+Before handing off the health brief, identify which decisions are supported, which require another test, and which are deferred with an owner and reason. Revisit the original experience goal whenever the proposed recovery would remove a meaningful decision.
+
 # Phase 1: Core Loop & Playtest Reception Audit
 
 ### Step 1: Concept Guardrail

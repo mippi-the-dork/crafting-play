@@ -6010,6 +6010,32 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook.md",
+      "sha256": "03be60223899e914b2db5ba2397fbc187184f48f378f187ba0eb5f4275a6a56c",
+      "url": "/game-design/workbooks-and-tools/production-and-maintenance/design-health-check-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook.md",
+      "sha256": "b33c304b0b48c05f31c33c5ab2f58d80227f5e8b73f2ff0cfb0ea44708cc671e",
+      "url": "/game-design/workbooks-and-tools/post-mortem/design-autopsy-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

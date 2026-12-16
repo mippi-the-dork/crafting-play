@@ -13386,5 +13386,63 @@
       "presentation": "Direct rendered review pending; check tables, templates, diagram and mobile navigation.",
       "completeness": "Stated workbook scope includes inputs, process, output, illustrative example and handoff; real learner completion pending under verification."
     }
+  },
+  "Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook.md": {
+    "sha256": "03be60223899e914b2db5ba2397fbc187184f48f378f187ba0eb5f4275a6a56c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Reviewed diagnostic caveats and fictional evidence; comprehensive attributed model and commercial example verification pending.",
+      "depth": "Five phases covering core loop, cognitive load, design debt, dependencies and production alignment.",
+      "application": "Copy-ready health card, phase entries, acceptance checks and master health brief.",
+      "examples": "Marsh Warden MW-01 functional and experiential acceptance example.",
+      "verification": "Source walkthrough only; independent learner completion and representative project testing pending.",
+      "readability": "Source headings, templates and new worked example reviewed; rendered review pending.",
+      "integration": "27/27 wiki occurrences reconciled against registry and remaining inventory; 3/3 exact section references checked from pinned source.",
+      "references": "1 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending.",
+      "presentation": "Direct rendered review pending; check headings, tables, code templates, callouts and mobile navigation.",
+      "completeness": "Includes purpose, prerequisites, guided diagnostics, templates, worked example, completion criteria and handoff; real learner completion pending under verification."
+    }
+  },
+  "Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook.md": {
+    "sha256": "b33c304b0b48c05f31c33c5ab2f58d80227f5e8b73f2ff0cfb0ea44708cc671e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Reviewed diagnostic caveats and fictional evidence; comprehensive attributed model and commercial example verification pending.",
+      "depth": "Five phases covering design wins, collisions, convention subversion, redesign and transferable lessons.",
+      "application": "Copy-ready lesson card, phase entries, evidence handoff and master autopsy brief.",
+      "examples": "Marsh Warden MW-01 contextual lesson and hypothetical follow-up.",
+      "verification": "Source walkthrough only; independent learner completion and representative project testing pending.",
+      "readability": "Source headings, templates and new worked example reviewed; rendered review pending.",
+      "integration": "21/21 wiki occurrences reconciled against registry and remaining inventory; 3/3 exact section references checked from pinned source.",
+      "references": "2 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending.",
+      "presentation": "Direct rendered review pending; check headings, tables, code templates, callouts and mobile navigation.",
+      "completeness": "Includes purpose, prerequisites, guided diagnostics, templates, worked example, completion criteria and handoff; real learner completion pending under verification."
+    }
   }
 }

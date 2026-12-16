@@ -113,6 +113,26 @@ A useful retrospective records the conditions where something worked or failed, 
 
 This is a sample of how to write a lesson, not proof that one cue works for every audience. Preserve the link to the original question and its test conditions. In the next project, start from the lesson as a hypothesis rather than treating it as a universal rule. See [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump#Quick worksheet: turn an idea into a question\|the idea card]] to capture that hypothesis and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction worksheet]] to test it.
 
+## Carry the evidence into the next project
+
+Return to MW-01. In the context brief, the recommendation was a proposal, not an approved feature. The concept stress-test established a comparison, and the health check separated a working lure from an unreadable reaction. Those records explain why the proposed cue was investigated.
+
+Suppose a follow-up in the fictional build finds that players can interpret the reaction and choose their own placements on an unfamiliar crossing. That supports a contextual lesson, not a universal ban on recommendations.
+
+| Lesson record | Marsh Warden example |
+|---|---|
+| Decision ID | MW-01 |
+| Protected experience | Interpreting animal behavior independently |
+| Intervention | Communicate the grazer's reaction, not the safest route |
+| Supporting evidence | Hypothetical independent placement and explanation on a new crossing |
+| Applicability | Games where observation and inference are part of the challenge |
+| Limit | Explicit recommendations may be appropriate when execution is the intended challenge |
+| Unresolved question | Whether the cue remains readable across supported settings |
+
+If the follow-up was never run, record the lesson as a hypothesis rather than a verified win. Keep the original observation, rejected alternatives and test conditions with the lesson. A future designer should be able to identify what to test again without having to reconstruct the project's history.
+
+The autopsy is ready to hand off when its conclusions distinguish observations from interpretations, its recommendations state their applicability, and unresolved questions have a next action or an explicit reason for deferral.
+
 # Phase 1: Core Fantasy & Load-Bearing Wins
 
 ### Step 1: Concept Guardrail
