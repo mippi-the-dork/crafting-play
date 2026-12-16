@@ -5962,7 +5962,7 @@
     {
       "note": "Game Design/Welcome.md",
       "sha256": "f37d8e7f81a0797a3fd2ef36b02a7dfc84982171b1377d2057fa56904748dbf3",
-      "url": "/game-design/welcome/index.html",
+      "url": "/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",
@@ -5976,6 +5976,32 @@
       "note": "Game Design/Author Notes.md",
       "sha256": "0e4c9692d5a151ee8f3fbb3f44a7a572062c9fc7ea43acfc38f897c0a1e0ec4c",
       "url": "/game-design/author-notes/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump.md",
+      "sha256": "a773b3c3d54d68d66f097abd452df7cf19ac5fc9ee77ace917bec0558c423202",
+      "url": "/game-design/workbooks-and-tools/ideation-and-discovery/unfiltered-ideation-and-the-context-dump/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook.md",
+      "sha256": "5ae299fb9d130f9102e3850b322f697aaacb329c67dd665b2fc8e7ba49e33520",
+      "url": "/game-design/workbooks-and-tools/pre-production/concept-stress-test-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

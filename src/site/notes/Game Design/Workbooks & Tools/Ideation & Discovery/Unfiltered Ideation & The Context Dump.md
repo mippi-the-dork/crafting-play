@@ -241,7 +241,6 @@ Before using your Living Context Brief to write technical specifications, build 
 |---|---|---|
 |**High-Level Clarity**|Can a collaborator or playtester read Section 1 and immediately explain the game's core hook without asking for clarification?|[ ]|
 |**Pillar Actionability**|Does every Design Pillar pass the "Rejection Test"? (Does it provide enough clarity to actively reject an out-of-scope feature?)|[ ]|
-|**Guardrail Strictness**|Are there at least 3 explicit "NOT doing" rules defined to protect scope?|[ ]|
 |**Guardrail Strictness**|Are the important scope exclusions explicit? Three is a useful starting target, not a requirement.|[ ]|
 |**Explicit Bottlenecks**|Are all known "We can't solve X until Y" design dependencies logged with current hypotheses?|[ ]|
 
@@ -260,6 +259,26 @@ Give an important question a short ID so you can find it again when the game cha
 | Status | Testing, accepted, rejected or revisit when dependencies change. |
 
 These are illustrative fields, not extra sign-off requirements. Keep earlier decisions and their reasons, even when you change direction. The same ID can follow the question from a prototype into the health check and finally a post-mortem. This is more useful than rewriting the feature's entire history whenever the game changes.
+
+## Before you hand off the brief
+
+A completed capture session is not a completed design. Sort each important idea into a next action: clarify intent, investigate a dependency, prototype a hypothesis, or leave it out of scope. Record why you chose that action.
+
+Return to Marsh Warden's proposed automatic tracker. Give the question an identifier such as MW-01. The intended experience is interpreting animal behavior, the candidate feature is a placement recommendation, and the uncertainty is whether the recommendation replaces the observation decision. Keep the feature conditional until a test addresses that uncertainty.
+
+| Handoff field | Example |
+|---|---|
+| Question ID | MW-01 |
+| Intended experience | Feel capable of reading the marsh |
+| Current commitment | Keep the lure interaction in the prototype |
+| Unconfirmed proposal | Add a recommended lure placement |
+| Next investigation | Compare behavior clues with and without a recommendation |
+| Owner | Designer |
+| Decision status | Exploring |
+
+Your brief is ready for the next workbook when a collaborator can identify the intended experience, distinguish decisions from proposals, and identify what to investigate next. An unresolved question is acceptable; an unresolved question disguised as an approved feature is not.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|feature ownership]] for assigning decision responsibility.
 
 ## Section 6: Next Steps in the Pipeline
 

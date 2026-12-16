@@ -13328,5 +13328,63 @@
       "presentation": "Direct rendered inspection pending, especially plugin tables and mobile layout.",
       "completeness": "Provides author context, handbook intent, feedback guidance and routes to projects within orientation scope; current external inventory validation pending separately."
     }
+  },
+  "Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump.md": {
+    "sha256": "a773b3c3d54d68d66f097abd452df7cf19ac5fc9ee77ace917bec0558c423202",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Reviewed separation of capture, hypotheses and commitments; corrected contradictory guardrail checklist rows.",
+      "depth": "Covers raw capture, clustering, pillars, scope boundaries and living brief maintenance.",
+      "application": "Copy-ready brief, idea card and explicit next-action handoff.",
+      "examples": "Rust & Shadow worked brief and Marsh Warden MW-01 handoff.",
+      "verification": "Source-based walkthrough only; independent learner completion and representative project testing pending.",
+      "readability": "Source headings, instructions, templates and example handoff reviewed; rendered inspection pending.",
+      "integration": "14/14 wiki occurrences matched against registry or remaining inventory; 3/3 exact sections verified from pinned source.",
+      "references": "Original workbook and fictional examples, no external attributed research claims.",
+      "presentation": "Direct rendered review pending; check tables, templates, diagram and mobile navigation.",
+      "completeness": "Stated workbook scope includes inputs, process, output, illustrative example and handoff; real learner completion pending under verification."
+    }
+  },
+  "Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook.md": {
+    "sha256": "5ae299fb9d130f9102e3850b322f697aaacb329c67dd665b2fc8e7ba49e33520",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Reviewed stated diagnostic thresholds as illustrative heuristics; comprehensive attributed model and example verification pending.",
+      "depth": "Covers five phases of loop deconstruction, fantasy, collisions, innovation and prototype scope.",
+      "application": "Copy-ready phase entries, test card, readiness and decision record.",
+      "examples": "Hybrid tank/strategy/automation pitch and Marsh Warden MW-01 test plan.",
+      "verification": "Source-based walkthrough only; independent learner completion and representative project testing pending.",
+      "readability": "Source headings, instructions, templates and example handoff reviewed; rendered inspection pending.",
+      "integration": "35/35 wiki occurrences matched against registry or remaining inventory; 4/4 exact sections verified from pinned source.",
+      "references": "1 HTTP occurrences inventoried; Fullerton and Guardiola attribution require independent bibliographic verification.",
+      "presentation": "Direct rendered review pending; check tables, templates, diagram and mobile navigation.",
+      "completeness": "Stated workbook scope includes inputs, process, output, illustrative example and handoff; real learner completion pending under verification."
+    }
   }
 }

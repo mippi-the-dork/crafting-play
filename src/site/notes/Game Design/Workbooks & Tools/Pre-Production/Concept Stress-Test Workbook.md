@@ -726,6 +726,25 @@ A promising concept and a production-ready concept are not the same decision. Us
 > [!TIP] Keep unresolved assumptions visible
 > A polished concept brief can hide uncertainty. Keep the open decisions near the proposal rather than moving them into meeting notes the next reviewer may never read.
 
+## Check that the prototype can answer the question
+
+Carry the same MW-01 identifier from the Marsh Warden idea card into the test record. Before running a session, check whether the prototype represents the decision you intend to evaluate.
+
+| Check | Marsh Warden example |
+|---|---|
+| Essential interaction | Observe a grazer, place a lure and choose when to cross |
+| Controlled difference | Show a placement recommendation in B but not A |
+| Functional prerequisite | The creature responds to the same lure in both versions |
+| Evidence | Record prediction, placement choice, crossing outcome and explanation |
+| Transfer | Offer an unfamiliar crossing without a recommendation |
+| Decision rule | Preserve observation if the recommendation replaces the intended reasoning |
+
+If the lure fails to work, that session cannot tell you whether the recommendation helps the player learn. Fix the functional problem and repeat the relevant comparison. If the feature works but players cannot interpret the creature's behavior, investigate feedback before concluding that the core fantasy is weak.
+
+The output of this workbook is a scoped test plan and an explicit decision record, not a requirement to have solved every risk. Mark each risk as ready to test, blocked by a dependency, or deferred with a reason. After a test, record whether the evidence supports, challenges or cannot address the hypothesis. Only then decide whether to retain, revise or remove the proposal.
+
+See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] and [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|feature ownership]].
+
 ## Further Reading
 
 Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press.
