@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "8c4bf36a161578a9584d2f19680e2d6eb813bb277e37bcfd4e10a3020ba812a0",
+      "sha256": "578c6e92aee64e41236733afbaa53b57cc5c3fbe115f323f50224e654c14eed7",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6080,6 +6080,19 @@
       "note": "Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook.md",
       "sha256": "1df28b4d8c77277e193039675511b03bf8f1561b29977f8e9607e90eaa7e9ea6",
       "url": "/game-design/workbooks-and-tools/pre-production/prototype-planning-and-evaluation-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook.md",
+      "sha256": "2488e91a4a6a2a05a5c5cfa9a588f16efce6f9e203ba0cb3f37b5f59c6cee731",
+      "url": "/game-design/workbooks-and-tools/pre-production/systems-and-dependencies-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

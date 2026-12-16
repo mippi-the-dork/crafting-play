@@ -13,6 +13,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Sort ideas into a coherent vision and identify what's still unknown | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump|Unfiltered Ideation & The Context Dump]] |
 | Stress-test a pitch before committing to production | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] |
 | Investigate a design assumption before committing development resources | [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] |
+| Map interacting mechanics and investigate the consequences of changing shared rules | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] |
 | Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] |
 | Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
@@ -47,6 +48,14 @@ Choose the smallest credible experiment, establish its fidelity and functional c
 - Bring: a design promise, unresolved assumption, decision boundary and available test means.
 - Output: a Prototype Evaluation Brief.
 - Start small: [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook#Quick worksheet: choose the smallest credible prototype|Prototype planning card]].
+
+**[[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]]**
+
+Map gameplay relationships, establish shared rules, trace feedback loops and recovery conditions, and evaluate the consequences of a systemic change.
+
+- Bring: intended player decisions, current rules, representative states and known interactions.
+- Output: a Systems Dependency Brief.
+- Start small: [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook#Quick worksheet: trace one gameplay dependency|System interaction card]].
 
 ### Production & Maintenance
 

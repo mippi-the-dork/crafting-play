@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "8c4bf36a161578a9584d2f19680e2d6eb813bb277e37bcfd4e10a3020ba812a0",
+    "sha256": "578c6e92aee64e41236733afbaa53b57cc5c3fbe115f323f50224e654c14eed7",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13472,16 +13472,16 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Prior six descriptions reviewed; added Prototype Planning & Evaluation description checked against manuscript.",
+      "accuracy": "Prior seven descriptions reviewed; added Systems & Dependencies description checked against manuscript.",
       "depth": "Explains stage and problem-based selection, scope, small worksheets and continuity within directory scope.",
       "application": "Direct paths to full workbooks and four copy-ready worksheets.",
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending.",
-      "integration": "23/23 wiki occurrences matched; seven quick routes checked across prior and current passes.",
+      "integration": "26/26 wiki occurrences matched; eight quick routes checked across prior and current passes.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Capture requested at existing 390, 768 and 1440 px viewports; inspect pinned navigation and tables.",
-      "completeness": "All seven current workbooks represented; unpublished candidates excluded."
+      "completeness": "All eight current workbooks represented; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
@@ -13569,6 +13569,35 @@
       "references": "Original instructional examples and internal links; no external attributed claims.",
       "presentation": "Capture requested at 390, 768 and 1440 px; inspect tables, diagram and templates.",
       "completeness": "Five-phase workflow with master artifact, worked case, explicit disposition, owner and remaining risks."
+    }
+  },
+  "Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook.md": {
+    "sha256": "2488e91a4a6a2a05a5c5cfa9a588f16efce6f9e203ba0cb3f37b5f59c6cee731",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Source review of gameplay dependencies, shared rules, feedback and fictional Breakwater contract; independent subject review pending.",
+      "depth": "Five phases cover map, shared rules, cascades, emergence and change impact.",
+      "application": "Quick interaction card, five modular entries, paper model and master dependency brief.",
+      "examples": "Fictional Breakwater A/B with recovery traces, order-sensitive effects and explicit unresolved BW-02.",
+      "verification": "Authoring script checked six recovery starting states over six intervals, Damaged trace, four sequence outcomes and 1344 ordinary single-step baseline/candidate comparisons. No engine, independent learner or human playtest.",
+      "readability": "Established diagnostic hierarchy, compact tables, vertical Mermaid; direct rendered review pending.",
+      "integration": "16/16 internal occurrences matched to current registry; directory quick heading checked.",
+      "references": "Original instructional examples and internal chapter links; no external attributed claims.",
+      "presentation": "Capture requested at 390, 768 and 1440 px; inspect tables, diagram and templates.",
+      "completeness": "Five-phase workflow with master artifact, filled case, explicit ownership, limitations and decision record."
     }
   }
 }
