@@ -716,3 +716,9 @@ Imagine a scavenging game whose separate repair minigame is consuming production
 | Tutorial | Players learn repair | Observe a first-time player |
 
 Removing the feature from the level is not the same as removing every reference to it. Design should specify the expected behavior after the cut. The relevant discipline owners can then assess their changes and test coverage.
+
+## Route the diagnosis into a focused investigation
+
+When the Health Check identifies an unresolved symptom, use the [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] to establish the question, collect evidence and plan a retest. When the agreed fix changes observable feature behavior, use the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] to update its contract and the [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] to trace affected shared rules. If a cut removes a content purpose or teaching situation, use the [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]] to establish what coverage must survive. These are optional routes for specific problems, not additional approval gates.
+
+Return to the [[Game Design/Workbooks & Tools/Workbook Directory|Workbook Directory]] for the full collection.

@@ -754,3 +754,9 @@ Fullerton's book teaches a playcentric, iterative approach that includes player 
 When an assumption needs more than a rough test, use [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|prototypes and vertical slices]] to agree on what evidence would justify moving ahead. [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and readiness gates]] helps turn those findings into a review decision.
 
 [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World topology]] and [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|agent roles]] help test assumptions about the world and its inhabitants before production.
+
+## Move from the stress-test to a working experiment
+
+Take the unresolved assumption and its decision ID into the [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]]. That workbook establishes the artifact, relevant fidelity, functional prerequisites and evidence needed before increasing investment. Use the [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] when the assumption concerns several interacting rules, and the [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] when the test requires observing players. Keep the original risk and evidence criteria visible; don't replace them with a new question without recording why.
+
+Return to the [[Game Design/Workbooks & Tools/Workbook Directory|Workbook Directory]] when a different design problem needs investigation.

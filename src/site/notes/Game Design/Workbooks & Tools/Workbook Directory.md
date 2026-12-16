@@ -115,6 +115,26 @@ Marsh Warden is a fictional game used across the workbook collection. The design
 
 Keep the same question ID when you move between workbooks. Don't copy the entire project history into every new document. Link to the earlier record and add the evidence or decision you need now. The examples are hypothetical; they demonstrate how to maintain the record, not the results of an actual playtest.
 
+## Connect the deliverables without duplicating the work
+
+You don't need nine separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
+
+| When you have... | Carry forward... | Use next when needed |
+|---|---|---|
+| Living Context Brief | Intent, boundaries and unresolved question | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] |
+| Concept Stress-Test Brief | Risk, prediction and decision criteria | [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] |
+| Prototype Evaluation Brief | Tested conditions, limitations and candidate rules | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] |
+| Feature Design Specification | Shared rules, open decisions and acceptance cases | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] |
+| Systems Dependency Brief | Affected relationships, invariants and combination cases | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]] |
+| Playtest & Iteration Brief | Observations, evidence limits and next decision | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
+| Content Design Framework | Supported content, coverage and workflow obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
+| Mid-Dev Design Health Brief | Diagnosis, decisions, unresolved risks and regression evidence | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] |
+| Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump|Unfiltered Ideation & The Context Dump]] |
+
+These are possible handoffs, not a required sequence. A feature contract may be needed before a prototype; a systemic question may precede an individual feature. Return to whichever record owns the decision when evidence changes it.
+
+For Marsh Warden's MW-01, keep one decision record for the recommendation question. The context brief owns the original intent; the prototype and playtest records describe the comparison and its evidence; the feature contract records the currently supported rules; the systems and content records identify affected relationships and placements. If a later observation changes the decision, update its authoritative record and notify the affected owners. A hypothetical outcome in one workbook is not evidence that a real test occurred in another.
+
 ## Use the right kind of practice
 
 The workbooks help you investigate a project of your own. If you want to practice a design skill using an existing scenario, start with [[Game Design/Learning Game Design/Learning Game Design|Learning Game Design]]. If you want to inspect a rule by changing its inputs, use [[Game Design/Learning Game Design/Interactive Design Tools|Interactive Design Tools]].

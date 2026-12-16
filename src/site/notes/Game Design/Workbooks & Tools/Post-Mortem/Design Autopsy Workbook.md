@@ -698,3 +698,9 @@ A teardown can be useful without privileged information about production. Record
 > A mechanic that appears awkward may be the result of a constraint, a deliberate tradeoff or an unrecognized problem. Without contemporary evidence from its creators, treat your account as a design interpretation.
 
 In the brief, record the version, mode and reproduction steps alongside the observation. A recommendation for a different game should state which conditions need to be similar before applying it.
+
+## Carry a lesson into the next project
+
+A supported lesson from an autopsy can inform a new context brief without becoming a universal rule. If it suggests a different feature or content family, retain the conditions under which the original observation was made and identify the new question to investigate. The [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] helps test that question; the [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]] helps establish whether a reusable authoring pattern can support the new content promise.
+
+Return to the [[Game Design/Workbooks & Tools/Workbook Directory|Workbook Directory]] to select the next investigation.

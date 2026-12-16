@@ -378,3 +378,9 @@ flowchart TD
 | Decision | Keep, revise or defer based on what players infer. |
 
 Retain rejected alternatives in the context brief with the reason for rejection. That prevents the next discussion from reopening the same idea without new evidence.
+
+## Choose the next investigation
+
+If the brief contains a concept risk, use the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] to decide what needs testing. If the question and its decision boundary are already clear, use the [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] to choose a suitable experiment. Neither step turns an idea into an approved production commitment.
+
+Return to the [[Game Design/Workbooks & Tools/Workbook Directory|Workbook Directory]] to find the exercise that matches your current question.

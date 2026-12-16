@@ -68,3 +68,8 @@ Problem-based entry prompts: organize ideas; stress-test a pitch; diagnose a pla
 - Pass 280: collection integration and reassessment of remaining candidates.
 
 Sequence may change based on validation, scope overlap and editorial priorities. Continue existing maturity work; don't equate an expanded collection with completed verification.
+
+
+## Pass 280 outcome
+
+Initial five additions completed in passes 274, 276–279; comparative review in 275. Collection integration and remaining candidate reassessment recorded in docs/workbook-collection-integration-review.md. Prioritize existing workbook verification. Balance & Tuning and Player Feedback & Live Iteration are the strongest remaining standalone candidates, not approved publication commitments.
