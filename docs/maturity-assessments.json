@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "1c68ad6be0fdcc82ec09eabd2547c8fa99acb2aa3b0c72dc3052f065c7184e65",
+    "sha256": "ab2f8a5ae6112c1b102a92d74d2bc17029d604fb6f5f71b7487e9d3b6dfb1a3a",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13656,6 +13656,35 @@
       "references": "Original fictional exercise; internal references only, no attributed external research claims.",
       "presentation": "New source registered for presentation review. Rendered links, responsive readability, keyboard, clipboard and theme checks pending.",
       "completeness": "Five-phase workflow, reproducible fixture, conditional diagnostics, master brief, worked example, change ownership, evidence limits and handoff."
+    }
+  },
+  "Game Design/Workbooks & Tools/Production & Maintenance/Player Feedback & Live Iteration Workbook.md": {
+    "sha256": "bac8fae9154e9287b160638bf5c57be59fbab91eb46c2b286218f40b565b129d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Authoring-side review; independent subject review pending.",
+      "depth": "Five phases from baseline through reassessment.",
+      "application": "Eight worksheets, ten protocols and master brief; independent learner completion pending.",
+      "examples": "Five fictional Wayfarer evidence packets and worked brief.",
+      "verification": "23 numerical checks passed; independent learner and production validation pending.",
+      "readability": "Five ordered phases and nine balanced templates; rendered review pending.",
+      "integration": "Eleven unique internal destinations verified; directory discovery, quick card and deliverable routes prepared.",
+      "references": "Original fictional example; internal references only.",
+      "presentation": "Responsive, keyboard, clipboard and rendered link review pending.",
+      "completeness": "Five phases, diagnostics, protocols, worksheets, worked brief and closure checklist."
     }
   }
 }

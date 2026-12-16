@@ -17,6 +17,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook\|Feature Design & Specification Workbook]] |
 | Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook\|Playtest Planning & Iteration Workbook]] |
 | Adjust established parameters and preserve intended option relationships | [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook\|Balance & Tuning Workbook]] |
+| Investigate live feedback and evaluate a bounded intervention | [Player Feedback & Live Iteration Workbook](/game-design/workbooks-and-tools/production-and-maintenance/player-feedback-and-live-iteration-workbook/) |
 | Expand a working activity into a sustainable family of content | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook\|Content Design & Scaling Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
@@ -85,6 +86,14 @@ Define intended option relationships, reproduce a baseline, investigate mechanic
 - Output: a Balance & Tuning Brief.
 - Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook#Quick worksheet: investigate one balance relationship|Balance investigation card]].
 
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Player Feedback & Live Iteration Workbook|Player Feedback & Live Iteration Workbook]]**
+
+Interpret player reports, reconcile population evidence, plan a bounded intervention and review its consequences against protected outcomes.
+
+- Bring: a released experience, versioned evidence, player concerns and existing commitments.
+- Output: a Live Iteration Brief.
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Player Feedback & Live Iteration Workbook#Quick worksheet: investigate one live design concern|Live investigation card]].
+
 **[[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]]**
 
 Define content families, meaningful variation, supported combinations, coverage, authoring capacity and representative acceptance.
@@ -126,7 +135,7 @@ Keep the same question ID when you move between workbooks. Don't copy the entire
 
 ## Connect the deliverables without duplicating the work
 
-You don't need ten separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
+You don't need eleven separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
 
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
@@ -137,6 +146,7 @@ You don't need ten separate documents for every project. A small prototype may h
 | Systems Dependency Brief | Affected relationships, invariants and combination cases | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook\|Content Design & Scaling Workbook]] |
 | Playtest & Iteration Brief | Observations, evidence limits and next decision | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Balance & Tuning Brief | Parameter revision, protected relationships, comparison cases and regression obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook\|Playtest Planning & Iteration Workbook]] |
+| Live Iteration Brief | Evidence, protected outcomes, release disposition and outstanding commitments | [Playtest Planning & Iteration Workbook](/game-design/workbooks-and-tools/production-and-maintenance/playtest-planning-and-iteration-workbook/) |
 | Content Design Framework | Supported content, coverage and workflow obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Mid-Dev Design Health Brief | Diagnosis, decisions, unresolved risks and regression evidence | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 | Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |

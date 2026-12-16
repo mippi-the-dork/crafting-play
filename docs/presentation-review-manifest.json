@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "1c68ad6be0fdcc82ec09eabd2547c8fa99acb2aa3b0c72dc3052f065c7184e65",
+      "sha256": "ab2f8a5ae6112c1b102a92d74d2bc17029d604fb6f5f71b7487e9d3b6dfb1a3a",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6119,6 +6119,19 @@
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook.md",
       "sha256": "1338a3111413d798859b8217866c71aa9e316b8851cde66c7324c245888b1598",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/balance-and-tuning-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Production & Maintenance/Player Feedback & Live Iteration Workbook.md",
+      "sha256": "bac8fae9154e9287b160638bf5c57be59fbab91eb46c2b286218f40b565b129d",
+      "url": "/game-design/workbooks-and-tools/production-and-maintenance/player-feedback-and-live-iteration-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",
