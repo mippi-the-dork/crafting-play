@@ -5945,6 +5945,19 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Analysis/Cheating & How Game Design Can Help Prevent It.md",
+      "sha256": "1d232557f408f4a64c8a0e8b939ef8c857be7617ec699c002da6b7fabc776a4c",
+      "url": "/game-design/analysis/cheating-and-how-game-design-can-help-prevent-it/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

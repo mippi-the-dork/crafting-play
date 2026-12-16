@@ -13241,5 +13241,34 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Historical raid and profession rules, correlated failure assumptions and practical encounter evidence require further review."
     }
+  },
+  "Game Design/Analysis/Cheating & How Game Design Can Help Prevent It.md": {
+    "sha256": "1d232557f408f4a64c8a0e8b939ef8c857be7617ec699c002da6b7fabc776a4c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Ten motivations explicitly framed as hypotheses rather than validated taxonomy; comprehensive psychological and commercial claims pending.",
+      "depth": "Distinguishes rules, incentives, specialist prevention, detection, enforcement and recovery; addresses legitimate edge cases and review uncertainty.",
+      "application": "Define ownership, eligibility, reporting, correction and isolated QA fixtures; compare eligible affected-match rates and player friction.",
+      "examples": "Hypothetical flag confusion matrix, reward transaction fixtures, rating restoration and exposure comparison.",
+      "verification": "13 selected arithmetic and illustrative idempotency assertions checked; actual implementation, security review and empirical effectiveness pending.",
+      "readability": "Source structure and tables reviewed; direct rendered review and full line edit pending.",
+      "integration": "15/15 wiki occurrences matched against assessment registry or remaining workbook inventory; no section anchors. Rendered navigation pending.",
+      "references": "18 HTTP occurrences inventoried; Valve anti-cheat guidance, Riot 2020 developer overview, Community Pact, reporting discussion and competitive FAQ checked; historical game examples and psychological sources not comprehensively verified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Practical preventive design and recovery guidance present; evidence, specialist and representative practical verification pending."
+    }
   }
 }

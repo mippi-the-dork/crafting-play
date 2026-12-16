@@ -247,6 +247,42 @@ The important design decision is eligibility, including legitimate interruption 
 
 See [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience|Economy Exploits and Resilience]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions|Game State Across Saves and Sessions]].
 
+## Separate prevention, enforcement and recovery
+
+Reducing the benefit of an unfair action, detecting a violation and repairing its consequences are different jobs. A design change can improve one without improving the others.
+
+| Concern | Design contribution | Accountable specialist or shared owner |
+|---|---|---|
+| Prevention | Define valid results, reward eligibility and allowed assists | Online engineering and security validate and protect state |
+| Detection | Describe valid edge cases and useful player-facing reporting | Security defines detection and evidence standards |
+| Enforcement | Explain competitive consequences and their effect on play | Trust and safety, competitive operations and platform teams decide sanctions and appeals |
+| Recovery | Define what an affected player should retain or recover | Engineering and live operations implement and reconcile results |
+| Evaluation | Measure legitimate player friction and affected-match exposure | QA, analytics and security validate fixtures and measurement |
+
+Agree on owners before launch; a small team may share roles, but each decision still needs an accountable owner. Riot's [Community Pact](https://www.riotgames.com/en/community-pact) is an example of explicit competitive behavior boundaries. Its [competitive mode FAQ](https://support.riotgames.com/en-us/valorant/gameplay/valorant-competitive-mode-faq) documents restoration of lost rank rating following confirmed cheating under the stated rules. This is an example of recovery, not proof of the effectiveness of detection.
+
+### Worked example: repair the result without creating another unfair result
+
+Suppose a fictional ranked game has an accepted result of minus 18 rating for a legitimate player. The next match awards 12. A specialist review subsequently establishes eligibility for restoration of the original 18. Starting at 100 rating, the player has 82 after the first match and 94 after the second; applying the restoration once produces 112. A second delivery of the same restoration must leave the rating at 112.
+
+| Test fixture | Expected player-facing result |
+|---|---|
+| Review pending | Explain that the existing result is still in effect |
+| Restoration confirmed | Show a separate +18 correction and explain why |
+| Correction delivered again | No additional rating change |
+| Ineligible result | No correction; provide appropriate policy and support context |
+| Correction received after reconnect | Display the accepted rating and correction history |
+
+The values and policy are fictional. Do not infer that every competitive game should reimburse every loss. Specify eligibility, interaction with seasonal resets and rank boundaries, and how changes are communicated. Security and operations establish the evidence and authorize corrections; design specifies the player-facing contract. QA tests duplicate, delayed and interrupted delivery in an isolated environment.
+
+### Measure exposure instead of treating enforcement volume as success
+
+In two fictional observation windows with 20,000 eligible matches each, confirmed affected matches fall from 200 to 120. The observed affected-match rates are 1% and 0.6%, a decrease of 0.4 percentage points, or 40% relative to the first window. This is not necessarily a decrease in actual cheating: changes in detection coverage, review delays or the population can alter the measured rate.
+
+Record review maturity and eligibility consistently before comparing windows. Track affected-player experience, corrected results, incorrect sanctions, appeals and legitimate play interruptions alongside enforcement counts. Riot's [2020 reporting discussion](https://playvalorant.com/en-us/news/dev/valorant-anti-cheat-cheater-reported/) describes reports as inputs to specialist review, rather than proof of wrongdoing.
+
+See [[Game Design/Live Game Design and Operations/Live Incident Triage|incident triage]], [[Game Design/Multiplayer Design/Competitive Integrity|competitive integrity]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].
+
 ### Further reading
 
 - Riot Games, [*VALORANT Anti-Cheat: What, Why, and How*](https://playvalorant.com/en-gb/news/dev/valorant-anti-cheat-what-why-and-how/) (2020). A developer account of layered cheat prevention, detection and measurement.
