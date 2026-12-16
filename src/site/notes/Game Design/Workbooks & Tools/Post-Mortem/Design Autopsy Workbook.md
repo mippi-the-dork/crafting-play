@@ -53,7 +53,7 @@ Every phase in this workbook uses a standardized 3-step loop:
 
 1. **Concept Guardrail**: Read & Understand. Learn the forensic principle and analytical trap to avoid. **Output:** A clear lens for evaluating system interaction.
 
-2. **Stress-Test Audit**: Analyze & Evaluate. Map observed symptoms onto the audit table and run diagnostics. **Output:** An identified design win, collision, or subversion failure.
+2. **Stress-Test Audit**: Analyze & Evaluate. Map observed symptoms onto the audit table and run diagnostics. **Output:** A candidate or supported design win, collision, or subversion failure, or an unresolved question.
 
 3. **Spec Sheet Entry**: Extract & Document. Copy the finalized Markdown block directly to your project vault. **Output:** Reusable design recommendations for your knowledge base.
 
@@ -66,7 +66,7 @@ Use these three classifications to organize your findings. A system may fit more
 
 - **Definition:** A system or loop that directly drove player satisfaction and fulfilled the core fantasy.
 - **Analytical Focus:** Why did this work? How did feedback and math align?
-- **Team Outcome:** **Archive & Replicate:** Turn into a standard design rule for future projects.
+- **Team Outcome:** **Archive & Revisit:** Record the conditions and evidence for a candidate rule to test on future projects.
 
 **2. Systemic Friction**
 
@@ -215,7 +215,7 @@ When a feature is verified as a true **Load-Bearing Win**, extract its design ru
 
 Once Phase 1 is complete, copy the code block below into your team's project vault (Obsidian, Notion, or local notes file).
 
-```
+```markdown
 ### Phase 1: Core Fantasy & Load-Bearing Wins
 - **Subject Game:** 
 - **Candidate or Supported Load-Bearing Win:** 
@@ -310,11 +310,11 @@ When a major collision is diagnosed, run the following 3-part autopsy:
 
 Once Phase 2 is complete, copy the code block below into your team's project vault (Obsidian, Notion, or local notes file).
 
-```
+```markdown
 ### Phase 2: Systemic Friction & Collision Autopsy
 - **Subject Game:** 
 - **Observed Surface Symptom:** 
-- **Identified Collision Type:** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Control Conflict
+- **Identified Collision Type:** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Control Conflict | [ ] Other | [ ] Unresolved
 - **Root Cause Mechanics (supported / suspected / unresolved):** 
 - **Forensic Lesson Extracted:**
   - *When [Mechanic A] and [Mechanic B] compete under [Observed Conditions], test [Mitigation Rule / Automation / Phase Separation] while preserving [Intended Challenge].*
@@ -403,14 +403,14 @@ When a subversion failure is identified, run the following recovery protocol:
 
 Once Phase 3 is complete, copy the code block below into your team's project vault (Obsidian, Notion, or local notes file).
 
-```
+```markdown
 ### Phase 3: Innovation & Convention Subversion Post-Mortem
 - **Subject Game:** 
 - **Subverted Convention Audited:** 
 - **Intent vs. Reality:** 
 - **Legibility Assessment:** [ ] High Payoff | [ ] Gratuitous Friction | [ ] Mixed / Context-dependent | [ ] Unresolved
 - **Extracted Design Lesson:**
-  - *Lesson:* Subverting [Standard Convention] only succeeds if supported by [Legibility Anchor / Mechanical Payoff].
+  - *Lesson:* Under [Observed Conditions], test whether [Legibility Anchor / Mechanical Payoff] supports the departure from [Standard Convention].
 - **Lesson record ID / evidence reference:**
 ```
 
@@ -448,7 +448,7 @@ A successful redesign acts as surgical intervention: it isolates the broken syst
 
 **Menu Death during Boss Fights** (Phase 2 Collision)**
 
-- **Original Broken Mechanic:** Full-screen skill tree and stance wheel required in real-time combat.
+- **Original mechanic and observed limitation:** Full-screen skill tree and stance wheel required in real-time combat.
 - **Proposed Redesign Pass:** Convert stance switches to contextual 1-button triggers on dodge/parry.
 - **Preserved Load-Bearing Win:** Fast, fluid, visceral action combat.
 - **Expected Outcome:** Eliminates menu deaths while increasing combat momentum.
@@ -510,13 +510,13 @@ If a changed convention confuses players, test stronger cues through sight, soun
 
 Once Phase 4 is complete, copy the code block below into your team's project vault (Obsidian, Notion, or local notes file).
 
-```
+```markdown
 ### Phase 4: Theoretical Redesign & Fix Protocols
 - **Subject Game:** 
 - **Systemic Failure Addressed:** 
 - **Original Mechanic:** 
 - **Proposed Redesign Pass:** 
-- **Redesign Protocol Selected:** [ ] Surgical Isolation | [ ] Cognitive Offloading | [ ] Re-Anchoring
+- **Redesign Protocol Selected:** [ ] Surgical Isolation | [ ] Cognitive Offloading | [ ] Re-Anchoring | [ ] Other | [ ] No redesign proposed
 - **Protected Load-Bearing Win:** 
   - *Verification:* Fix removes friction without degrading [Primary Fantasy / Core Loop].
 - **Lesson record ID / evidence reference:**
@@ -602,7 +602,7 @@ To ensure an extracted design rule is actionable for future projects, structure 
 
 Once Phase 5 is complete, copy the code block below into your team's permanent design vault (Obsidian, Notion, or internal wiki).
 
-```
+```markdown
 ### Phase 5: Transferable Design Rules & Vault Extraction
 - **Subject Game Audited:** 
 - **Extracted Design Directive 1:** 
@@ -625,7 +625,7 @@ Once you have completed the forensic audits across Phases 1 through 5, copy the 
 
 The **Design Autopsy Brief** is a place to record findings, proposed redesigns and lessons worth revisiting. Keep the source evidence and any dissent attached to it.
 
-```
+```markdown
 # [Game Title]: Design Autopsy & Teardown Brief
 
 > **Status:** In Review / Findings Recorded / Follow-up Pending / Closed within Scope  
@@ -655,7 +655,7 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 ## 3. Autopsy of Systemic Failures & Collisions
 - **Primary Systemic Friction Point:** 
 - **Observed Surface Symptom:** [e.g., "Mid-game pacing crash at hour 10"]
-- **Identified Collision Type:** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Control Conflict
+- **Identified Collision Type:** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Control Conflict | [ ] Other | [ ] Unresolved
 - **Root Cause Mechanics (supported / suspected / unresolved):** 
 - **Forensic Lesson Learned:** 
 
@@ -672,7 +672,7 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 - **Identified Failure Addressed:** 
 - **Original Broken Mechanic:** 
 - **Proposed Redesign Pass:** 
-- **Redesign Protocol Selected:** [ ] Surgical Isolation | [ ] Cognitive Offloading | [ ] Re-Anchoring
+- **Redesign Protocol Selected:** [ ] Surgical Isolation | [ ] Cognitive Offloading | [ ] Re-Anchoring | [ ] Other | [ ] No redesign proposed
 - **Protected Load-Bearing Win:** [Verifying fix doesn't destroy the core fantasy]
 
 ---
@@ -696,6 +696,27 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 - Confidence / next question / owner or responsible reviewer:
 - Evidence location:
 ```
+
+## Worked Example: Marsh Warden Design Autopsy Brief
+
+Continue the fictional MW-01 investigation from the health check. In this hypothetical follow-up, players interpret the grazer's reaction on an unfamiliar crossing and choose their own lure placements. This illustrates how to record a lesson, not a claim about a shipped game or a real study.
+
+| **Field** | **Current record** |
+|---|---|
+| Scope | Internal retrospective of one prototype decision; build ID and sample size not supplied. |
+| Intended experience | Learn creature behavior and use that knowledge to choose a crossing. |
+| Candidate load-bearing win | Independent placement and route choice after readable creature feedback. |
+| Systemic friction | Earlier players mistook an obscured reaction for a failed lure; no confirmed genre collision. |
+| Convention subversion | Not assessed. No claim about genre-wide expectations. |
+| Change and result | Reaction cue added in the hypothetical follow-up; players describe the response and choose placements. |
+| Alternative explanations | Prior learning, layout differences or other changes may contribute. |
+| Proposed redesign | No additional redesign justified by this example alone. |
+| Lesson ID | MW-01; retain the original health check evidence reference. |
+| Transferable recommendation | When interpreting a tool's effect is necessary for the next meaningful choice, test feedback that communicates the effect without choosing for the player. |
+| Applicability and exceptions | Relevant to observation-driven challenges; direct recommendations may be appropriate when route selection is not the intended challenge. |
+| Confidence and follow-up | Candidate lesson; compare conditions and test unfamiliar situations before adopting it as a studio rule. |
+
+Record the lesson with its limitations even when the project is finished. A retrospective can close within its scope while a recommendation remains unverified. The next project should inherit the question and evidence, not an obligation to implement the same solution.
 
 Keep a dated evidence record with each phase output (build, observation, source, competing explanations, confidence, proposed test and owner). Use [[Game Design/Theory/Analysis of Successful Game Designs\|Analysis of Successful Game Designs]] for examples of analytical scope and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] when the subject is still in production. For game feel, see Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel-A-Games-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282) (2008). For connecting rules to player experience, see Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
 

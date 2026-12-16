@@ -214,9 +214,9 @@ If playtesters avoid a feature due to menu or control frustration:
 
 ### Step 3: Spec Sheet Entry
 
-Once Phase 1 is validated and resolved, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
+Record Phase 1 in your team's project workspace using the template below. An unresolved diagnosis is a valid output; record the next test rather than waiting for a confirmed fix.
 
-```
+```markdown
 ### Phase 1: Core Loop & Playtest Reception Audit
 - **Core Loop Action Audited:** 
 - **Observed Playtester Symptom:** 
@@ -323,15 +323,15 @@ If full-screen menus distract from the primary action, test a contextual overlay
 
 ### Step 3: Spec Sheet Entry
 
-Once Phase 2 is resolved, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
+Record Phase 2 in your team's project workspace using the template below. An unresolved diagnosis is a valid output; record the next test rather than waiting for a confirmed fix.
 
-```
+```markdown
 ### Phase 2: Hybridization Friction & Cognitive Overload
 - **Clashing Mechanics Identified:** 
 - **Observed Playtest Symptom:** 
 - **Friction Type (supported or suspected):** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Other | [ ] Unresolved
 - **Team Resolution Protocol Selected:** [ ] Temporal Separation | [ ] Cognitive Offloading (AI) | [ ] HUD Abstraction
-- **Technical/Design Rule Implemented:**
+- **Proposed / approved / implemented technical or design rule:**
   - *Example: When player opens tactical map, local vehicle auto-brakes and engages AI defensive turrets.*
 - **Decision record ID / evidence reference:**
 ```
@@ -417,11 +417,11 @@ If two secondary features are individually weak and fiddly, collapse them into a
 
 ### Step 3: Spec Sheet Entry
 
-Once Phase 3 is completed, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
+Record Phase 3 in your team's project workspace using the template below. An unresolved diagnosis is a valid output; record the next test rather than waiting for a confirmed fix.
 
-```
+```markdown
 ### Phase 3: Design Debt & Parasite Feature Elimination
-- **Parasite Feature(s) Identified:** 
+- **Feature(s) under review / classification evidence:** 
 - **Bug/Maintenance Impact on Team:** 
 - **Playtest Reception:** [ ] Ignored by Players | [ ] Source of Frustration | [ ] Low Value
 - **Selected Recovery Protocol:** [ ] Surgical Amputation | [ ] Systemic Consolidation | [ ] Retain / Investigate / Defer
@@ -517,17 +517,17 @@ If a custom controller, inventory or camera creates costly bugs, compare it agai
 
 ### Step 3: Spec Sheet Entry
 
-Once Phase 4 is resolved, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
+Record Phase 4 in your team's project workspace using the template below. An unresolved diagnosis is a valid output; record the next test rather than waiting for a confirmed fix.
 
-```
+```markdown
 ### Phase 4: The Surgical Cut & Dependency Matrix
-- **Target Feature Cut:** 
+- **Proposed or approved feature cut:** 
 - **Connected Dependent Systems:** 
 - **Cascade Risk Level:** [ ] High | [ ] Medium | [ ] Low
-- **Selected Recovery Protocol:** [ ] Stub & Bridge Method | [ ] Reversion to Industry Standard
+- **Selected Recovery Protocol:** [ ] Stub & Bridge Method | [ ] Reversion to Industry Standard | [ ] Other | [ ] Retain / Investigate / Defer
 - **Decoupling Action Items for Engineering:**
-  1. *UI Action:* Remove player-facing interface for target feature.
-  2. *Code Action:* Inject hard-coded stub value to keep dependent systems stable.
+  1. *Player-facing behavior to preserve or remove:*
+  2. *Engineering approach / owner / dependency checks:*
 - **Decision record ID / evidence reference:**
 ```
 
@@ -617,9 +617,9 @@ Move uncommitted wishlist items out of the current milestone. Keep the reasons a
 
 ### Step 3: Spec Sheet Entry
 
-Once Phase 5 is resolved, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
+Record Phase 5 in your team's project workspace using the template below. An unresolved diagnosis is a valid output; record the next test rather than waiting for a confirmed fix.
 
-```
+```markdown
 ### Phase 5: Production Choke Points & Alpha Hardening
 - **Alpha Feature Lock Date:** 
 - **Production Choke Points (cleared / open):** 
@@ -640,7 +640,7 @@ Once you have completed the audits and diagnostics in Phases 1 through 5, copy t
 
 The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and scope boundaries. Review it with production and the affected disciplines before turning proposals into committed work.
 
-```
+```markdown
 # [Project Working Title] - Mid-Dev Design Health Brief
 
 > **Status:** Mid-Production Audit / Alpha Hardening  
@@ -706,6 +706,27 @@ The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and
 - Actual results / regressions / limitations:
 - Status / remaining risks / next review:
 ```
+
+## Worked Example: Marsh Warden Mid-Dev Design Health Brief
+
+This record carries MW-01 from the earlier health card into the master brief. Only the first diagnostic has supporting observations in this fictional example. The remaining phases are not automatically failed or cleared.
+
+| **Field** | **Current record** |
+|---|---|
+| Build / milestone | Illustrative prototype; exact build ID and milestone not supplied. |
+| Decision ID | MW-01, readable creature response without revealing the safest crossing. |
+| Core loop observation | Player believes a valid lure failed when the grazer moves behind a screen. |
+| Evidence | Functional check assumed to pass in the worked example; no actual player data. |
+| Candidate cause | Hidden result; competing explanations include misunderstanding and encounter layout. |
+| Proposed recovery | Test a readable reaction cue while preserving lure rules and independent crossing choice. |
+| Hybridization / design debt | Not assessed; no evidence of conflicting systems or a feature requiring removal. |
+| Dependencies | Creature response, supported feedback settings and crossing layout; no cut proposed. |
+| Milestone scope | Focused investigation proposed; no feature freeze or wider scope change justified. |
+| Owners | Design specifies intended information; audio, UX and engineering evaluate implementation; QA verifies behavior. |
+| Acceptance | Valid lure response, perceivable cue, independent interpretation on an unfamiliar crossing, no revealed safest route. |
+| Disposition | Investigating; comparable retest and regression evidence pending. |
+
+Use the same decision ID in the phase record and master brief. Leave unrelated sections unassessed rather than inventing findings to fill the document. A brief can support a focused decision without completing every diagnostic.
 
 After each recovery pass, run the same task again with comparable players and conditions. Record both the intended improvement and any regressions. Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] when the underlying idea needs retesting, and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] when the project or milestone closes. See Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel-A-Games-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282) (2008), for a deeper treatment of control and feedback.
 

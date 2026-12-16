@@ -13340,7 +13340,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump.md": {
-    "sha256": "a760c481ed1460ef859a99aa5c1cead6a804ca0f5b841190737f1526cf6a4b64",
+    "sha256": "d921e38afd0454c9b340cab5ae3c99925a657a9df09fa5e990f778e4da37d3d1",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13358,18 +13358,18 @@
     "evidence": {
       "accuracy": "Reviewed separation of capture, hypotheses and commitments; corrected contradictory guardrail checklist rows. Pass 282 targeted diagnostic review: Capture exercise now separates evaluation from ideation without making a specific typing method mandatory. Independent subject review remains pending.",
       "depth": "Covers raw capture, clustering, pillars, scope boundaries and living brief maintenance.",
-      "application": "Copy-ready brief, idea card and explicit next-action handoff. Pass 283 authoring-side worksheet review: Quick card is a working capture record; preserve decision ID and carry the unresolved assumption to the sandbox or blockers rather than repeating the idea. Added direct consolidation guidance; independent learner completion remains pending.",
-      "examples": "Rust & Shadow worked brief and Marsh Warden MW-01 handoff.",
+      "application": "Copy-ready brief, idea card and explicit next-action handoff. Pass 283 authoring-side worksheet review: Quick card is a working capture record; preserve decision ID and carry the unresolved assumption to the sandbox or blockers rather than repeating the idea. Added direct consolidation guidance; independent learner completion remains pending. Passes 305–309: Standardized master/example blocks; clarified prototype commitments, investigation triggers, owner and review; retained four-phase capture structure.",
+      "examples": "Rust & Shadow worked brief and Marsh Warden MW-01 handoff. Passes 305–309: Standardized master/example blocks; clarified prototype commitments, investigation triggers, owner and review; retained four-phase capture structure.",
       "verification": "Source-based walkthrough only; independent learner completion and representative project testing pending.",
       "readability": "Source headings, instructions, templates and example handoff reviewed; rendered inspection pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Pass 280 collection review: 17 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
+      "integration": "Pass 280 collection review: 17 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope. Pass 309: all 63 unique destinations across four drafts match registered pages; rendered anchors pending.",
       "references": "Original workbook and fictional examples, no external attributed research claims.",
-      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending. Rebound for passes 305–309; rendered review pending.",
       "completeness": "Stated workbook scope includes inputs, process, output, illustrative example and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook.md": {
-    "sha256": "02c3533f805cf1e6c505c3598daddb16e43dbc2187adfc7a41b169379ad5e8f2",
+    "sha256": "4ef245d7d8debbb1178cc83043acb6657917b8102a5a8da7480a8dd05cfdd4c5",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13387,18 +13387,18 @@
     "evidence": {
       "accuracy": "Reviewed stated diagnostic thresholds as illustrative heuristics; comprehensive attributed model and example verification pending. Pass 282 targeted diagnostic review: Aligned active-time denominator and overlapping activity counting; clarified representative window; updated Fullerton publisher destination. Independent subject review remains pending.",
       "depth": "Covers five phases of loop deconstruction, fantasy, collisions, innovation and prototype scope.",
-      "application": "Copy-ready phase entries, test card, readiness and decision record. Pass 283 authoring-side worksheet review: Five phase records feed the master sections; repeated risk fields are one record per distinct risk, not five copies of one decision. Added direct consolidation guidance; independent learner completion remains pending.",
-      "examples": "Hybrid tank/strategy/automation pitch and Marsh Warden MW-01 test plan.",
+      "application": "Copy-ready phase entries, test card, readiness and decision record. Pass 283 authoring-side worksheet review: Five phase records feed the master sections; repeated risk fields are one record per distinct risk, not five copies of one decision. Added direct consolidation guidance; independent learner completion remains pending. Passes 305–309: Added repeatable decision IDs and worked MW-01 concept brief; clarified representative loop and optional collision.",
+      "examples": "Hybrid tank/strategy/automation pitch and Marsh Warden MW-01 test plan. Passes 305–309: Added repeatable decision IDs and worked MW-01 concept brief; clarified representative loop and optional collision.",
       "verification": "Source-based walkthrough only; independent learner completion and representative project testing pending.",
       "readability": "Source headings, instructions, templates and example handoff reviewed; rendered inspection pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Pass 280 collection review: 39 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
+      "integration": "Pass 280 collection review: 39 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope. Pass 309: all 63 unique destinations across four drafts match registered pages; rendered anchors pending.",
       "references": "1 HTTP occurrences inventoried; Fullerton and Guardiola attribution require independent bibliographic verification. Pass 282 public publisher/AAAI listing metadata checked; Fullerton and Swink destinations updated where applicable. Full book text not reviewed; publication-year convention for Swink (2008 release/2009 copyright) retained pending edition-level reconciliation.",
-      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending. Rebound for passes 305–309; rendered review pending.",
       "completeness": "Stated workbook scope includes inputs, process, output, illustrative example and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook.md": {
-    "sha256": "840aabddcf9b0c62b7e6a1f4a17ee22dee8b2dd1f8f506f47e5c7aa2bc54f89d",
+    "sha256": "f095bc6eeeab7e45727283aea4d25b1050770ce803edbd91253fcaf265e7180b",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13416,18 +13416,18 @@
     "evidence": {
       "accuracy": "Reviewed diagnostic caveats and fictional evidence; comprehensive attributed model and commercial example verification pending. Pass 282 targeted diagnostic review: Five diagnostic introductions qualified; observation separated from inferred causes; stabilization and command timing contextualized; updated Swink publisher destination. Independent subject review remains pending.",
       "depth": "Five phases covering core loop, cognitive load, design debt, dependencies and production alignment.",
-      "application": "Copy-ready health card, phase entries, acceptance checks and master health brief. Pass 283 authoring-side worksheet review: Five phase records omit evidence in several places and force narrow diagnosis/action categories; expand options and carry one decision record per symptom or cut. Added direct consolidation guidance; independent learner completion remains pending.",
-      "examples": "Marsh Warden MW-01 functional and experiential acceptance example.",
+      "application": "Copy-ready health card, phase entries, acceptance checks and master health brief. Pass 283 authoring-side worksheet review: Five phase records omit evidence in several places and force narrow diagnosis/action categories; expand options and carry one decision record per symptom or cut. Added direct consolidation guidance; independent learner completion remains pending. Passes 305–309: Standardized phase/master templates; unresolved diagnosis, proposed cuts and discipline ownership clarified; worked MW-01 health brief.",
+      "examples": "Marsh Warden MW-01 functional and experiential acceptance example. Passes 305–309: Standardized phase/master templates; unresolved diagnosis, proposed cuts and discipline ownership clarified; worked MW-01 health brief.",
       "verification": "Source walkthrough only; independent learner completion and representative project testing pending.",
       "readability": "Source headings, templates and new worked example reviewed; rendered review pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Pass 280 collection review: 32 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
+      "integration": "Pass 280 collection review: 32 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope. Pass 309: all 63 unique destinations across four drafts match registered pages; rendered anchors pending.",
       "references": "1 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending. Pass 282 public publisher/AAAI listing metadata checked; Fullerton and Swink destinations updated where applicable. Full book text not reviewed; publication-year convention for Swink (2008 release/2009 copyright) retained pending edition-level reconciliation.",
-      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending. Rebound for passes 305–309; rendered review pending.",
       "completeness": "Includes purpose, prerequisites, guided diagnostics, templates, worked example, completion criteria and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook.md": {
-    "sha256": "5237ad50ef65fe799ffee4ab3e86951771d28b4ff386d72c170ed2a0f914fb52",
+    "sha256": "1e53fa3b1fadde9f29ce6c9403014414b2762b9f6d06ab334f244761622b659e",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13445,13 +13445,13 @@
     "evidence": {
       "accuracy": "Reviewed diagnostic caveats and fictional evidence; comprehensive attributed model and commercial example verification pending. Pass 282 targeted diagnostic review: Five diagnostic introductions qualified; contextual extraction and candidate redesign rules retained rather than universal prescriptions; updated Swink publisher destination. Independent subject review remains pending.",
       "depth": "Five phases covering design wins, collisions, convention subversion, redesign and transferable lessons.",
-      "application": "Copy-ready lesson card, phase entries, evidence handoff and master autopsy brief. Pass 283 authoring-side worksheet review: Five phase records can imply verified causes and universal directives; preserve evidence, inference, applicability and untested redesign status. Added direct consolidation guidance; independent learner completion remains pending.",
-      "examples": "Marsh Warden MW-01 contextual lesson and hypothetical follow-up.",
+      "application": "Copy-ready lesson card, phase entries, evidence handoff and master autopsy brief. Pass 283 authoring-side worksheet review: Five phase records can imply verified causes and universal directives; preserve evidence, inference, applicability and untested redesign status. Added direct consolidation guidance; independent learner completion remains pending. Passes 305–309: Standardized phase/master templates; contextual lessons, unresolved classifications and optional redesign; worked MW-01 autopsy brief.",
+      "examples": "Marsh Warden MW-01 contextual lesson and hypothetical follow-up. Passes 305–309: Standardized phase/master templates; contextual lessons, unresolved classifications and optional redesign; worked MW-01 autopsy brief.",
       "verification": "Source walkthrough only; independent learner completion and representative project testing pending.",
       "readability": "Source headings, templates and new worked example reviewed; rendered review pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Pass 280 collection review: 24 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
+      "integration": "Pass 280 collection review: 24 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope. Pass 309: all 63 unique destinations across four drafts match registered pages; rendered anchors pending.",
       "references": "2 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending. Pass 282 public publisher/AAAI listing metadata checked; Fullerton and Swink destinations updated where applicable. Full book text not reviewed; publication-year convention for Swink (2008 release/2009 copyright) retained pending edition-level reconciliation.",
-      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending.",
+      "presentation": "Rebound after template usability edits; rendered review pending. Pass 285 source correction: normalized page heading levels without changing heading text or worksheet content. Deployed rendering and remaining responsive/accessibility checks pending. Rebound for passes 305–309; rendered review pending.",
       "completeness": "Includes purpose, prerequisites, guided diagnostics, templates, worked example, completion criteria and handoff; real learner completion pending under verification."
     }
   },
@@ -13680,10 +13680,10 @@
       "application": "Eight worksheets, ten protocols and master brief; independent learner completion pending.",
       "examples": "Five fictional Wayfarer evidence packets and worked brief.",
       "verification": "23 numerical checks passed; independent learner and production validation pending.",
-      "readability": "Five ordered phases and nine balanced templates; rendered review pending.",
+      "readability": "Five ordered phases and nine balanced templates; rendered review pending. Owner confirmed initial live visual review; no detailed presentation or learner verification claim.",
       "integration": "Eleven unique internal destinations verified; directory discovery, quick card and deliverable routes prepared.",
       "references": "Original fictional example; internal references only.",
-      "presentation": "Responsive, keyboard, clipboard and rendered link review pending.",
+      "presentation": "Responsive, keyboard, clipboard and rendered link review pending. Pass 303 CI succeeded (49898694440); owner confirmed deployment and initial visual rendering. Detailed responsive, keyboard, clipboard and link checks remain pending.",
       "completeness": "Five phases, diagnostics, protocols, worksheets, worked brief and closure checklist."
     }
   }

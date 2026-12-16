@@ -129,9 +129,11 @@ Review your raw capture and highlight or move statements into the following cate
 |---|---|---|
 |**1. Emotional Thesis**|The core fantasy, tone, and player feelings.|Desired player emotions, pacing notes, fantasy tropes to embrace or subvert.|
 |**2. Signature Beats**|Specific moments, scenarios, or set-pieces envisioned.|"The player drops into a dark room with only a flare," "Executing a perfect combo chains across three enemies."|
-|**3. Core Loop & Active Features**|Mechanics that must exist for the game to function at a baseline level.|Primary movement, primary verbs, win/loss conditions, core progression loops.|
+|**3. Core Loop & Active Features**|Candidate mechanics that may be necessary for the game to function at a baseline level.|Primary movement, primary verbs, win/loss conditions, core progression loops.|
 |**4. Feature Backlog & Conditions**|Unconfirmed "maybe" ideas and experimental mechanics.|Any feature logged with a conditional trigger (e.g., "Add weapon durability _if_ ammo scarcity isn't enough").|
 |**5. Design Blockers & Dependencies**|Open questions, missing system connections, and unresolved logic.|"How do players acquire new skills?", "Does inventory pause the game or run in real-time?"|
+
+A thought can belong to more than one bucket. Keep a reference to the original capture when its wording matters. Sorting an idea into the core loop bucket doesn't approve it; separate agreed direction from proposed mechanics when writing the brief.
 
 ## Phase 3: High-Level Vision Anchoring
 
@@ -178,10 +180,14 @@ Explicitly defining what your project avoids is just as important as defining wh
 
 The final output is the **Living Context Brief**. Keep it somewhere your team can find it, link to it from other design docs and assign an owner. Share only the information appropriate to the audience and tooling.
 
-Copy and fill out the template below using the results from Phases 1-3:
+Copy and fill out the template below using the results from Phases 1-3. Confirmed means agreed as part of the current plan, not implemented, validated or approved for production. If nothing has been agreed yet, leave that section open and retain the candidates in exploration.
 
-```
+```markdown
 # [Project Working Title] - Living Context Brief
+
+* **Owner / version:**
+* **Decision scope:** [Exploration / Prototype / Production planning]
+* **Next review:**
 
 ## 1. High-Level Vision Anchor
 * **Core Fantasy Statement:** [Insert 1-2 sentence fantasy statement]
@@ -203,9 +209,9 @@ Copy and fill out the template below using the results from Phases 1-3:
   * **[System 2]:** [Brief overview of functionality]
 
 ## 4. Exploration Sandbox (Conditional & "Maybe" Features)
-| Feature / System Idea | Conditional Trigger (When do we build this?) | Status |
+| Feature / System Idea | Conditional Trigger (What justifies investigating this?) | Status |
 | :--- | :--- | :--- |
-| [e.g., Weapon Durability] | [If playtesters report combat feels too low-stakes] | Exploring |
+| [e.g., Weapon Durability] | [If evidence suggests insufficient combat stakes; compare causes before testing durability] | Exploring |
 | [e.g., Skill Tree] | [If flat stat upgrades lack long-term progression depth] | On Hold |
 
 ## 5. Active Design Blockers & Open Dependencies
@@ -323,8 +329,14 @@ Using the 5 Context Buckets, the developer parses the raw dump:
 
 ### Step 3: The Resulting Living Context Brief
 
-```
+For this fictional example, assume the developer has chosen single-player scavenging and heat/noise management as the prototype direction. The implementation and experience remain unvalidated. Dynamic weather is an additional idea captured during sorting, not a finding from the raw excerpt.
+
+```markdown
 # Project Rust & Shadow - Living Context Brief
+
+* **Owner / version:** Solo developer / illustrative initial brief
+* **Decision scope:** Prototype
+* **Next review:** After the first scavenging and extraction test
 
 ## 1. High-Level Vision Anchor
 * **Core Fantasy Statement:** Project Rust & Shadow is a single-player tactical survival game where players pilot a rickety scrap mech, balancing noise emission and engine heat while scavenging high-value salvage from hostile zones.
@@ -341,17 +353,18 @@ Using the 5 Context Buckets, the developer parses the raw dump:
 
 ## 3. Confirmed Core Loop & Active Features
 * **Primary Loop:** Deploy into drop zone -> Scavenge scrap while managing heat/sound -> Reach extraction point -> Upgrade mech at home base.
-* **Active Systems:**
+* **Active Systems (prototype commitments, not validated):**
   * **Thermal & Acoustic Emission:** Mech movement generates heat and sound, triggering enemy AI alerts.
   * **Audio-Driven Engine State:** Whines and rattles signal engine stress. Test parallel visual feedback without a cluttered HUD.
 
 ## 4. Exploration Sandbox (Conditional & "Maybe" Features)
-| Feature / System Idea | Conditional Trigger (When do we build this?) | Status |
+| Feature / System Idea | Conditional Trigger (What justifies investigating this?) | Status |
 | :--- | :--- | :--- |
 | Critical Component Damage | If playtesters find overheating has no real consequences | Exploring |
 | Dynamic Weather Interference | If radar mechanics need more tactical variance in late game | On Hold |
 
 ## 5. Active Design Blockers & Open Dependencies
+* **Camera framing:** Compare top-down and isometric views for route readability and threat awareness.
 * **[Blocker 1]:** Scrap Economy Balance.
   * *Current Hypotheses:* We cannot lock down component upgrade costs until average loot yield per run is benchmarked in greybox testing.
 ```

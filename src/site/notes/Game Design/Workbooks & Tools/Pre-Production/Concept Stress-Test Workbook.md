@@ -643,7 +643,7 @@ This **Preproduction Brief** records the current design hypothesis, key interact
 ## 1. Concept Deconstruction
 - **Raw Pitch:** 
 - **Primary Anchor Genre (Core Engine - estimated playtime, if useful):** 
-- **The 30-Second Core Loop:** 
+- **The 30-Second Core Loop (representative interaction; adapt duration):** 
 - **Supporting / Enabling Loops:**
   1. 
   2. 
@@ -660,7 +660,7 @@ This **Preproduction Brief** records the current design hypothesis, key interact
 ---
 
 ## 3. Hybridization & Collision Rules
-- **Primary Systemic Collision:** 
+- **Primary Systemic Collision (if applicable):** 
 - **Camera Transition Rule:** [ ] Full Camera Switch | [ ] Picture-in-Picture | [ ] Terminal Only | [ ] Other
 - **Avatar Protection Protocol (or intentional vulnerability):** 
 - **Resource / Supply Pipeline Integration Rule:** 
@@ -688,6 +688,8 @@ This **Preproduction Brief** records the current design hypothesis, key interact
 - **Explicit Cut List (features omitted and why):**
 
 ## 6. Decision and Validation Record
+*Repeat for each distinct risk. Reference the same ID from the relevant phase and the Living Context Brief.*
+- **Decision ID / affected phase:**
 - **Risk / open question:**
 - **Candidate decision and alternatives:**
 - **Evidence or assumption:**
@@ -710,6 +712,25 @@ This is a filled-in example for the fictional FPS, RTS and automation pitch. The
 | Evaluation | Observe map usage, unintentional damage during map view, order completion and whether players understand when control returns. Ask participants what happened and why. |
 | Pass criteria | For this test, players can issue the intended order and return to direct control in the supported scenarios without unexplained failures. Compare whether autopilot changes the tactical cost of switching and introduces unintended exploits. Set a more specific target after the baseline. |
 | Decision and review | Pending. Revisit after the comparison, and before committing to networked implementation. |
+
+## Worked Example: Marsh Warden Concept Stress-Test Brief
+
+Carry MW-01 from the Living Context Brief into a focused concept investigation. This fictional brief records a proposed test, not a validated concept or a production approval.
+
+| **Field** | **Current record** |
+|---|---|
+| Concept deconstruction | Observe a reed grazer, place a sound lure, interpret its reaction and choose a crossing. |
+| Player fantasy | Feel like a capable field specialist; interpreting behavior is part of the intended challenge. |
+| Hybridization and collisions | No genre collision established. Investigate whether a placement recommendation competes with observation. |
+| Innovation budget | Preserve readable tool controls and feedback. Investigate the observation-driven decision rather than adding a tracking upgrade tree. |
+| Minimum Viable Genre | One representative crossing, a grazer, a lure and two otherwise comparable recommendation conditions. Add an unfamiliar crossing for transfer. |
+| Decision ID | MW-01; retain the idea card and its original intent. |
+| Evidence | Concept hypothesis only; no test results supplied. |
+| Evaluation | Verify identical lure behavior, then record predictions, placements, crossing outcomes and explanations. Check whether players can reason independently without a recommendation. |
+| Owner and disposition | Design owns the question; engineering and QA support a credible fixture. Ready to plan the test, subject to functional prerequisites. |
+| Deferred scope | Tracking upgrades and broader content expansion; revisit only if evidence warrants them. |
+
+The brief doesn't need to invent a secondary genre, a camera conflict or an economy just to fill every section. Mark those fields Not applicable or Unknown with a reason. Keep the earlier tank example as a separate illustration of a genuine hybridization risk.
 
 ## Decide what can enter pre-production
 
