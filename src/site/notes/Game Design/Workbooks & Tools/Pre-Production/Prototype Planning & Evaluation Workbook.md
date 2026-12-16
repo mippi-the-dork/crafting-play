@@ -79,6 +79,8 @@ We'll start with a pencil-and-paper model. You don't need an engine or a printed
 - Decision / next artifact / owner:
 ```
 
+**Using this worksheet:** Use the card for one experiment. Transfer the five phase entries into their matching master sections; link the fixture and actual checks rather than copying every test sequence. Mark a proposed next artifact as Candidate and an unperformed evaluation as Pending. For fields that don't apply, write Not applicable and a short reason. Use Unknown for missing information, Pending for work not yet performed and a link for information already recorded elsewhere. On a small project, keep the card as the working record and expand only when the decision needs it.
+
 **Worked example: Floodline, FL-01.** The designer believes that a limited battery makes players consider whether collecting an extra component is worth the return trip. The decision is whether to invest in a playable salvage loop or revise its resource relationships first.
 
 | Prototype option | What it could establish |

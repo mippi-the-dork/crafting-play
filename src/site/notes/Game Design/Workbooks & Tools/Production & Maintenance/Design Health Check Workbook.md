@@ -93,6 +93,8 @@ Use this for one specific problem in a playable build. Don't start by listing fe
 - Remaining risks and follow-up:
 ```
 
+**Using this worksheet:** Use the health card for one observed symptom or proposed cut. Keep a single decision record for each investigation, linking it from the relevant phase and master section. A proposed protocol is not an implemented fix; record actual acceptance and follow-up evidence separately. For fields that don't apply, write Not applicable and a short reason. Use Unknown for missing information, Pending for work not yet performed and a link for information already recorded elsewhere. On a small project, keep the card as the working record and expand only when the decision needs it.
+
 **Worked example: Marsh Warden.** In an invented prototype session, a player places the sound lure behind a screen and the grazer moves away. The player believes the lure failed because the screen blocked their view. That observation is not evidence that the lure needs more range.
 
 | Candidate cause | Check |
@@ -218,11 +220,12 @@ Once Phase 1 is validated and resolved, copy the code block below into your team
 ### Phase 1: Core Loop & Playtest Reception Audit
 - **Core Loop Action Audited:** 
 - **Observed Playtester Symptom:** 
-- **Primary Feedback Chain Failure:** [ ] Input Delay | [ ] Weak Feedback/Juice | [ ] High Input Friction
-- **Selected Recovery Protocol:** [ ] Juice Sprint | [ ] Input Streamlining Pass
+- **Suspected Feedback Chain Failure:** [ ] Input Delay | [ ] Weak Feedback/Juice | [ ] High Input Friction | [ ] Other | [ ] Unresolved
+- **Selected Recovery Protocol:** [ ] Juice Sprint | [ ] Input Streamlining Pass | [ ] Other | [ ] Investigate / Defer
 - **Action Items for Team:**
   1. 
   2. 
+- **Decision record ID / evidence reference:**
 ```
 
 
@@ -326,10 +329,11 @@ Once Phase 2 is resolved, copy the code block below into your team's project wor
 ### Phase 2: Hybridization Friction & Cognitive Overload
 - **Clashing Mechanics Identified:** 
 - **Observed Playtest Symptom:** 
-- **Root Friction Type:** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction
+- **Friction Type (supported or suspected):** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Other | [ ] Unresolved
 - **Team Resolution Protocol Selected:** [ ] Temporal Separation | [ ] Cognitive Offloading (AI) | [ ] HUD Abstraction
 - **Technical/Design Rule Implemented:**
   - *Example: When player opens tactical map, local vehicle auto-brakes and engages AI defensive turrets.*
+- **Decision record ID / evidence reference:**
 ```
 
 
@@ -420,10 +424,11 @@ Once Phase 3 is completed, copy the code block below into your team's project wo
 - **Parasite Feature(s) Identified:** 
 - **Bug/Maintenance Impact on Team:** 
 - **Playtest Reception:** [ ] Ignored by Players | [ ] Source of Frustration | [ ] Low Value
-- **Selected Recovery Protocol:** [ ] Surgical Amputation | [ ] Systemic Consolidation
+- **Selected Recovery Protocol:** [ ] Surgical Amputation | [ ] Systemic Consolidation | [ ] Retain / Investigate / Defer
 - **Execution Plan:**
   - *Feature Removed:* 
   - *Simplified Replacement / Static Value:* 
+- **Decision record ID / evidence reference:**
 ```
 
 
@@ -523,6 +528,7 @@ Once Phase 4 is resolved, copy the code block below into your team's project wor
 - **Decoupling Action Items for Engineering:**
   1. *UI Action:* Remove player-facing interface for target feature.
   2. *Code Action:* Inject hard-coded stub value to keep dependent systems stable.
+- **Decision record ID / evidence reference:**
 ```
 
 
@@ -616,11 +622,12 @@ Once Phase 5 is resolved, copy the code block below into your team's project wor
 ```
 ### Phase 5: Production Choke Points & Alpha Hardening
 - **Alpha Feature Lock Date:** 
-- **Production Choke Points Cleared:** 
+- **Production Choke Points (cleared / open):** 
 - **Quarantined / Postponed Features (Moved to Backlog Archive):**
   1. 
   2. 
 - **Primary Focus for Remaining Sprints:** [ ] Bug Fixing | [ ] Game Feel & Juice | [ ] Balance & Tuning
+- **Decision record ID / evidence reference:**
 ```
 
 
@@ -646,8 +653,8 @@ The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and
 ## 1. Core Loop & Feedback Diagnostic
 - **Core Loop Action Audited:** 
 - **Observed Playtester Symptom:** 
-- **Identified Feedback Failure:** [ ] Input Lag | [ ] Weak Visual/Audio Juice | [ ] High Input Friction
-- **Selected Recovery Protocol:** [ ] Juice Sprint | [ ] Input Streamlining Pass
+- **Feedback Failure (supported or suspected):** [ ] Input Lag | [ ] Weak Visual/Audio Juice | [ ] High Input Friction | [ ] Other | [ ] Unresolved
+- **Selected Recovery Protocol:** [ ] Juice Sprint | [ ] Input Streamlining Pass | [ ] Other | [ ] Investigate / Defer
 - **Immediate Polishing Actions:**
   1. 
   2. 
@@ -656,14 +663,14 @@ The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and
 
 ## 2. Hybridization & Cognitive Load Resolution
 - **Clashing Mechanics Identified:** 
-- **Root Friction Type:** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction
+- **Friction Type (supported or suspected):** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Other | [ ] Unresolved
 - **Team Resolution Agreement (Systemic Rule):** 
   - *Example: When player opens map/menus, local vehicle auto-brakes and engages AI defensive turrets.*
 
 ---
 
-## 3. Parasite Feature Cut List
-- **Excised / Amputated Features (High Cost / Low Value):**
+## 3. Parasite Feature Review & Cut List
+- **Features reviewed / disposition (retain, revise, investigate, cut or defer):**
   1. 
   2. 
 - **Simplified Replacement / Static Value Strategy:**
@@ -687,6 +694,17 @@ The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and
   1. 
   2. 
 - **Primary Team Focus for Remaining Sprints:** [ ] Bug Fixing | [ ] Game Feel & Juice | [ ] Balance & Tuning
+
+## 6. Decision & Validation Record
+*Repeat for each distinct symptom, proposed change or cut. Reference the ID from the relevant sections above.*
+- Decision ID / affected phase:
+- Build, situation and observed evidence:
+- Intended behavior / competing explanations:
+- Proposed or approved action / dependencies:
+- Owner / consulted disciplines:
+- Functional acceptance and experience checks:
+- Actual results / regressions / limitations:
+- Status / remaining risks / next review:
 ```
 
 After each recovery pass, run the same task again with comparable players and conditions. Record both the intended improvement and any regressions. Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] when the underlying idea needs retesting, and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] when the project or milestone closes. See Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel-A-Games-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282) (2008), for a deeper treatment of control and feedback.

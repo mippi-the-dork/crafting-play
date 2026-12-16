@@ -49,6 +49,8 @@ Use this when someone has a pitch but the team isn't ready to commit to a featur
 - Status: Exploring / Testing / Accepted / Rejected
 ```
 
+**Using this worksheet:** Use the idea card for a single question. Give it a stable ID if it will carry into another investigation. When consolidating, move the intended experience into the vision anchor, excluded behavior into guardrails and the untested idea into the Exploration Sandbox or Active Design Blockers as appropriate. Don't move it into Confirmed Core Loop & Active Features until the decision is actually made. For fields that don't apply, write Not applicable and a short reason. Use Unknown for missing information, Pending for work not yet performed and a link for information already recorded elsewhere. On a small project, keep the card as the working record and expand only when the decision needs it.
+
 **Worked example: Marsh Warden.** This fictional project carries through the four workbooks. See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|the original design example]] for its creature and tool rules. A team member proposes an automatic tracker that highlights the safest crossing.
 
 | Field | Example entry |

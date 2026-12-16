@@ -80,6 +80,8 @@ The worked paper model uses abstract turns and fully visible information. It doe
 - Open question / owner / next test:
 ```
 
+**Using this worksheet:** Use one card per relationship, not per object. Carry the relationship ID into the map, the shared contract and any affected tests. If several relationships depend on one rule, link the authoritative rule once. Record unresolved precedence or recovery boundaries in the Decision Record. For fields that don't apply, write Not applicable and a short reason. Use Unknown for missing information, Pending for work not yet performed and a link for information already recorded elsewhere. On a small project, keep the card as the working record and expand only when the decision needs it.
+
 **Worked example: Breakwater, BW-01.** A workshop requires power and produces repair material. A damaged generator supplies less power, making the workshop harder to operate. The repair action requires materials, creating a potential circular dependency.
 
 | Field | Candidate entry |

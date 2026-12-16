@@ -94,6 +94,8 @@ Choose one promise that would make you reconsider the pitch if it failed. Keep t
 - Owner and next test:
 ```
 
+**Using this worksheet:** Use the card for one risky assumption. Transfer the relevant phase findings into the corresponding master section. If the same risk appears in several phases, keep one decision and validation record and reference its ID from the other sections. Record the test result as Pending until the test occurs. For fields that don't apply, write Not applicable and a short reason. Use Unknown for missing information, Pending for work not yet performed and a link for information already recorded elsewhere. On a small project, keep the card as the working record and expand only when the decision needs it.
+
 **Worked example: Marsh Warden.** Following the [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump#Quick worksheet: turn an idea into a question\|idea card]], compare two versions of the same crossing. In A, clues show how the creature reacts to sound. In B, the same clues include a recommended lure placement. Keep tool range, creature movement, layout and controls unchanged.
 
 | Before testing | Example |

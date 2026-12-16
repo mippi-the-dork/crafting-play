@@ -75,6 +75,8 @@ This is not a requirement to use stealth mechanics. The same process can investi
 - Next decision / owner / retest:
 ```
 
+**Using this worksheet:** Use the card for one design question. Keep one session entry per participant or observation opportunity and link these records from the master brief. Transfer only the reconciled summaries to Diagnosis & Design Decision, retaining denominators, exclusions and deviations. Keep retest results Pending until collected. For fields that don't apply, write Not applicable and a short reason. Use Unknown for missing information, Pending for work not yet performed and a link for information already recorded elsewhere. On a small project, keep the card as the working record and expand only when the decision needs it.
+
 **Worked example: Lantern Run, LR-01.** A hypothetical observation is that a player waits behind cover after the sentinel has turned away. They may misunderstand its state, fear the crossing or be planning another route. Don't immediately reduce detection range.
 
 | Field | Candidate investigation |

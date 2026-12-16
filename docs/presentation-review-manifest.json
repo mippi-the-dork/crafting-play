@@ -5987,7 +5987,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump.md",
-      "sha256": "4c33a598d4e32df47db0786605ff60a800f6d24c87b8dffadee36df6ffd091de",
+      "sha256": "375b117ce49eaae9d634b2e32512ecee6d85d5c4e76fe59f6614c8c614b4c913",
       "url": "/game-design/workbooks-and-tools/ideation-and-discovery/unfiltered-ideation-and-the-context-dump/index.html",
       "checks": [
         "heading hierarchy",
@@ -6000,7 +6000,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook.md",
-      "sha256": "dc9bff104692888150868805aa51cfa68d9de069228ba9015d31b1850ff2d2dd",
+      "sha256": "59ad6085412335f019ff682b8ee15ddaeaa94bd23bae341675a9cf36975aa0f4",
       "url": "/game-design/workbooks-and-tools/pre-production/concept-stress-test-workbook/index.html",
       "checks": [
         "heading hierarchy",
@@ -6013,7 +6013,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook.md",
-      "sha256": "7eda2c215d9d7c83702e52d7350143be87d021b5aec676d75857bba12aee5c2a",
+      "sha256": "b3f0ea6829cb31808fccc19af07b6c8e1257c56261ec0e879ffb04b5952e2048",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/design-health-check-workbook/index.html",
       "checks": [
         "heading hierarchy",
@@ -6026,7 +6026,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook.md",
-      "sha256": "3bfc608b62ffcbf4d23ba7f4435d84c8882a7b8cf758b9c1b64700b4d8b72bf8",
+      "sha256": "2555282c2ceaa0900bcbab3bd37b92c8b9e47c3e4d2611e50660b43df8af5bae",
       "url": "/game-design/workbooks-and-tools/post-mortem/design-autopsy-workbook/index.html",
       "checks": [
         "heading hierarchy",
@@ -6052,7 +6052,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md",
-      "sha256": "b26898f4776a1c9c6c16ae14221970294c27831063a5a10be6ee9b64cbac9ee2",
+      "sha256": "00ed2849cef9ad28e30fb16642e1708ac53c1103c806e727d29b5f8fa3131d7f",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/index.html",
       "checks": [
         "heading hierarchy",
@@ -6065,7 +6065,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook.md",
-      "sha256": "e15c81191119af3bf07546af2e25054b56142f32a2b103a69769aa6e29671707",
+      "sha256": "15f7c49b916e9c29a1de40af334307f94eb0a271f07590aaf81e7af14761aa79",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/playtest-planning-and-iteration-workbook/index.html",
       "checks": [
         "heading hierarchy",
@@ -6078,7 +6078,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook.md",
-      "sha256": "ab8633739e5c955bda4779a5f2dc50ed5beff03a4704ba23640005eec12d9921",
+      "sha256": "8de74761e64cdb41eaf238071edc4276a6f2d717dd40231b4410d595d023cb9d",
       "url": "/game-design/workbooks-and-tools/pre-production/prototype-planning-and-evaluation-workbook/index.html",
       "checks": [
         "heading hierarchy",
@@ -6091,7 +6091,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook.md",
-      "sha256": "97be55bc2ce5741b7b3d59f65740e84f0b511f7edcb432c0175cd9a506605616",
+      "sha256": "ff81bc50437c5fd0bed7d091afb6ff5602917aaf8e2b64f1813acd2782d2e4b0",
       "url": "/game-design/workbooks-and-tools/pre-production/systems-and-dependencies-workbook/index.html",
       "checks": [
         "heading hierarchy",
@@ -6104,7 +6104,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook.md",
-      "sha256": "4a657937e5de8f0d8f0bc64129c17839b9a3c08d46ec9e3ddbd74eef37a6a0af",
+      "sha256": "1b474dd573d5af063f1d4a4c7daf5677e8803c2bac7aebf277cdc83035e6a371",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/content-design-and-scaling-workbook/index.html",
       "checks": [
         "heading hierarchy",

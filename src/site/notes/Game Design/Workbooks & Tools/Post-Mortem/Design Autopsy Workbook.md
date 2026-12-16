@@ -101,6 +101,8 @@ A useful retrospective records the conditions where something worked or failed, 
 - Confidence: Observed / Hypothesis / Supported / Unresolved
 ```
 
+**Using this worksheet:** Use the lesson card for one finding. Carry the relevant phase observations into the master brief, linking their evidence. Keep the proposed redesign separate from any tested result. Use a separate lesson record for each transferable recommendation and preserve the conditions and limitations rather than copying it as a permanent directive. For fields that don't apply, write Not applicable and a short reason. Use Unknown for missing information, Pending for work not yet performed and a link for information already recorded elsewhere. On a small project, keep the card as the working record and expand only when the decision needs it.
+
 **Worked example: Marsh Warden.** Imagine the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision\|health check]] led to a cue that announces the grazer's reaction without suggesting a route. In a hypothetical follow-up, players in a new crossing describe why the device worked and make their own placement choices.
 
 | Record | Example |
@@ -216,11 +218,12 @@ Once Phase 1 is complete, copy the code block below into your team's project vau
 ```
 ### Phase 1: Core Fantasy & Load-Bearing Wins
 - **Subject Game:** 
-- **Verified Load-Bearing Win:** 
-- **Primary Fantasy Driver Satisfied:** [ ] Mastery | [ ] Autonomy | [ ] Expression | [ ] Destruction
+- **Candidate or Supported Load-Bearing Win:** 
+- **Primary Fantasy Driver Satisfied:** [ ] Mastery | [ ] Autonomy | [ ] Expression | [ ] Destruction | [ ] Other | [ ] Unresolved
 - **Why It Worked (Grey-Box Mechanics):** 
 - **Extracted Design Rule for Future Vault:**
   - *Rule:* 
+- **Lesson record ID / evidence reference:**
 ```
 
 
@@ -312,9 +315,10 @@ Once Phase 2 is complete, copy the code block below into your team's project vau
 - **Subject Game:** 
 - **Observed Surface Symptom:** 
 - **Identified Collision Type:** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Control Conflict
-- **Root Cause Mechanics:** 
+- **Root Cause Mechanics (supported / suspected / unresolved):** 
 - **Forensic Lesson Extracted:**
   - *When [Mechanic A] and [Mechanic B] compete under [Observed Conditions], test [Mitigation Rule / Automation / Phase Separation] while preserving [Intended Challenge].*
+- **Lesson record ID / evidence reference:**
 ```
 
 
@@ -404,9 +408,10 @@ Once Phase 3 is complete, copy the code block below into your team's project vau
 - **Subject Game:** 
 - **Subverted Convention Audited:** 
 - **Intent vs. Reality:** 
-- **Legibility Assessment:** [ ] High Payoff (Keep / Replicate) | [ ] Gratuitous Friction (Revert to Standard)
+- **Legibility Assessment:** [ ] High Payoff | [ ] Gratuitous Friction | [ ] Mixed / Context-dependent | [ ] Unresolved
 - **Extracted Design Lesson:**
   - *Lesson:* Subverting [Standard Convention] only succeeds if supported by [Legibility Anchor / Mechanical Payoff].
+- **Lesson record ID / evidence reference:**
 ```
 
 
@@ -514,6 +519,7 @@ Once Phase 4 is complete, copy the code block below into your team's project vau
 - **Redesign Protocol Selected:** [ ] Surgical Isolation | [ ] Cognitive Offloading | [ ] Re-Anchoring
 - **Protected Load-Bearing Win:** 
   - *Verification:* Fix removes friction without degrading [Primary Fantasy / Core Loop].
+- **Lesson record ID / evidence reference:**
 ```
 
 
@@ -606,6 +612,7 @@ Once Phase 5 is complete, copy the code block below into your team's permanent d
   - *Rule:* 
   - *Applicability:* [ ] Combat | [ ] Economy | [ ] UI/UX | [ ] World Structure
 - **Vault Location Updated:** 
+- **Lesson record ID / evidence reference:**
 ```
 
 
@@ -621,7 +628,7 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 ```
 # [Game Title]: Design Autopsy & Teardown Brief
 
-> **Status:** Post-Mortem / External Teardown Complete  
+> **Status:** In Review / Findings Recorded / Follow-up Pending / Closed within Scope  
 > **Subject Game:** [Title & Version/Build Audited]  
 > **Teardown Type:** [ ] Internal Post-Mortem | [ ] External Game Teardown  
 > **Core Genre Hybrid:** [e.g., FPS + RTS / Action RPG + Automation]  
@@ -632,14 +639,14 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 ## 1. Executive Summary & Core Fantasy
 - **Primary Psychological Fantasy:** [e.g., Tactical Mastery / Creative Expression / High-Speed Destruction]
 - **Core Loop Summary:** 
-- **Overall Teardown Verdict:** [Brief 2-3 sentence overview of what made the game succeed or fail]
+- **Overall Teardown Findings:** [Brief summary within the observed scope, including unresolved questions]
 
 ---
 
-## 2. Verified Load-Bearing Design Wins (Archive & Replicate)
+## 2. Load-Bearing Design Wins (Candidate or Supported)
 - **Primary Load-Bearing Win:** 
 - **Why It Worked (Grey-Box Mechanics):** 
-- **Primary Psychological Driver Satisfied:** [ ] Mastery | [ ] Autonomy | [ ] Expression | [ ] Destruction
+- **Primary Psychological Driver Satisfied:** [ ] Mastery | [ ] Autonomy | [ ] Expression | [ ] Destruction | [ ] Other | [ ] Unresolved
 - **Extracted Reusable Design Rule:** 
   - *Rule:* 
 
@@ -649,14 +656,14 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 - **Primary Systemic Friction Point:** 
 - **Observed Surface Symptom:** [e.g., "Mid-game pacing crash at hour 10"]
 - **Identified Collision Type:** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Control Conflict
-- **Root Cause Mechanics:** 
+- **Root Cause Mechanics (supported / suspected / unresolved):** 
 - **Forensic Lesson Learned:** 
 
 ---
 
 ## 4. Innovation & Convention Subversion Post-Mortem
 - **Subverted Genre Convention:** 
-- **Legibility Assessment:** [ ] High Payoff (Keep / Replicate) | [ ] Gratuitous Friction (Revert to Standard)
+- **Legibility Assessment:** [ ] High Payoff | [ ] Gratuitous Friction | [ ] Mixed / Context-dependent | [ ] Unresolved
 - **Key Takeaway:** 
 
 ---
@@ -670,12 +677,24 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 
 ---
 
-## 6. Permanent Transferable Design Rules (Vault Directives)
+## 6. Contextual Transferable Design Rules (Vault Directives)
 *Record these recommendations, evidence and applicability in your studio's design wiki:*
 
 1. **Directive 1 (Combat / Controls):** 
 2. **Directive 2 (UI / UX / Cognitive Load):** 
 3. **Directive 3 (Pacing / Economy):** 
+
+## 7. Evidence & Lesson Record
+*Repeat for each distinct finding. Reference the ID from the relevant sections above.*
+- Lesson ID / affected phase:
+- Build / mode / situation / source:
+- Intended experience (documented or inferred):
+- Observation and evidence limitations:
+- Explanation / competing explanations:
+- Proposed change / actual test result (if any):
+- Recommendation / applicable conditions / exceptions:
+- Confidence / next question / owner or responsible reviewer:
+- Evidence location:
 ```
 
 Keep a dated evidence record with each phase output (build, observation, source, competing explanations, confidence, proposed test and owner). Use [[Game Design/Theory/Analysis of Successful Game Designs\|Analysis of Successful Game Designs]] for examples of analytical scope and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] when the subject is still in production. For game feel, see Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel-A-Games-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282) (2008). For connecting rules to player experience, see Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).

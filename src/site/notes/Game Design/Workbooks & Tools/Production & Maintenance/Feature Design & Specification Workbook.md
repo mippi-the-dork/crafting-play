@@ -78,6 +78,8 @@ Choose one action with a meaningful outcome. Write enough of the rule that anoth
 - Player experience check:
 ```
 
+**Using this worksheet:** Use the card for one player action. Consolidate phases 1–3 into the first three master sections; move the feedback requirements from phase 2 and the supported configuration checks from phase 4 into Player Communication. Carry the acceptance cases from phase 4 and ownership from phase 5. Put unresolved decisions from every phase into the Decision Record rather than copying them into every section. For fields that don't apply, write Not applicable and a short reason. Use Unknown for missing information, Pending for work not yet performed and a link for information already recorded elsewhere. On a small project, keep the card as the working record and expand only when the decision needs it.
+
 **Worked example: Skyreach, GR-01.** The original pitch says the player can grapple across a gap using one charge. One developer interprets that as spending a charge when the button is pressed. Another spends it when the player reaches the anchor.
 
 | Field | Candidate entry |

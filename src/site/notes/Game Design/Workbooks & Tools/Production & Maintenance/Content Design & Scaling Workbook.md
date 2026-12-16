@@ -79,6 +79,8 @@ The paper exercise is a deliberately small model of the route decisions. It does
 - Open dependencies / owner / next review:
 ```
 
+**Using this worksheet:** Use the card for one content family. Transfer the five phase outputs into the corresponding master sections. Keep the individual content IDs and review records in the content inventory, linking it from the framework. Separate supported configurations from selected candidates and actual accepted pieces; estimates are not measurements. For fields that don't apply, write Not applicable and a short reason. Use Unknown for missing information, Pending for work not yet performed and a link for information already recorded elsewhere. On a small project, keep the card as the working record and expand only when the decision needs it.
+
 **Worked example: Waystation, WS-01.** The player reaches an outpost containing a powered shortcut and an ordinary path. Powering the shortcut spends charge that could be used at a later outpost.
 
 | Field | Candidate entry |
