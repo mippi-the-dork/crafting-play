@@ -6039,8 +6039,21 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "c55e9ffdedee905c8d6749b3601d99eddcc5a63eeebd265246b5ce15cc6a9b54",
+      "sha256": "f13693822737891552c5dae5315c96ee783732f00a9b6a15bcbeb452d80e95ba",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md",
+      "sha256": "52781599d334ff22702a1a394d7fac47c24d45a5fad7a8de98ab8e446d48ea69",
+      "url": "/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

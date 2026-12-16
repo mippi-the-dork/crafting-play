@@ -12,6 +12,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 |---|---|
 | Sort ideas into a coherent vision and identify what's still unknown | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump|Unfiltered Ideation & The Context Dump]] |
 | Stress-test a pitch before committing to production | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] |
+| Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] |
 
@@ -39,6 +40,14 @@ Identify what the player actually does, how systems might compete for attention 
 
 ### Production & Maintenance
 
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]]**
+
+Turn design intent into a player-facing contract. Establish observable behavior, shared rules, acceptance cases and ownership without prescribing every implementation detail.
+
+- Bring: feature intent, current notes or prototype, representative situations and known constraints.
+- Output: a Feature Design Specification.
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook#Quick worksheet: turn an idea into a feature contract|Feature contract card]].
+
 **[[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]]**
 
 Work from observations in a playable build. Investigate competing explanations before changing rules, adding features or cutting content. Agree on what to test and what the team needs to preserve.
@@ -59,7 +68,7 @@ Examine the rules, decisions and feedback that contributed to an experience. Rec
 
 ## Carry a decision through development
 
-Marsh Warden is a fictional game used across the four workbooks. The designer wants players to interpret a creature's behavior and choose where to place a lure. The proposal to recommend a placement raises question MW-01: would the recommendation help players learn or replace the decision they are supposed to make?
+Marsh Warden is a fictional game used across the workbook collection. The designer wants players to interpret a creature's behavior and choose where to place a lure. The proposal to recommend a placement raises question MW-01: would the recommendation help players learn or replace the decision they are supposed to make?
 
 | Stage | What the designer records |
 |---|---|

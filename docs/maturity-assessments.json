@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "c55e9ffdedee905c8d6749b3601d99eddcc5a63eeebd265246b5ce15cc6a9b54",
+    "sha256": "f13693822737891552c5dae5315c96ee783732f00a9b6a15bcbeb452d80e95ba",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13472,16 +13472,45 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Directory descriptions, inputs and deliverables checked against four existing workbook sources; MW-01 remains hypothetical.",
+      "accuracy": "Prior four descriptions checked in pass 273; added Feature Design & Specification description against current manuscript.",
       "depth": "Explains stage and problem-based selection, scope, small worksheets and continuity within directory scope.",
       "application": "Direct paths to full workbooks and four copy-ready worksheets.",
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending.",
-      "integration": "14/14 wiki occurrences reconciled with existing assessment inventory; four quick worksheet headings checked directly in pinned source.",
+      "integration": "17/17 wiki occurrences reconciled; four prior worksheet targets verified in pass 273 and new feature contract heading checked directly.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Capture requested at existing 390, 768 and 1440 px viewports; inspect pinned navigation and tables.",
-      "completeness": "All four currently published workbooks represented by stage, problem, prerequisites, output and quick route; future unpublished candidates intentionally excluded."
+      "completeness": "All five current workbooks represented by stage, problem, prerequisites, output and quick route; unpublished candidates excluded."
+    }
+  },
+  "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
+    "sha256": "52781599d334ff22702a1a394d7fac47c24d45a5fad7a8de98ab8e446d48ea69",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Source-based review of fictional candidate rule consistency; broader professional and independent subject review pending.",
+      "depth": "Five guided phases, each with guardrail, audit, red flag, resolution and spec entry; covers intent through handoff.",
+      "application": "Quick card, five modular phase entries, master spec and filled Skyreach example.",
+      "examples": "Skyreach candidate includes accepted/rejected/aborted cases, unresolved GR-02 and contrasting crafting example; MW-01 continuity explicitly hypothetical.",
+      "verification": "Expected results reviewed in source; no independent learner, engine or collaborator interpretation testing performed.",
+      "readability": "Source structure compared with Concept Stress-Test and Health Check precedents; rendered review pending.",
+      "integration": "24/24 internal link occurrences matched to current registry; no section-target links in workbook. New directory reciprocal route registered.",
+      "references": "Original instructional examples and contextual internal links; no external attributed claims.",
+      "presentation": "Capture requested at 390, 768 and 1440 px; tables, diagram, templates and hierarchy require rendered review.",
+      "completeness": "All five phases and synthesis, worked candidate, boundaries, owner and handoff included; independent use pending under verification."
     }
   }
 }
