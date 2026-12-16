@@ -5880,6 +5880,71 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Upcoming Case Studies/League of Legends - Game Theory.md",
+      "sha256": "7a840d28f8df621200c2f3f8cbd4f8cdda0d2f74120ee5a55bd96e696e76e053",
+      "url": "/game-design/theory/case-studies/upcoming-case-studies/league-of-legends-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Upcoming Case Studies/Mario Kart - Game Theory.md",
+      "sha256": "6bce6d12ed427fbd638bbc1d570949951e95fc8ad6402bdaa5e72ea4918f9054",
+      "url": "/game-design/theory/case-studies/upcoming-case-studies/mario-kart-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory.md",
+      "sha256": "9e0cba7633ab8bc7d4d5d4b4d43668366d41e2d88a4e3070c93e71dbb1bf51c3",
+      "url": "/game-design/theory/case-studies/upcoming-case-studies/the-legend-of-zelda-breath-of-the-wild-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Upcoming Case Studies/The Sims - Game Theory.md",
+      "sha256": "4b8f2fda03b555280fe32fd197ad7e96b4624d4daca9b883d88dc3c8e16832d3",
+      "url": "/game-design/theory/case-studies/upcoming-case-studies/the-sims-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory.md",
+      "sha256": "2b68585e7f61c2fa4c237824f1e0b39f266019faccb82c8866eb01d23f53d50d",
+      "url": "/game-design/theory/case-studies/upcoming-case-studies/world-of-warcraft-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

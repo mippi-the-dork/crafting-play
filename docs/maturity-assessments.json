@@ -13096,5 +13096,150 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Season and mode-specific mechanical verification, representative map tests and direct presentation review pending."
     }
+  },
+  "Game Design/Theory/Case Studies/Upcoming Case Studies/League of Legends - Game Theory.md": {
+    "sha256": "7a840d28f8df621200c2f3f8cbd4f8cdda0d2f74120ee5a55bd96e696e76e053",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and prior selected model checks; comprehensive commercial, formal and research-claim verification pending.",
+      "depth": "Separates coordination equilibrium, marginal contribution, information signals and individual opportunity costs.",
+      "application": "Compare reward changes against communication changes; measure arrival, cue comprehension, follow-through and lost resources.",
+      "examples": "Contest-or-farm payoff matrix, marginal team benefit and conditional readiness-signal model.",
+      "verification": "Pass 254 recorded 68 selected arithmetic and rule assertions across this five-note batch; no new comprehensive or empirical verification claimed.",
+      "readability": "Source instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "12/12 wiki occurrences matched against assessment registry or remaining inventory; 2/2 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "5 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Patch-specific claims and empirical coordination behavior need comprehensive verification."
+    }
+  },
+  "Game Design/Theory/Case Studies/Upcoming Case Studies/Mario Kart - Game Theory.md": {
+    "sha256": "6bce6d12ed427fbd638bbc1d570949951e95fc8ad6402bdaa5e72ea4918f9054",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and prior selected model checks; comprehensive commercial, formal and research-claim verification pending.",
+      "depth": "Separates simultaneous strategic choices, reaction windows, resource availability and conditional response probabilities.",
+      "application": "Instrument availability, recognition, response initiation, activation and actual defensive effect separately.",
+      "examples": "Mixed equilibrium, warning-time budget and conditional counterplay chain.",
+      "verification": "Pass 254 recorded 68 selected arithmetic and rule assertions across this five-note batch; no new comprehensive or empirical verification claimed.",
+      "readability": "Source instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "11/11 wiki occurrences matched against assessment registry or remaining inventory; 1/1 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "5 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Item configuration and defensive mechanics require comprehensive verification and representative player testing."
+    }
+  },
+  "Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory.md": {
+    "sha256": "9e0cba7633ab8bc7d4d5d4b4d43668366d41e2d88a4e3070c93e71dbb1bf51c3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and prior selected model checks; comprehensive commercial, formal and research-claim verification pending.",
+      "depth": "Separates decision theory, strategic interaction and systemic exploration; develops perfect, imperfect and stale information models.",
+      "application": "Compare observation timing, cue reliability, state transitions and route commitments without assuming AI implementation.",
+      "examples": "Route expected utilities, imperfect scouting and state-transition example.",
+      "verification": "Pass 254 recorded 68 selected arithmetic and rule assertions across this five-note batch; no new comprehensive or empirical verification claimed.",
+      "readability": "Source instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "12/12 wiki occurrences matched against assessment registry or remaining inventory; 0/0 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "4 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "GDC recording and comprehensive game-specific claims remain unverified; practical scouting tests pending."
+    }
+  },
+  "Game Design/Theory/Case Studies/Upcoming Case Studies/The Sims - Game Theory.md": {
+    "sha256": "4b8f2fda03b555280fe32fd197ad7e96b4624d4daca9b883d88dc3c8e16832d3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and prior selected model checks; comprehensive commercial, formal and research-claim verification pending.",
+      "depth": "Distinguishes strategic contention from scheduling; explains reservation, occupancy, deadline feasibility and cancellation.",
+      "application": "Compare reservations, queues and idle-time reuse with manual redirection and changing priorities.",
+      "examples": "Shared computer matrix, reservation flowchart and workstation deadline examples.",
+      "verification": "Pass 254 recorded 68 selected arithmetic and rule assertions across this five-note batch; no new comprehensive or empirical verification claimed.",
+      "readability": "Source instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "10/10 wiki occurrences matched against assessment registry or remaining inventory; 1/1 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "3 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Original release manual, autonomy claims and representative scheduling implementation remain subject to verification."
+    }
+  },
+  "Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory.md": {
+    "sha256": "2b68585e7f61c2fa4c237824f1e0b39f266019faccb82c8866eb01d23f53d50d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and prior selected model checks; comprehensive commercial, formal and research-claim verification pending.",
+      "depth": "Distinguishes personal incentives, role interdependence, independent and shared-cause failures and economic opportunity costs.",
+      "application": "Test backup behavior after isolated versus shared failures; compare order costs and alternate earnings.",
+      "examples": "Mechanic contribution matrix, console backup probabilities and crafting commission break-even.",
+      "verification": "Pass 254 recorded 68 selected arithmetic and rule assertions across this five-note batch; no new comprehensive or empirical verification claimed.",
+      "readability": "Source instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "16/16 wiki occurrences matched against assessment registry or remaining inventory; 1/1 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "6 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Historical raid and profession rules, correlated failure assumptions and practical encounter evidence require further review."
+    }
   }
 }
