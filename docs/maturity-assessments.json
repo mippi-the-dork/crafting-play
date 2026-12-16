@@ -1218,7 +1218,7 @@
     }
   },
   "Game Design/Mathematics for Game Designers/Mathematics for Game Designers.md": {
-    "sha256": "960e1e70a31bdc392819d0081dc928dc08e3e50f8ca1a3f02c69850e2923120b",
+    "sha256": "c42d3935c1bdb89294829129b33a30ce165340ca48891ec930231cd25135a452",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -1234,14 +1234,14 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Study path scopes mathematical predictions and implementation assumptions.",
+      "accuracy": "Re-reviewed current study path's mathematical predictions and implementation assumptions; both numerical examples and stated limits checked. External resource attribution remains pending separately.",
       "depth": "Source review passes 62–63: Study path scopes mathematical predictions and implementation assumptions. Explains applicable conditions and limits.",
       "application": "Problem-based index, formula reading and corridor example, links to all eighteen chapters.",
       "examples": "Problem-based index, formula reading and corridor example, links to all eighteen chapters.; uses explicit hypothetical inputs and assumptions.",
-      "verification": "12/4=3 seconds versus two-second safe window; linked exercises require their own assessments.",
-      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
-      "integration": "Checked 54 qualified link occurrences and 6 section targets against current repository source.",
-      "references": "External destination and attribution checks pending: https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My; https://immersivemath.com/ila/index.html; https://www.youtube.com/watch?v=MOYiVLEnhrw; https://www.3blue1brown.com/; https://www.redblobgames.com/; https://www.khanacademy.org/math/statistics-probability; https://www.desmos.com/calculator; https://gamemath.com/book/; https://gafferongames.com/post/fix_your_timestep/",
+      "verification": "Rechecked current study path: 4 m/s × 0.5 s = 2 m; 12 m / 4 m/s = 3 s, exceeding a 2 s safe window. Constant speed and unobstructed path assumptions stated. Linked exercises assessed separately.",
+      "readability": "Re-reviewed current source structure, introductory problem-based index, formula notation, online learning resources and corridor example. Rendered readability pending.",
+      "integration": "Reconciled 54/54 qualified wiki occurrences against the complete registry; six section headings checked in pinned source.",
+      "references": "Eleven external HTTP occurrences inventoried including the Jorge Rodriguez channel and official Desmos guide; current destination and attribution verification pending.",
       "presentation": "Pending rendered review; capture request added.",
       "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
     }
@@ -2444,7 +2444,7 @@
       "depth": "Pass",
       "application": "Pass",
       "examples": "Pass",
-      "verification": "Pass",
+      "verification": "Pending",
       "readability": "Pass",
       "integration": "Pass",
       "references": "Not applicable",
@@ -2460,7 +2460,8 @@
       "integration": "16 wiki occurrences resolved against current tree, 4 section occurrences matched exact destination headings in pass 96.",
       "references": "Original fictional examples and rule reasoning; no attributed external claims identified.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Boss Design.md": {
@@ -2488,7 +2489,8 @@
       "integration": "5 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
       "references": "Pass 95 reconciled 3 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Combat Balancing and Tuning.md": {
@@ -2500,7 +2502,7 @@
       "depth": "Pass",
       "application": "Pass",
       "examples": "Pass",
-      "verification": "Pass",
+      "verification": "Pending",
       "readability": "Pass",
       "integration": "Pass",
       "references": "Pending",
@@ -2516,7 +2518,8 @@
       "integration": "12 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
       "references": "Pass 95 reconciled 2 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Combat Design Fundamentals.md": {
@@ -2544,7 +2547,8 @@
       "integration": "10 wiki occurrences resolved against current tree, 1 section occurrences matched exact destination headings in pass 96.",
       "references": "Pass 95 reconciled 2 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Combat Design Practice Exercise.md": {
@@ -2556,7 +2560,7 @@
       "depth": "Pass",
       "application": "Pass",
       "examples": "Pass",
-      "verification": "Pass",
+      "verification": "Pending",
       "readability": "Pass",
       "integration": "Pass",
       "references": "Not applicable",
@@ -2572,7 +2576,8 @@
       "integration": "9 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
       "references": "Original fictional examples and rule reasoning; no attributed external claims identified.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Combat Design.md": {
@@ -2600,7 +2605,8 @@
       "integration": "56 wiki occurrences resolved against current tree, 2 section occurrences matched exact destination headings in pass 96.",
       "references": "Pass 95 reconciled 4 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Combat Documentation and Production.md": {
@@ -2628,7 +2634,8 @@
       "integration": "9 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
       "references": "Pass 95 reconciled 2 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Combat Encounter Pacing.md": {
@@ -2656,7 +2663,8 @@
       "integration": "11 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
       "references": "Pass 95 reconciled 2 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Combat Game Feel.md": {
@@ -2684,7 +2692,8 @@
       "integration": "12 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
       "references": "Pass 95 reconciled 5 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Combat Loops and Decision Making.md": {
@@ -2696,7 +2705,7 @@
       "depth": "Pass",
       "application": "Pass",
       "examples": "Pass",
-      "verification": "Pass",
+      "verification": "Pending",
       "readability": "Pass",
       "integration": "Pass",
       "references": "Pending",
@@ -2712,7 +2721,8 @@
       "integration": "7 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
       "references": "Pass 95 reconciled 1 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
-      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links.",
+      "verification": "No verification evidence recorded in the existing assessment; independent checks remain pending. This entry records the evidence gap, not completion of a test."
     }
   },
   "Game Design/Combat Design/Combat Playtesting.md": {
