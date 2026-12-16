@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "f13693822737891552c5dae5315c96ee783732f00a9b6a15bcbeb452d80e95ba",
+      "sha256": "85fb5670ac73fe40edfac80667b0d39e5d006e8f756dc77d923ee6edcbf4b29a",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6054,6 +6054,19 @@
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md",
       "sha256": "7f98df7e34244ce33831c9caa5a413ac09318403fc3eb2815430e0e7b7b1f017",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook.md",
+      "sha256": "bdeaea34fdb848163dab7198857efbd72ad35baa10123baaf32ad8fd91592834",
+      "url": "/game-design/workbooks-and-tools/production-and-maintenance/playtest-planning-and-iteration-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

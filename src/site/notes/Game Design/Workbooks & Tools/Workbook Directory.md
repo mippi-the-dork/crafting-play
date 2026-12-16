@@ -13,6 +13,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Sort ideas into a coherent vision and identify what's still unknown | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump|Unfiltered Ideation & The Context Dump]] |
 | Stress-test a pitch before committing to production | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] |
 | Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] |
+| Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] |
 
@@ -47,6 +48,14 @@ Turn design intent into a player-facing contract. Establish observable behavior,
 - Bring: feature intent, current notes or prototype, representative situations and known constraints.
 - Output: a Feature Design Specification.
 - Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook#Quick worksheet: turn an idea into a feature contract|Feature contract card]].
+
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]]**
+
+Plan and conduct a focused playtest, preserve the evidence, compare explanations and establish a bounded iteration and retest.
+
+- Bring: a design question, testable artifact, relevant participants and known constraints.
+- Output: a Playtest & Iteration Brief.
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook#Quick worksheet: turn an observation into a test|Playtest investigation card]].
 
 **[[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]]**
 

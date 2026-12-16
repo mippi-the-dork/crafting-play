@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "f13693822737891552c5dae5315c96ee783732f00a9b6a15bcbeb452d80e95ba",
+    "sha256": "85fb5670ac73fe40edfac80667b0d39e5d006e8f756dc77d923ee6edcbf4b29a",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13472,16 +13472,16 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Prior four descriptions checked in pass 273; added Feature Design & Specification description against current manuscript.",
+      "accuracy": "Prior five descriptions reviewed; added Playtest Planning & Iteration description checked against manuscript.",
       "depth": "Explains stage and problem-based selection, scope, small worksheets and continuity within directory scope.",
       "application": "Direct paths to full workbooks and four copy-ready worksheets.",
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending.",
-      "integration": "17/17 wiki occurrences reconciled; four prior worksheet targets verified in pass 273 and new feature contract heading checked directly.",
+      "integration": "20/20 wiki occurrences matched; earlier five quick headings verified in prior passes and sixth checked in current source.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Capture requested at existing 390, 768 and 1440 px viewports; inspect pinned navigation and tables.",
-      "completeness": "All five current workbooks represented by stage, problem, prerequisites, output and quick route; unpublished candidates excluded."
+      "completeness": "All six current workbooks represented; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
@@ -13511,6 +13511,35 @@
       "references": "Original instructional examples and contextual internal links; no external attributed claims.",
       "presentation": "Rebound capture request after source corrections; rendered review pending.",
       "completeness": "All five phases and synthesis, worked candidate, boundaries, owner and handoff included; independent use pending under verification."
+    }
+  },
+  "Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook.md": {
+    "sha256": "bdeaea34fdb848163dab7198857efbd72ad35baa10123baaf32ad8fd91592834",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Source review of fictional comparison, scoring and timing boundaries; independent subject review pending.",
+      "depth": "Five diagnostic phases cover question, preparation, session, diagnosis and revalidation.",
+      "application": "Quick card, five modular entries, master brief and filled Lantern Run case.",
+      "examples": "Invented participant-level dataset with missing and assisted outcomes, six timing boundary cases and pending follow-up.",
+      "verification": "Source arithmetic and paper fixture checks executed; no human participants, engine tests or independent learner evaluation.",
+      "readability": "Uses established diagnostic hierarchy, explicit mindset and concise tables; direct rendered review pending.",
+      "integration": "16/16 wiki occurrences matched to current registry; no section links within workbook; directory quick heading checked.",
+      "references": "Original instructional examples, internal chapter links, no external attributed claims.",
+      "presentation": "Capture requested at 390, 768 and 1440 px; inspect tables and templates.",
+      "completeness": "Complete five-phase workflow with master artifact, filled example, ownership, limitations and handoff."
     }
   }
 }
