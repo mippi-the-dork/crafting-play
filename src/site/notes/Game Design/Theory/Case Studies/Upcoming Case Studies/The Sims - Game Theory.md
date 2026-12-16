@@ -10,6 +10,8 @@ The Sims gives players influence over a household whose members have needs, rela
 
 Maxis and EA's *The Sims 4 Player's Guide* (2014) describes its sandbox structure and the goals provided by Aspirations. The publisher's *Whims, Aspirations, and Goals: A Quick Guide* (2014) discusses the original release's goal systems. Later updates changed some of those features, so the description needs a version context.
 
+EA's [March 17, 2026 update notes](https://www.ea.com/games/the-sims/the-sims-4/news/update-3-17-2026) document changes to autonomous socializing, flirting and repeated object use. This is a dated example of autonomy behavior changing after release, not evidence of the internal scheduling algorithm or of our hypothetical reservation policy.
+
 ## Scheduling is not automatically game theory
 
 A single Sim choosing among sleeping, eating, working or socializing is mainly a resource and scheduling problem. Time spent on one activity can't be spent on another. The importance of each activity depends on needs, opportunities and the player's goals.

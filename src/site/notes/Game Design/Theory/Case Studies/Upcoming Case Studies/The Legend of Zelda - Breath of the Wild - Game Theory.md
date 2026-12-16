@@ -8,7 +8,9 @@
 
 A player approaches a camp and notices a fire, several enemies, loose objects and nearby terrain. They can choose a direct fight, look for a different route or experiment with how objects interact. Shared world rules make several of those approaches plausible. Compare experimentation with shared rules in the [[Game Design/Theory/Case Studies/Minecraft - Game Theory\|Minecraft case study]], including contexts where other players introduce strategic interaction.
 
-Nintendo's official features overview describes player-directed exploration. Takuhiro Dohta, Hidemaro Fujibayashi and Satoru Takizawa discuss convention-breaking design changes in their GDC 2017 presentation, [*Change and Constant: Breaking Conventions with The Legend of Zelda: Breath of the Wild*](https://gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions). That does not establish that the game's systems are formal game theory implementations.
+Nintendo's official features overview describes player-directed exploration. Takuhiro Dohta, Hidemaro Fujibayashi and Satoru Takizawa discuss convention-breaking design changes in their GDC 2017 presentation, [*Change and Constant: Breaking Conventions with The Legend of Zelda: Breath of the Wild*](https://www.gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions-with-The-Legend-of-Zelda-Breath-of-the-Wild). That does not establish that the game's systems are formal game theory implementations.
+
+Nintendo's [official features overview](https://zelda.nintendo.com/features/) describes surveying terrain from high points and choosing one's own route; its [2016 E3 announcement](https://www.nintendo.com/en-gb/News/2016/June/Nintendo-gives-players-unprecedented-freedom-of-adventure-in-The-Legend-of-Zelda-Breath-of-the-Wild-1113442.html) describes exploration without a predetermined path. These are documented player-facing opportunities, not evidence of the enemy-state probabilities in the scouting exercise.
 
 ## Decision theory and systemic play
 

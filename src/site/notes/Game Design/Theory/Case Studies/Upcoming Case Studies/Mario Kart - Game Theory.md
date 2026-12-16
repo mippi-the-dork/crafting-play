@@ -35,6 +35,8 @@ Item systems can create opportunities for changes in position. The important que
 
 Nintendo documents configurable item rules. Test which items are available under the selected settings. Test rules separately rather than describing one fixed balance for every match. A mechanism that helps trailing racers does not automatically make the game fair, nor does it imply every player prefers close races.
 
+Nintendo's [advanced racing guide](https://www.nintendo.com/jp/ichikara/aabpa/02_en.html) describes holding certain items behind the vehicle to intercept threats from behind. The [official update history](https://en-americas-support.nintendo.com/app/answers/detail/a_id/26098/) documents Custom Items and subsequent adjustments to item selection. These sources establish available mechanics and historical changes, not exact item probabilities or guaranteed defensive success.
+
 A terminal ranking can be modeled as constant sum if it distributes fixed points. Enjoyment, progression and team goals may have different payoff structures. See [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]].
 
 ## Design exercise

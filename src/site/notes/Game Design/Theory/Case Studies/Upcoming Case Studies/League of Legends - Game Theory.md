@@ -10,6 +10,8 @@ League of Legends (Riot Games, 2009) combines individual character control with 
 
 Riot's [*How to Play League of Legends*](https://www.leagueoflegends.com/en-us/how-to-play/) describes the basic team structure, lanes and win condition. The actual value of a particular champion, strategy or item depends on the match and patch. See [[Game Design/Genre Dissection/Game Genres/Strategy#MOBA\|MOBA]].
 
+The [2026 Season One preview](https://www.leagueoflegends.com/en-us/news/dev/dev-2026-season-one-gameplay-preview/) describes intended vision changes, while [patch 26.1 notes](https://www.leagueoflegends.com/en-us/news/game-updates/patch-26-1-notes/) document the initial implementation of Faelights and related vision changes. These dated sources illustrate why the information available to a team must be specified by patch; they do not establish current balance or the probabilities in the coordination exercise.
+
 ## Individual incentives and team outcomes
 
 A player may choose to collect resources, help a teammate, defend a route or participate in an objective. The benefit depends on what the other nine players do. A teammate who wants to develop their own character may delay an objective that would help the team.
