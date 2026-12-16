@@ -76,7 +76,7 @@ Consider two players who can contribute to a shared generator or keep their reso
 
 The totals are 6, 5, 5 and 2. This is a non-zero-sum prisoner's dilemma model. Keeping resources is individually better regardless of the other player's choice, but both contributing produces a better shared outcome than both keeping. The model shows why adding a shared objective alone doesn't guarantee cooperation.
 
-[Pandemic](https://www.zmangames.com/game/pandemic/) offers a shared win or loss for a cooperative board-game group. RPG parties and MMO guilds may produce rewards for several players through shared effort, trading or information. RTS alliances may make cooperation useful for a time while leaving incentives to defect. In each case define the participants and payoffs before classifying the interaction.
+[Pandemic](https://www.zmangames.com/game/pandemic/) offers a shared win or loss for a cooperative board-game group, as described in the publisher's [series overview](https://www.zmangames.com/universe/pandemic-universe/). RPG parties and MMO guilds may produce rewards for several players through shared effort, trading or information. RTS alliances may make cooperation useful for a time while leaving incentives to defect. In each case define the participants and payoffs before classifying the interaction.
 
 ### Design Strategies for Non-Zero-Sum Games
 

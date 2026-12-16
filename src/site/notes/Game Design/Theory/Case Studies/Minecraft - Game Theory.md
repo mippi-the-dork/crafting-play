@@ -20,7 +20,7 @@ Creative mode provides broad access to blocks and tools without the ordinary Sur
 
 ### 3. Hardcore and Asymmetric Multiplayer Modes
 
-Hardcore restricts continued active play after death, usually allowing spectator access afterward. Ordinary Survival death and inventory treatment depend on settings. BedWars and Hunger Games-style servers add separate rules and win conditions. Don't treat their competitive systems as vanilla Minecraft.
+Hardcore restricts continued active play after death; the official [game modes help page](https://help.minecraft.net/hc/en-us/articles/360058743992-Minecraft-Differences-Between-Creative-Survival) describes spectator access after death. Ordinary Survival death and inventory treatment depend on settings. BedWars and Hunger Games-style servers add separate rules and win conditions. Don't treat their competitive systems as vanilla Minecraft.
 
 ### 4. Procedural Architecture and Biome Economics
 
@@ -214,7 +214,7 @@ In a faction-enabled server, control of additional territory may increase access
 
 ## Ensuring Fair Play and Server Competitiveness
 
-Land-claim tools such as WorldGuard or GriefPrevention are optional third-party server tools, not vanilla systems. Protection, moderation and anti-cheat implementations differ by server. Coordinate with engineering and moderation teams, define expected behavior and test legitimate edge cases before restricting player actions. See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]].
+Land-claim tools such as WorldGuard or GriefPrevention are optional third-party server tools, not vanilla systems. The [WorldGuard region documentation](https://worldguard.enginehub.org/en/latest/regions/) describes configurable regions, membership and flags; it does not establish which policies a specific server enables. Protection, moderation and anti-cheat implementations differ by server. Coordinate with engineering and moderation teams, define expected behavior and test legitimate edge cases before restricting player actions. See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]].
 
 ## Influence of Player Behavior and Psychology
 
@@ -327,4 +327,4 @@ These are hypothetical server rules, not vanilla Minecraft behavior. The design 
 
 ### References
 
-Mojang Studios, [*All Game Modes in Minecraft*](https://help.minecraft.net/hc/en-us/articles/360058743992-Minecraft-Differences-Between-Creative-Survival) and [*Spawning and Dying in Minecraft*](https://www.minecraft.net/en-us/article/spawning-and-dying). Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Robert Axelrod and William D. Hamilton (1981), [*The Evolution of Cooperation*](https://doi.org/10.1126/science.7466396). John Maynard Smith and George R. Price (1973), [*The Logic of Animal Conflict*](https://www.nature.com/articles/246015a0). Daniel Kahneman and Amos Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*. The server scenarios and numerical payoffs are original illustrative models.
+Mojang Studios, [*All Game Modes in Minecraft*](https://help.minecraft.net/hc/en-us/articles/360058743992-Minecraft-Differences-Between-Creative-Survival) and [*Spawning and Dying in Minecraft*](https://www.minecraft.net/en-us/article/spawning-and-dying). Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Robert Axelrod and William D. Hamilton (1981), [*The Evolution of Cooperation*](https://doi.org/10.1126/science.7466396). John Maynard Smith and George R. Price (1973), [*The Logic of Animal Conflict*](https://www.nature.com/articles/246015a0). Daniel Kahneman and Amos Tversky (1979), [*Prospect Theory: An Analysis of Decision under Risk*](https://doi.org/10.2307/1914185), Econometrica 47(2), 263-291. The server scenarios and numerical payoffs are original illustrative models.

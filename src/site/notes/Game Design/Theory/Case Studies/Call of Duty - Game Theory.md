@@ -14,7 +14,7 @@ Team Deathmatch rewards team eliminations, and individual fights contribute to t
 
 ### 2. Objective-Based Tactical Modes
 
-In Modern Warfare III's Domination, teams capture control points to earn score. Hardpoint uses a rotating objective that scores while a team controls it. Search and Destroy uses round-based plant and defuse objectives with one life per player in a round. These rules change the value of time, location and survival.
+In Modern Warfare III's [Domination](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-domination), teams earn periodic points for controlled flags. [Hardpoint](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-hardpoint) uses a rotating scoring objective. [Search and Destroy](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-guides-modes-search-destroy) uses round-based plant and defuse objectives with one life per player in a round. These rules change the value of time, location and survival.
 
 ### 3. Loadout Customization and Asymmetric Variables
 
@@ -180,7 +180,7 @@ Record the objective state before the decision and after the engagement. Countin
 
 ## Work backward from the objective rotation
 
-Activision's Hardpoint guide recommends learning the order of objective locations. The following fictional greybox example demonstrates why that knowledge can matter. It isn't an estimate of travel times or scoring rates in a real Call of Duty map.
+Activision's Hardpoint guide recommends learning the rotation order rather than relying solely on the ten-second advance notice described in that guide. The following fictional greybox example demonstrates why that knowledge can matter. It isn't an estimate of travel times or scoring rates in a real Call of Duty map.
 
 Assume the current point expires in 12 seconds. A teammate needs eight seconds to travel to the next location and three seconds to get into a useful defensive position.
 
@@ -224,4 +224,4 @@ In a greybox, hold objective timing constant while varying travel-time uncertain
 
 ### References
 
-Activision, official Modern Warfare III (2023) guides: [Multiplayer: How to Play](https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-III-training-multiplayer-how-to-play), [Hardpoint](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-hardpoint), [Domination](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-domination), [Search & Destroy](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-guides-modes-search-destroy), [Weapons and Loadouts](https://www.callofduty.com/guides/multiplayer-pre-game/call-of-duty-modern-warfare-III-campaign-play-guides-weapons-loadouts), and [In-Game Terms](https://www.callofduty.com/guides/getting-started/call-of-duty-modern-warfare-iii-play-guides-getting-started-in-game-terms). These describe specific player-facing rules rather than internal algorithms.
+Activision, official Modern Warfare III (2023) guides: [Multiplayer: How to Play](https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-III-training-multiplayer-how-to-play), [Hardpoint](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-hardpoint), [Domination](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-domination), [Search & Destroy](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-guides-modes-search-destroy), [Weapons and Loadouts](https://www.callofduty.com/guides/multiplayer-pre-game/call-of-duty-modern-warfare-III-campaign-play-guides-weapons-loadouts), and [In-Game Terms](https://www.callofduty.com/guides/getting-started/call-of-duty-modern-warfare-iii-play-guides-getting-started-in-game-terms). The [official MWIII guide index](https://www.callofduty.com/guides/modernwarfare3) groups documentation by mode, map and equipment. The mode guides and glossary support the described objective structures, not the illustrative probabilities, scoring utilities or internal algorithms.

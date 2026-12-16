@@ -62,7 +62,7 @@ In co-op gameplay, shared objectives and interdependent actions are common. The 
 
 #### Examples of Cooperative Games
 
-These games are examples of shared-goal gameplay. Their rules can also be analyzed using a non-cooperative model, if individual decisions are the focus.
+These games are examples of shared-goal gameplay. Their rules can also be analyzed using a non-cooperative model, if individual decisions are the focus. The publisher descriptions for Pandemic and Overcooked establish their cooperative format. The [Keep Talking and Nobody Explodes official press kit](https://keeptalkinggame.com/presskit/sheet.php) documents the distinct Defuser and Expert roles and the separate manual. The design lessons in the table are interpretations, not measured effects of those mechanics.
 
 | Game | Shared task | Design lesson |
 |---|---|---|

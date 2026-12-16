@@ -14,7 +14,7 @@ In Classic mode, Crewmates work toward completing tasks or removing all Impostor
 
 The two teams have different information and actions. In standard Classic play without special roles, an Impostor knows who the other Impostors are, while a Crewmate begins without reliable knowledge of everyone else's allegiance. A player might know they saw somebody enter a room, but not what happened after they left.
 
-Read [[Game Design/Genre Dissection/Game Genres/Party - Board Games#Social Deduction Games\|social deduction games]] for the genre context. Innersloth's official Among Us game overview describes the basic objectives and voting structure.
+Read [[Game Design/Genre Dissection/Game Genres/Party - Board Games#Social Deduction Games\|social deduction games]] for the genre context. Innersloth's official Among Us game overview describes the basic objectives and voting structure. The dated [June 18, 2024 role and settings update](https://www.innersloth.com/new-roles-enter-the-fray-v2024-6-18--emergency-meeting-38/) documents a Core preset without additional roles and configurable role probabilities. It is a historical example of how the rules governing evidence can change, not an exhaustive list of current roles.
 
 ## Game Theory Analysis of Among Us
 
@@ -240,4 +240,4 @@ For a controlled paper exercise, use 40 fictional cases per configuration: 10 ho
 
 ### References
 
-Innersloth, [*Among Us* official game overview](https://www.innersloth.com/games/among-us/) and [*FAQ*](https://www.innersloth.com/faq/). John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] for further study of repeated interactions.
+Innersloth, [*Among Us* official game overview](https://www.innersloth.com/games/among-us/) and [*FAQ*](https://www.innersloth.com/faq/). John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). For a formal introduction to incomplete information, see Osborne and Rubinstein's [authorized textbook contents](https://www.economics.utoronto.ca/osborne/cgt/TOC.html), section 2.6. The case study's probabilities are fictional. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] for further study of repeated interactions.
