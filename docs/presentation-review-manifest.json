@@ -5737,6 +5737,58 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Theory/Repeated Games and Strategies.md",
+      "sha256": "e5657f0b395d3beb7e3b69bb4b4acbed45fc456c32e73eaa83d212d0766b03d3",
+      "url": "/game-design/theory/repeated-games-and-strategies/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Zero-Sum and Non-Zero-Sum Games.md",
+      "sha256": "dd2348ecbca03b7cc1961055bbb87837ae8c6a759e6d080ce4a35cbf9746d5b6",
+      "url": "/game-design/theory/zero-sum-and-non-zero-sum-games/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Brief History of Game Theory in Game Design.md",
+      "sha256": "f4ec62952a54ca11d25d5fd000ce4552a320bf9b01ecae8b7d1b62e0d3b1fa29",
+      "url": "/game-design/theory/brief-history-of-game-theory-in-game-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Analysis of Successful Game Designs.md",
+      "sha256": "f02f57571343abb593c5e01ea5e3d366165e91b7359667e32c009988473d5fb7",
+      "url": "/game-design/theory/analysis-of-successful-game-designs/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
