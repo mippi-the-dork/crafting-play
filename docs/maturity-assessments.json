@@ -12980,5 +12980,121 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Broad academic claims, plugin-specific rules and practical governance outcomes need further verification."
     }
+  },
+  "Game Design/Theory/Case Studies/Upcoming Case Studies/Candy Crush Saga - Game Theory.md": {
+    "sha256": "25268bcc9038901a1269ee5fdd96833caf2fa77aa07fcb1b1543082feea733ae",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and prior selected model checks; comprehensive commercial, formal and research-claim verification pending.",
+      "depth": "Separates sequential decision-making against uncertainty from strategic interaction; distinguishes objective completion, expected clearance and recognition of available actions.",
+      "application": "Compare fixed and varied refill sequences; hold board states constant while testing goal cues and understanding of retry offers.",
+      "examples": "Two-move setup, final-move completion threshold and follow-up recognition break-even model.",
+      "verification": "Pass 253 recorded 46 selected arithmetic and rule assertions across this four-note batch; no new comprehensive or empirical verification claimed.",
+      "readability": "Source instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "11/11 wiki occurrences matched against assessment registry or remaining inventory; 1/1 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "7 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Representative board and learner testing, event-specific rules and commercial options require further verification."
+    }
+  },
+  "Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory.md": {
+    "sha256": "6223a2450f7802829e561a25d5b152b2d2515de807bd95dd8415c6fe0a9d25c2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and prior selected model checks; comprehensive commercial, formal and research-claim verification pending.",
+      "depth": "Distinguishes perfect information, minimax, search cutoff estimates, terminal utilities and historical state relevant to legal actions.",
+      "application": "Compare identical position fixtures at two search budgets; record response time, evaluation changes, move legality and relevant state history.",
+      "examples": "Small minimax tree, alpha-beta pruning, branching counts and search-cutoff reversal.",
+      "verification": "Pass 253 recorded 46 selected arithmetic and rule assertions across this four-note batch; no new comprehensive or empirical verification claimed.",
+      "readability": "Source instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "10/10 wiki occurrences matched against assessment registry or remaining inventory; 1/1 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "6 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Exhaustive FIDE rule and academic proof review, practical AI fixtures and planned tournament extensions remain outstanding."
+    }
+  },
+  "Game Design/Theory/Case Studies/Upcoming Case Studies/Civilization - Game Theory.md": {
+    "sha256": "34c8fa3f2ca29cc9b8e771729d1e027205b0692e4bd1255b36d1e28fc47d6b78",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and prior selected model checks; comprehensive commercial, formal and research-claim verification pending.",
+      "depth": "Connects opportunity cost, equilibrium, repeated interactions, enforcement and detection reliability while distinguishing historical expansion rules from fictional treaties.",
+      "application": "Compare single and repeated agreements, vary detection and recovery policies, record intended actions and actual enforcement.",
+      "examples": "Develop-or-arm matrix, discounted retaliation threshold and imperfect detection payoff table.",
+      "verification": "Pass 253 recorded 46 selected arithmetic and rule assertions across this four-note batch; no new comprehensive or empirical verification claimed.",
+      "readability": "Source instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "10/10 wiki occurrences matched against assessment registry or remaining inventory; 1/1 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "5 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Original PDF manual, historical expansion specifics and representative diplomacy prototype evidence remain outstanding."
+    }
+  },
+  "Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory.md": {
+    "sha256": "ccdc238d916ffee84aafc9a81438e8b3d8b947e7544a6cd1cffb48ec53179161",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Focused source review and prior selected model checks; comprehensive commercial, formal and research-claim verification pending.",
+      "depth": "Separates route anti-coordination, travel deadlines, incomplete information and the feasibility of switching routes.",
+      "application": "Greybox warning locations and route lengths independently; record recognition, commitment, arrival and feasible recovery actions.",
+      "examples": "Mixed-strategy route model, time margin table and connector recovery window.",
+      "verification": "Pass 253 recorded 46 selected arithmetic and rule assertions across this four-note batch; no new comprehensive or empirical verification claimed.",
+      "readability": "Source instructional structure reviewed; full line edit and rendered inspection pending.",
+      "integration": "12/12 wiki occurrences matched against assessment registry or remaining inventory; 1/1 exact section occurrences verified from pinned source. Inventory matches are not a live check of all destinations; rendered navigation pending.",
+      "references": "2 HTTP occurrences inventoried; prior targeted reconciliation recorded, exhaustive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Season and mode-specific mechanical verification, representative map tests and direct presentation review pending."
+    }
   }
 }

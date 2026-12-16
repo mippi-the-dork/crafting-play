@@ -5828,6 +5828,58 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Upcoming Case Studies/Candy Crush Saga - Game Theory.md",
+      "sha256": "25268bcc9038901a1269ee5fdd96833caf2fa77aa07fcb1b1543082feea733ae",
+      "url": "/game-design/theory/case-studies/upcoming-case-studies/candy-crush-saga-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory.md",
+      "sha256": "6223a2450f7802829e561a25d5b152b2d2515de807bd95dd8415c6fe0a9d25c2",
+      "url": "/game-design/theory/case-studies/upcoming-case-studies/chess-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Upcoming Case Studies/Civilization - Game Theory.md",
+      "sha256": "34c8fa3f2ca29cc9b8e771729d1e027205b0692e4bd1255b36d1e28fc47d6b78",
+      "url": "/game-design/theory/case-studies/upcoming-case-studies/civilization-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory.md",
+      "sha256": "ccdc238d916ffee84aafc9a81438e8b3d8b947e7544a6cd1cffb48ec53179161",
+      "url": "/game-design/theory/case-studies/upcoming-case-studies/fortnite-game-theory/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
