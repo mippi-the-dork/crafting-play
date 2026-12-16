@@ -174,11 +174,11 @@ Before adding systems, check the primary action in context. A feedback problem i
 
 #### Red Flag Diagnostic 1.1: The Flat Core Loop
 
-Evaluate your live build against these two pass/fail conditions:
+Use these two warning conditions to investigate your playable build. A positive answer identifies a risk, not a failed acceptance test:
 
-- **Condition A (Feedback Blindness):** Do players fail to notice important game events (e.g., landing a critical hit, taking damage, or completing a production queue) because the visual, audio, or haptic feedback is too subtle?
+- **Condition A (Feedback Blindness):** Do players fail to notice important game events (e.g., landing a critical hit, taking damage, or completing a production queue)? Investigate feedback strength, attention, timing and information accessibility before identifying the cause.
     
-- **Condition B (Effort-to-Payoff Deficit):** Do playtesters actively avoid using a core feature because the button/menu effort required to trigger it is higher than the in-game reward they get in return?
+- **Condition B (Effort-to-Payoff Deficit):** Do playtesters avoid a core feature despite having relevant opportunities to use it? Compare interaction effort, expected payoff, understanding and alternative strategies before concluding that its effort outweighs its reward.
     
 
 > **DIAGNOSTIC STATUS:**
@@ -281,7 +281,7 @@ Watch where players stop using a feature and ask what made it hard to use. An un
 
 #### Red Flag Diagnostic 2.1: The Human CPU Bottleneck
 
-Evaluate your live build against these two pass/fail conditions:
+Use these two warning conditions to investigate your playable build. A positive answer identifies a risk, not a failed acceptance test:
 
 - **Condition A (System Abandonment):** Do playtesters consistently ignore a major gameplay system (e.g., never issuing squad orders, never deploying turrets) during high-stress combat moments?
     
@@ -315,7 +315,7 @@ If two tasks must overlap, try automating or protecting the lower-priority task.
 
 If full-screen menus distract from the primary action, test a contextual overlay or a safe time to open the menu. Preserve readable targets and accessibility.
 
-- **Systemic Rule:** Replace multi-click menus with a single 3D world ping or a quick radial wheel that executes in under 0.5 seconds without closing the primary 1st/3rd-person camera view.
+- **Candidate Systemic Rule:** Compare a single 3D world ping or quick radial wheel against the existing multi-click menu while preserving the information required for combat. A 0.5-second execution target is illustrative; measure from the first deliberate command input to accepted command, distinguish selection errors from latency and review supported devices and access needs.
     
 
 ### Step 3: Spec Sheet Entry
@@ -381,7 +381,7 @@ If an engineer spends 40% of their week fixing one feature, investigate its valu
 
 #### Red Flag Diagnostic 3.1: The Parasite Feature Trap
 
-Evaluate your live build against these two pass/fail conditions:
+Use these two warning conditions to investigate your playable build. A positive answer identifies a risk, not a failed acceptance test:
 
 - **Condition A (Maintenance Imbalance):** Is a large share of sprint time (30% as an illustrative review trigger) going toward secondary systems while the core loop needs work?
     
@@ -480,7 +480,7 @@ Phase 4 is about reducing dependencies safely. A stub (a temporary substitute fo
 
 #### Red Flag Diagnostic 4.1: Cascade Dependency Risk
 
-Evaluate your live build against these two pass/fail conditions:
+Use these two warning conditions to investigate your playable build. A positive answer identifies a risk, not a failed acceptance test:
 
 - **Condition A (Architecture Hostage):** Is your team keeping an unfun, high-maintenance feature in the build _solely_ because deleting it would require refactoring multiple dependent systems?
     
@@ -579,9 +579,9 @@ Agree what alpha means for this project. Many teams use it for a feature-complet
 
 #### Red Flag Diagnostic 5.1: Post-Slice Scope Creep
 
-Evaluate your live project against these two pass/fail conditions:
+Use these two warning conditions to investigate your project's current commitments:
 
-- **Condition A (Moving Goalposts):** Is your team still designing or proposing new gameplay mechanics within 60 days of your target Alpha / Beta milestone?
+- **Condition A (Moving Goalposts):** Is your team still designing or proposing new gameplay mechanics within the project's agreed stabilization window before Alpha / Beta (60 days is an illustrative planning prompt, not a required freeze period)?
     
 - **Condition B (Interdisciplinary Blockers):** Are artists or programmers actively waiting on "design decisions" before they can finish core assets or close out major bug tickets?
     
@@ -689,7 +689,7 @@ The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and
 - **Primary Team Focus for Remaining Sprints:** [ ] Bug Fixing | [ ] Game Feel & Juice | [ ] Balance & Tuning
 ```
 
-After each recovery pass, run the same task again with comparable players and conditions. Record both the intended improvement and any regressions. Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] when the underlying idea needs retesting, and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] when the project or milestone closes. See Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2008), for a deeper treatment of control and feedback.
+After each recovery pass, run the same task again with comparable players and conditions. Record both the intended improvement and any regressions. Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] when the underlying idea needs retesting, and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] when the project or milestone closes. See Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel-A-Games-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282) (2008), for a deeper treatment of control and feedback.
 
 If the diagnosis calls for changing a shared rule, use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] to identify the affected content and teams before committing a fix.
 

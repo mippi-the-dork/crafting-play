@@ -71,7 +71,7 @@ The goal is to capture ideas while they're fresh. Don't stop to polish sentences
     
 2. **Use High-Speed Capture:** Use voice-to-text on your phone/computer, a recorded audio log, or rapid typing in a raw text file (`.txt` or Scratchpad). Speak or type as fast as you think.
     
-3. **Never Backspace or Edit:** Resist editing until capture is over. If you contradict yourself, record both thoughts (e.g., _"Actually, scratch that, what if it's turn-based instead?"_).
+3. **Defer Editing:** Resist editing until capture is over. Correct a mistake if it prevents you from capturing the thought or using your preferred input method; the exercise is about separating ideation from evaluation, not enforcing a particular typing technique. If you contradict yourself, record both thoughts (e.g., _"Actually, scratch that, what if it's turn-based instead?"_).
     
 4. **Log the Hesitations:** If you aren't sure about something, log the _reason_ you are unsure (e.g., _"I want active reload, but it might distract from tactical positioning"_).
     

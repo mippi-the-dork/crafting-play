@@ -151,9 +151,9 @@ The sample table uses exclusive, estimated active time categories, before any pr
 
 Use these two example warning conditions to examine the pitch. Adjust the thresholds for your project and record how you estimated active playtime.
 
-- **Condition A (Divergent Focus):** Is your _Core Engine_ category responsible for **less than 60%** of total estimated playtime?
+- **Condition A (Divergent Focus):** Is your _Core Engine_ category responsible for **less than 60%** of estimated active playtime in the defined scenario? If activities overlap, use the union of time spent in core activities rather than adding overlapping durations.
 
-- **Condition B (Tri-Engine Collision):** Does your _Core Engine_ category contain primary mechanics from **3 or more distinct genres** that require different camera angles or input schemes during the same 30-second window?
+- **Condition B (Tri-Engine Collision):** Does your _Core Engine_ category contain primary mechanics from **3 or more distinct genres** that require different camera angles or input schemes during the same representative interaction window (30 seconds in this example)?
 
 > **DIAGNOSTIC STATUS:**
 > 
@@ -747,7 +747,7 @@ See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Con
 
 ## Further Reading
 
-Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press.
+Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop/Fullerton/p/book/9781032607016). 5th edition. CRC Press.
 
 Fullerton's book teaches a playcentric, iterative approach that includes player experience goals, prototyping and playtesting. This workbook is Crafting Play's own approach to evaluating hybrid genre concepts. Its named protocols and sample thresholds are not attributed to Fullerton.
 

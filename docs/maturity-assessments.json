@@ -13340,7 +13340,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump.md": {
-    "sha256": "b4a9e1b6e2d22e9a5520fbc5cfb7174891de4f46144051df6baf3499fe12a92f",
+    "sha256": "4c33a598d4e32df47db0786605ff60a800f6d24c87b8dffadee36df6ffd091de",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13356,7 +13356,7 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Reviewed separation of capture, hypotheses and commitments; corrected contradictory guardrail checklist rows.",
+      "accuracy": "Reviewed separation of capture, hypotheses and commitments; corrected contradictory guardrail checklist rows. Pass 282 targeted diagnostic review: Capture exercise now separates evaluation from ideation without making a specific typing method mandatory. Independent subject review remains pending.",
       "depth": "Covers raw capture, clustering, pillars, scope boundaries and living brief maintenance.",
       "application": "Copy-ready brief, idea card and explicit next-action handoff.",
       "examples": "Rust & Shadow worked brief and Marsh Warden MW-01 handoff.",
@@ -13364,12 +13364,12 @@
       "readability": "Source headings, instructions, templates and example handoff reviewed; rendered inspection pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
       "integration": "Pass 280 collection review: 17 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
       "references": "Original workbook and fictional examples, no external attributed research claims.",
-      "presentation": "Capture request rebound after collection navigation changes; rendered review pending.",
+      "presentation": "Rebound after diagnostic wording corrections; rendered review pending.",
       "completeness": "Stated workbook scope includes inputs, process, output, illustrative example and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook.md": {
-    "sha256": "45c36f07ced4e9f0c3aa41d93be82a5a1b6da3d0b923bbf4038932207bc50c52",
+    "sha256": "dc9bff104692888150868805aa51cfa68d9de069228ba9015d31b1850ff2d2dd",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13385,20 +13385,20 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Reviewed stated diagnostic thresholds as illustrative heuristics; comprehensive attributed model and example verification pending.",
+      "accuracy": "Reviewed stated diagnostic thresholds as illustrative heuristics; comprehensive attributed model and example verification pending. Pass 282 targeted diagnostic review: Aligned active-time denominator and overlapping activity counting; clarified representative window; updated Fullerton publisher destination. Independent subject review remains pending.",
       "depth": "Covers five phases of loop deconstruction, fantasy, collisions, innovation and prototype scope.",
       "application": "Copy-ready phase entries, test card, readiness and decision record.",
       "examples": "Hybrid tank/strategy/automation pitch and Marsh Warden MW-01 test plan.",
       "verification": "Source-based walkthrough only; independent learner completion and representative project testing pending.",
       "readability": "Source headings, instructions, templates and example handoff reviewed; rendered inspection pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
       "integration": "Pass 280 collection review: 39 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
-      "references": "1 HTTP occurrences inventoried; Fullerton and Guardiola attribution require independent bibliographic verification.",
-      "presentation": "Capture request rebound after collection navigation changes; rendered review pending.",
+      "references": "1 HTTP occurrences inventoried; Fullerton and Guardiola attribution require independent bibliographic verification. Pass 282 public publisher/AAAI listing metadata checked; Fullerton and Swink destinations updated where applicable. Full book text not reviewed; publication-year convention for Swink (2008 release/2009 copyright) retained pending edition-level reconciliation.",
+      "presentation": "Rebound after diagnostic wording corrections; rendered review pending.",
       "completeness": "Stated workbook scope includes inputs, process, output, illustrative example and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook.md": {
-    "sha256": "b05574497b867a78d405d9e4c88451387040ffa27e13a886f22f59fbc615a502",
+    "sha256": "7eda2c215d9d7c83702e52d7350143be87d021b5aec676d75857bba12aee5c2a",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13414,20 +13414,20 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Reviewed diagnostic caveats and fictional evidence; comprehensive attributed model and commercial example verification pending.",
+      "accuracy": "Reviewed diagnostic caveats and fictional evidence; comprehensive attributed model and commercial example verification pending. Pass 282 targeted diagnostic review: Five diagnostic introductions qualified; observation separated from inferred causes; stabilization and command timing contextualized; updated Swink publisher destination. Independent subject review remains pending.",
       "depth": "Five phases covering core loop, cognitive load, design debt, dependencies and production alignment.",
       "application": "Copy-ready health card, phase entries, acceptance checks and master health brief.",
       "examples": "Marsh Warden MW-01 functional and experiential acceptance example.",
       "verification": "Source walkthrough only; independent learner completion and representative project testing pending.",
       "readability": "Source headings, templates and new worked example reviewed; rendered review pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
       "integration": "Pass 280 collection review: 32 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
-      "references": "1 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending.",
-      "presentation": "Capture request rebound after collection navigation changes; rendered review pending.",
+      "references": "1 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending. Pass 282 public publisher/AAAI listing metadata checked; Fullerton and Swink destinations updated where applicable. Full book text not reviewed; publication-year convention for Swink (2008 release/2009 copyright) retained pending edition-level reconciliation.",
+      "presentation": "Rebound after diagnostic wording corrections; rendered review pending.",
       "completeness": "Includes purpose, prerequisites, guided diagnostics, templates, worked example, completion criteria and handoff; real learner completion pending under verification."
     }
   },
   "Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook.md": {
-    "sha256": "f7e99012b46361078c5afafbf671dfc09106d58c32af8507ce9a6617fb13b6f1",
+    "sha256": "3bfc608b62ffcbf4d23ba7f4435d84c8882a7b8cf758b9c1b64700b4d8b72bf8",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13443,15 +13443,15 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Reviewed diagnostic caveats and fictional evidence; comprehensive attributed model and commercial example verification pending.",
+      "accuracy": "Reviewed diagnostic caveats and fictional evidence; comprehensive attributed model and commercial example verification pending. Pass 282 targeted diagnostic review: Five diagnostic introductions qualified; contextual extraction and candidate redesign rules retained rather than universal prescriptions; updated Swink publisher destination. Independent subject review remains pending.",
       "depth": "Five phases covering design wins, collisions, convention subversion, redesign and transferable lessons.",
       "application": "Copy-ready lesson card, phase entries, evidence handoff and master autopsy brief.",
       "examples": "Marsh Warden MW-01 contextual lesson and hypothetical follow-up.",
       "verification": "Source walkthrough only; independent learner completion and representative project testing pending.",
       "readability": "Source headings, templates and new worked example reviewed; rendered review pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
       "integration": "Pass 280 collection review: 24 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope.",
-      "references": "2 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending.",
-      "presentation": "Capture request rebound after collection navigation changes; rendered review pending.",
+      "references": "2 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending. Pass 282 public publisher/AAAI listing metadata checked; Fullerton and Swink destinations updated where applicable. Full book text not reviewed; publication-year convention for Swink (2008 release/2009 copyright) retained pending edition-level reconciliation.",
+      "presentation": "Rebound after diagnostic wording corrections; rendered review pending.",
       "completeness": "Includes purpose, prerequisites, guided diagnostics, templates, worked example, completion criteria and handoff; real learner completion pending under verification."
     }
   },

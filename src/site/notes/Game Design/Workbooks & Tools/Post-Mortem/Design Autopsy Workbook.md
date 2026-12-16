@@ -186,7 +186,7 @@ For an internal post-mortem, compare controlled variants if possible. For an ext
 
 #### Red Flag Diagnostic 1.1: The False Positive Trap
 
-Evaluate your subject game against these two pass/fail conditions:
+Use these two warning conditions to investigate your subject game:
 
 - **Condition A (Visual Masking):** Is a feature praised primarily for its animations, audio punch, or visual spectacle rather than the depth of its underlying mechanical choices?
     
@@ -280,7 +280,7 @@ Treating the symptom (e.g., adding more enemy types or lowering enemy health) wi
 
 #### Red Flag Diagnostic 2.1: Fatal Systemic Friction
 
-Evaluate your subject game against these two pass/fail conditions:
+Use these two warning conditions to investigate your subject game:
 
 - **Condition A (Systemic Avoidance):** Did players regularly bypass or express hatred toward a mechanic that was required to complete the main progression loop?
     
@@ -314,7 +314,7 @@ Once Phase 2 is complete, copy the code block below into your team's project vau
 - **Identified Collision Type:** [ ] Attention Split | [ ] Avatar Vulnerability | [ ] Pacing Contradiction | [ ] Control Conflict
 - **Root Cause Mechanics:** 
 - **Forensic Lesson Extracted:**
-  - *Never combine [Mechanic A] and [Mechanic B] without implementing [Mitigation Rule / Automation / Phase Separation].*
+  - *When [Mechanic A] and [Mechanic B] compete under [Observed Conditions], test [Mitigation Rule / Automation / Phase Separation] while preserving [Intended Challenge].*
 ```
 
 
@@ -372,7 +372,7 @@ However, if a game subverts a convention purely to be "different", or fails to p
 
 #### Red Flag Diagnostic 3.1: The Gratuitous Innovation Trap
 
-Evaluate your subject game against these two pass/fail conditions:
+Use these two warning conditions to investigate your subject game:
 
 - **Condition A (Legibility Tax):** Did playtesters or reviewers require extensive tutorial text, menu warnings, or hours of practice just to relearn a basic action that other genre games execute intuitively?
     
@@ -464,7 +464,7 @@ A successful redesign acts as surgical intervention: it isolates the broken syst
 
 #### Red Flag Diagnostic 4.1: The Over-Correction Trap
 
-Evaluate your proposed redesigns against these two pass/fail conditions:
+Use these two warning conditions to investigate your proposed redesigns:
 
 - **Condition A (Collateral Damage):** Does your proposed fix simplify a broken mechanic by removing or diluting the core risk/reward loop that players originally loved?
     
@@ -484,21 +484,21 @@ When formulating a fix for a systemic failure, apply one of these three surgical
 
 If two systems compete for immediate attention, try time separation or different camera states before deleting either one. Check whether this changes the pacing or removes useful pressure.
 
-- **Redesign Rule:** _When the player enters (State A), System B is paused or converted into an automated background process until (State A) resolves._
+- **Candidate Redesign Rule:** _When the player enters (State A), System B is paused or converted into an automated background process until (State A) resolves._
     
 
 ##### Protocol B: Cognitive Offloading (Delegate to Code)
 
 Try automating or simplifying a secondary task when it competes with the primary one. Keep meaningful player decisions where they're part of the fantasy and expose what the automation does.
 
-- **Redesign Rule:** _Automate (Secondary Task) via contextual AI triggers whenever the player is actively engaged in (Primary High-Urgency Loop)._
+- **Candidate Redesign Rule:** _Automate (Secondary Task) via contextual AI triggers whenever the player is actively engaged in (Primary High-Urgency Loop)._
     
 
 ##### Protocol C: Re-Anchoring (Provide Visual / Audio Scaffolding)
 
 If a changed convention confuses players, test stronger cues through sight, sound or haptics. Use equivalent channels for information necessary to play.
 
-- **Redesign Rule:** _Whenever (Subverted Rule) triggers, immediately play (High-Contrast Visual/Audio Cue) to anchor player legibility._
+- **Candidate Redesign Rule:** _Whenever (Subverted Rule) triggers, immediately play (High-Contrast Visual/Audio Cue) to anchor player legibility._
     
 
 ### Step 3: Spec Sheet Entry
@@ -569,7 +569,7 @@ An if-then rule can be useful, but a hypothesis, counterexample or unresolved qu
 
 #### Red Flag Diagnostic 5.1: The Design Amnesia Trap
 
-Evaluate your team's post-mortem process against these two pass/fail conditions:
+Use these two warning conditions to investigate your team's post-mortem process:
 
 - **Condition A (Vague Conclusions):** Are your post-mortem takeaways phrased as broad complaints (e.g., _"We need better pacing next time"_) rather than explicit, enforceable design rules?
     
@@ -578,7 +578,7 @@ Evaluate your team's post-mortem process against these two pass/fail conditions:
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your team has triggered **Red Flag 5.1: The Design Amnesia Trap**. You are risking repeated design debt on your next production cycle.
+> - If you answered **YES** to either condition, flag possible **Design Amnesia**. Check whether the lesson has a usable context, evidence record and owner before concluding that the same design debt will recur.
 >     
 
 #### Rule Formulation Protocol
@@ -678,7 +678,7 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 3. **Directive 3 (Pacing / Economy):** 
 ```
 
-Keep a dated evidence record with each phase output (build, observation, source, competing explanations, confidence, proposed test and owner). Use [[Game Design/Theory/Analysis of Successful Game Designs\|Analysis of Successful Game Designs]] for examples of analytical scope and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] when the subject is still in production. For game feel, see Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2008). For connecting rules to player experience, see Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
+Keep a dated evidence record with each phase output (build, observation, source, competing explanations, confidence, proposed test and owner). Use [[Game Design/Theory/Analysis of Successful Game Designs\|Analysis of Successful Game Designs]] for examples of analytical scope and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] when the subject is still in production. For game feel, see Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel-A-Games-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282) (2008). For connecting rules to player experience, see Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
 
 The [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff and release readiness]] chapter connects the autopsy to what the team needs to maintain and support the feature afterward.
 
