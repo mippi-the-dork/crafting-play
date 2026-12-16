@@ -24,6 +24,17 @@ Try the [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exer
 
 Use [[Game Design/Learning Game Design/Reading Game Design Research\|Reading Game Design Research]] to distinguish published findings from the handbook's models and examples.
 
+## Choose what you need today
+
+| If you're here to... | Start with | Leave with |
+|---|---|---|
+| Learn game design for the first time | [[Game Design/Learning Game Design/Beginner Study Path|Beginner Study Path]] | One small practice task and an observation about play |
+| Understand an unfamiliar subject | [[Game Design/Frameworks & Models/Frameworks and Models|Frameworks and Models]] or the topic directory below | A question you can investigate |
+| Solve a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] | A testable explanation and a proposed change |
+| Try something without setting up an engine | [[Game Design/Learning Game Design/Interactive Design Tools|Interactive Design Tools]] | A comparison between two rule configurations |
+
+You can switch between these routes as your needs change. If you're short on time, choose one question and one example rather than trying to finish an entire collection. An interactive exercise is a way to explore a model, not a substitute for testing your own game.
+
 ## Start here if you're new to game design
 
 You don't need to learn every framework at once. Start with a game you know well, or a tiny prototype with one action you can repeat.

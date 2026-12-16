@@ -5958,6 +5958,32 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Welcome.md",
+      "sha256": "f37d8e7f81a0797a3fd2ef36b02a7dfc84982171b1377d2057fa56904748dbf3",
+      "url": "/game-design/welcome/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Author Notes.md",
+      "sha256": "0e4c9692d5a151ee8f3fbb3f44a7a572062c9fc7ea43acfc38f897c0a1e0ec4c",
+      "url": "/game-design/author-notes/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

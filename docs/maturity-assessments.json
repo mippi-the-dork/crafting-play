@@ -13270,5 +13270,63 @@
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Practical preventive design and recovery guidance present; evidence, specialist and representative practical verification pending."
     }
+  },
+  "Game Design/Welcome.md": {
+    "sha256": "f37d8e7f81a0797a3fd2ef36b02a7dfc84982171b1377d2057fa56904748dbf3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Reviewed current orientation copy and status definitions; independent validation of all linked study-path descriptions and scope pending.",
+      "depth": "Explains audience, learning loop, topic and framework routes, practical tools and status taxonomy.",
+      "application": "New task-based entry table gives readers a starting point and a concrete outcome; existing detailed navigation preserved.",
+      "examples": "Existing locked-door and switch example and six-step practice route support introductory orientation.",
+      "verification": "All section headings verified in source; representative first-visit navigation and task completion testing pending.",
+      "readability": "Reviewed source hierarchy, preserved full directory and placed compact choice table near top; rendered readability pending.",
+      "integration": "230/230 wiki occurrences matched against assessment registry or remaining inventory; 16/16 exact section occurrences verified at pinned revision.",
+      "references": "Orientation and original instructional guidance; no external citations asserted on this page; linked research guide provides evidence-reading guidance.",
+      "presentation": "Direct rendered review pending, especially entry table, long directory and mobile navigation.",
+      "completeness": "Provides audience, first steps, topic routes, workbooks, tools, maturity expectations and further context within orientation scope."
+    }
+  },
+  "Game Design/Author Notes.md": {
+    "sha256": "0e4c9692d5a151ee8f3fbb3f44a7a572062c9fc7ea43acfc38f897c0a1e0ec4c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Not applicable",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Existing personal history and plugin release/listing descriptions retained as authored; independent current plugin and profile validation pending.",
+      "depth": "Explains author purpose, intended audience, living-document expectations, experience, contact routes and plugin scope.",
+      "application": "Adds guidance for evaluating evidence and submitting actionable feedback or reproducible plugin issues.",
+      "examples": "Author orientation is not a worked instructional chapter; examples criterion not applicable to its intended purpose.",
+      "verification": "Source structure reviewed; current external destinations, contact workflow and plugin release status not independently verified.",
+      "readability": "First-person author voice and original biography preserved; separates handbook guidance from personal and tool information.",
+      "integration": "2/2 wiki occurrences matched against assessment registry or remaining inventory; no section anchors.",
+      "references": "38 external link occurrences inventoried; external profile, GitHub and Fab destinations not independently verified in this pass.",
+      "presentation": "Direct rendered inspection pending, especially plugin tables and mobile layout.",
+      "completeness": "Provides author context, handbook intent, feedback guidance and routes to projects within orientation scope; current external inventory validation pending separately."
+    }
   }
 }

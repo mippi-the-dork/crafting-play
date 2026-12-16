@@ -18,6 +18,14 @@ You don't need to read the whole thing in order. Follow the links between topics
 
 If there's something you'd like me to cover, a mistake you've spotted or a different perspective you think is worth exploring, reach out. I'd love to hear about it.
 
+## How I intend the material to be used
+
+Some ideas in this handbook come from published research, some from other practitioners, and some from my own experience or models. A useful design technique doesn't automatically become a scientifically validated explanation. When I present a fictional example, use its assumptions to understand the problem, then check whether those assumptions hold in your own project.
+
+If you're looking for a place to start, the [[Game Design/Welcome|Welcome page]] offers routes for different kinds of design work. The [[Game Design/Learning Game Design/Reading Game Design Research|research reading guide]] explains how to evaluate the evidence behind a claim.
+
+When you send feedback about the handbook, include the page or section, what seems unclear or incorrect, and a concrete example if you have one. For a plugin issue, use the relevant repository's issue tracker if one is available and include the engine version and a small reproducible case. Don't include confidential project files.
+
 ## About Me
 
 Most of my career has involved game design, development, technical problem-solving and leading teams. I also spend a lot of time helping developers through Unreal Source.
