@@ -4661,7 +4661,7 @@
     },
     {
       "note": "Game Design/Learning Game Design/Learning Game Design.md",
-      "sha256": "06d12fc3c94a20155c280cffe842a6f74a57e1b4391eee6ed7ebca0ed2c1d0d0",
+      "sha256": "1cd80ad8c623fc896548bb0f47121ed08c501b752adfc1aefa07d3f69336d03b",
       "url": "/game-design/learning-game-design/learning-game-design/index.html",
       "checks": [
         "heading hierarchy",
@@ -6028,6 +6028,19 @@
       "note": "Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook.md",
       "sha256": "b33c304b0b48c05f31c33c5ab2f58d80227f5e8b73f2ff0cfb0ea44708cc671e",
       "url": "/game-design/workbooks-and-tools/post-mortem/design-autopsy-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
+      "sha256": "c55e9ffdedee905c8d6749b3601d99eddcc5a63eeebd265246b5ce15cc6a9b54",
+      "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

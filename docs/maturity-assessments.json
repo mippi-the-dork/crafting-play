@@ -10382,7 +10382,7 @@
     }
   },
   "Game Design/Learning Game Design/Learning Game Design.md": {
-    "sha256": "06d12fc3c94a20155c280cffe842a6f74a57e1b4391eee6ed7ebca0ed2c1d0d0",
+    "sha256": "1cd80ad8c623fc896548bb0f47121ed08c501b752adfc1aefa07d3f69336d03b",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -10400,11 +10400,11 @@
     "evidence": {
       "accuracy": "Distinguishes recall, prediction, application and transfer; retention study scoped to studied prose.",
       "depth": "Multiple learning routes, examples, practice selection and evidence records.",
-      "application": "Skill-gap selection, Signal Station, Relay Workshop and linked practice records.",
+      "application": "Skill-gap selection, Signal Station, Relay Workshop and linked practice records. Added contextual entry to workbook directory for applying skills to own projects.",
       "examples": "Original examples connect resource predictions to observation without equating feasibility and preference.",
       "verification": "No representative learner study or complete study-path execution.",
-      "readability": "Source headings, prior inspected sections and recent additions reviewed; direct rendered review pending.",
-      "integration": "Inventoried 38 wiki occurrences; verified 5 of 8 section occurrences against exact headings in the six pinned sources. Remaining destinations pending.",
+      "readability": "Source headings, prior inspected sections and recent additions reviewed; direct rendered review pending. New short paragraph reviewed in source.",
+      "integration": "Inventoried 38 wiki occurrences; verified 5 of 8 section occurrences against exact headings in the six pinned sources. Remaining destinations pending. New directory destination reconciled in same commit; earlier unresolved section checks remain pending.",
       "references": "Pass 213 recorded 16 external destinations across two chapters; comprehensive claim and accessibility review pending.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Open-ended study path explicitly remains in development."
@@ -13453,6 +13453,35 @@
       "references": "2 external HTTP occurrences inventoried; independent bibliographic and attributed claim verification pending.",
       "presentation": "Direct rendered review pending; check headings, tables, code templates, callouts and mobile navigation.",
       "completeness": "Includes purpose, prerequisites, guided diagnostics, templates, worked example, completion criteria and handoff; real learner completion pending under verification."
+    }
+  },
+  "Game Design/Workbooks & Tools/Workbook Directory.md": {
+    "sha256": "c55e9ffdedee905c8d6749b3601d99eddcc5a63eeebd265246b5ce15cc6a9b54",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Directory descriptions, inputs and deliverables checked against four existing workbook sources; MW-01 remains hypothetical.",
+      "depth": "Explains stage and problem-based selection, scope, small worksheets and continuity within directory scope.",
+      "application": "Direct paths to full workbooks and four copy-ready worksheets.",
+      "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
+      "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
+      "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending.",
+      "integration": "14/14 wiki occurrences reconciled with existing assessment inventory; four quick worksheet headings checked directly in pinned source.",
+      "references": "Original directory of internal instructional resources; no external attributed claims.",
+      "presentation": "Capture requested at existing 390, 768 and 1440 px viewports; inspect pinned navigation and tables.",
+      "completeness": "All four currently published workbooks represented by stage, problem, prerequisites, output and quick route; future unpublished candidates intentionally excluded."
     }
   }
 }

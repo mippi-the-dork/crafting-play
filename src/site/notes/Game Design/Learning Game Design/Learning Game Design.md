@@ -10,6 +10,8 @@ This path starts with a tiny playable interaction. It builds toward a space, a r
 
 When you follow a chapter's sources, [[Game Design/Learning Game Design/Reading Game Design Research\|Reading Game Design Research]] explains how to judge their relevance to your own design.
 
+
+If you're applying these skills to a project of your own, use the [[Game Design/Workbooks & Tools/Workbook Directory|Workbook Directory]] to find the guided exercise that fits your current development problem. You can start with a single worksheet instead of completing an entire study path.
 ## Choose a starting point
 
 | If you want to... | Start with |

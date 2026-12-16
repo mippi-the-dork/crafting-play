@@ -1,0 +1,77 @@
+---
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/workbook-directory/","dg-note-properties":{},"pinned":true}
+---
+
+> **Status: Needs Polish.** A directory of the current workbooks, organized around the work you're doing. The workbooks provide guided exercises and copy-ready project records, not mandatory production gates.
+
+You don't need to finish a workbook to start making a game. Use one when it helps you make a decision, investigate a problem or communicate what the team needs to know. If a single worksheet answers your question, use that instead of completing every phase.
+
+## Find the workbook you need
+
+| If you're trying to... | Start with |
+|---|---|
+| Sort ideas into a coherent vision and identify what's still unknown | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump|Unfiltered Ideation & The Context Dump]] |
+| Stress-test a pitch before committing to production | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] |
+| Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
+| Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] |
+
+## Workbooks by development stage
+
+### Ideation & Discovery
+
+**[[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump|Unfiltered Ideation & The Context Dump]]**
+
+Capture ideas without prematurely committing to them. Sort your raw notes into design intent, confirmed decisions, conditional features and unresolved dependencies.
+
+- Bring: raw notes, sketches, references or a rough pitch.
+- Output: a Living Context Brief.
+- Start small: [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump#Quick worksheet: turn an idea into a question|Idea card]].
+
+### Pre-Production
+
+**[[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]]**
+
+Identify what the player actually does, how systems might compete for attention and which uncertainties need a prototype before the team commits to building them.
+
+- Bring: a pitch or context brief, intended experience and known risks.
+- Output: a Concept Stress-Test Brief with prototype priorities and decision records.
+- Start small: [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable|Concept test card]].
+
+### Production & Maintenance
+
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]]**
+
+Work from observations in a playable build. Investigate competing explanations before changing rules, adding features or cutting content. Agree on what to test and what the team needs to preserve.
+
+- Bring: a build, observed problems and current design intent.
+- Output: a Mid-Dev Design Health Brief.
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision|Design health card]].
+
+### Post-Mortem
+
+**[[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]]**
+
+Examine the rules, decisions and feedback that contributed to an experience. Record useful lessons with their evidence and limitations. The workbook supports both internal reviews and external game teardowns.
+
+- Bring: a game or completed milestone and the evidence you can actually access.
+- Output: a Design Autopsy Brief.
+- Start small: [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook#Quick worksheet: extract a lesson you can reuse|Design lesson card]].
+
+## Carry a decision through development
+
+Marsh Warden is a fictional game used across the four workbooks. The designer wants players to interpret a creature's behavior and choose where to place a lure. The proposal to recommend a placement raises question MW-01: would the recommendation help players learn or replace the decision they are supposed to make?
+
+| Stage | What the designer records |
+|---|---|
+| Ideation | Intended experience, proposed recommendation and unresolved question. |
+| Pre-production | A comparison with and without the recommendation, with the relevant rules held constant. |
+| Production | Whether the lure functions, whether its effect is readable and whether players can decide independently. |
+| Post-mortem | A contextual lesson, its supporting evidence and what remains unknown. |
+
+Keep the same question ID when you move between workbooks. Don't copy the entire project history into every new document. Link to the earlier record and add the evidence or decision you need now. The examples are hypothetical; they demonstrate how to maintain the record, not the results of an actual playtest.
+
+## Use the right kind of practice
+
+The workbooks help you investigate a project of your own. If you want to practice a design skill using an existing scenario, start with [[Game Design/Learning Game Design/Learning Game Design|Learning Game Design]]. If you want to inspect a rule by changing its inputs, use [[Game Design/Learning Game Design/Interactive Design Tools|Interactive Design Tools]].
+
+A workbook is finished for now when its output supports the decision you needed to make. Keep open questions visible, assign an owner when necessary and return to the relevant phase when new evidence changes the design.
