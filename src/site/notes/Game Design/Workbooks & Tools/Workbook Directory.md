@@ -12,6 +12,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 |---|---|
 | Sort ideas into a coherent vision and identify what's still unknown | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump|Unfiltered Ideation & The Context Dump]] |
 | Stress-test a pitch before committing to production | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] |
+| Investigate a design assumption before committing development resources | [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] |
 | Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] |
 | Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] |
@@ -38,6 +39,14 @@ Identify what the player actually does, how systems might compete for attention 
 - Bring: a pitch or context brief, intended experience and known risks.
 - Output: a Concept Stress-Test Brief with prototype priorities and decision records.
 - Start small: [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable|Concept test card]].
+
+**[[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]]**
+
+Choose the smallest credible experiment, establish its fidelity and functional contract, evaluate the evidence and decide what to investigate next.
+
+- Bring: a design promise, unresolved assumption, decision boundary and available test means.
+- Output: a Prototype Evaluation Brief.
+- Start small: [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook#Quick worksheet: choose the smallest credible prototype|Prototype planning card]].
 
 ### Production & Maintenance
 
