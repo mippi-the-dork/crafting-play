@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "091645e729e96b3860130c21d713ee639d7686ccfd6259e145d81ef92a505120",
+      "sha256": "56a22f7058edf56ead2b1005b1b4623d0f21f50923ac4879d5aed4e686f073f1",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6158,6 +6158,19 @@
       "note": "Game Design/Workbooks & Tools/Cross-Production/Game Design Documentation Workbook.md",
       "sha256": "602a6d5da602975bd146fff52ce0df8be06d899ca6a49c1fe041a3f471bbcd79",
       "url": "/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Production & Maintenance/Late-Production Design & Change Management Workbook.md",
+      "sha256": "74f7bf206315b16b12d1312235d5beda4a005f7d2f42aa8905757fc9fe4df174",
+      "url": "/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

@@ -1325,3 +1325,7 @@ Prepared twelfth workbook (Cross-Production), fictional Project Marsh Warden MW-
 ## Game Design Documentation Workbook, passes 328–336
 
 Pass 328 CI 49965104674 succeeded; owner confirmed Production-Conscious workbook deployment and initial visual review. Prepared thirteenth workbook (Cross-Production), fictional Project Marsh Warden MW-04, five phases, five diagnostics, ten protocols, eight templates, full and lightweight frameworks and worked example. Six registered internal destinations and nine balanced fence pairs checked. Directory and source hashes registered; 474 maturity and presentation entries. Needs Polish; no promotions or workflow changes. Next: publish workbook, directory and three metadata files in one commit; verify CI and deployment. Independent reader, subject and detailed rendered review pending.
+
+## Late-Production Design & Change Management Workbook, passes 340–347
+
+Pass 338 CI 50000988505 succeeded. Prepared fourteenth workbook (Production & Maintenance), fictional Project Wayfarer WF-02, five phases, five diagnostics, ten protocols, eight templates and worked master brief. Capacity arithmetic, eleven internal destinations and eight balanced fence pairs checked. Directory and source hashes registered; 475 maturity and presentation entries. Needs Polish; no promotions or workflow changes. Next: publish workbook, directory and three metadata files in one commit; verify CI and deployment. Independent learner, subject and rendered review pending.

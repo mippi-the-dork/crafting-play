@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "091645e729e96b3860130c21d713ee639d7686ccfd6259e145d81ef92a505120",
+    "sha256": "56a22f7058edf56ead2b1005b1b4623d0f21f50923ac4879d5aed4e686f073f1",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13478,10 +13478,10 @@
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Thirteen workbook discovery and handoff entries prepared; rendered navigation pending.",
+      "integration": "Fourteen workbook discovery and handoff entries prepared; rendered navigation pending.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Revised directory requires rendered link and responsive review.",
-      "completeness": "All thirteen current workbooks represented; unpublished candidates excluded."
+      "completeness": "All fourteen workbooks represented in prepared publication; other unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
@@ -13743,6 +13743,35 @@
       "references": "Original fictional teaching records and internal references only.",
       "presentation": "Rendered responsive, keyboard, clipboard, diagram and link review pending.",
       "completeness": "Five phases, diagnostics, protocols, eight templates, worked framework and readiness criteria."
+    }
+  },
+  "Game Design/Workbooks & Tools/Production & Maintenance/Late-Production Design & Change Management Workbook.md": {
+    "sha256": "74f7bf206315b16b12d1312235d5beda4a005f7d2f42aa8905757fc9fe4df174",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Authoring-side continuity and editorial review; independent subject review pending.",
+      "depth": "Five phases covering production reality, need, impact, intervention and closure.",
+      "application": "Eight copy-ready templates and paper exercises; independent learner review pending.",
+      "examples": "Fictional Project Wayfarer WF-02, candidate C12–C14 and worked master brief.",
+      "verification": "Capacity arithmetic and source-level exercise review; independent verification pending.",
+      "readability": "Five phases, five diagnostics, ten protocols, eight balanced Markdown fence pairs.",
+      "integration": "Eleven internal destinations verified; directory discovery, quick worksheet and handoff prepared.",
+      "references": "Original fictional teaching records and internal references only.",
+      "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
+      "completeness": "Five phases, diagnostics, protocols, eight templates and worked master brief."
     }
   }
 }

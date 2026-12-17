@@ -23,6 +23,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 | Solve a production constraint by changing the design while preserving player value | [Production-Conscious Game Design Workbook](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/) |
 | Write for the people using design documentation and keep their information current | [Game Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/) |
+| Evaluate a late-production change against existing commitments and release obligations | [Late-Production Design & Change Management Workbook](/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/) |
 
 ## Workbooks by development stage
 
@@ -112,6 +113,14 @@ Work from observations in a playable build. Investigate competing explanations b
 - Output: a Mid-Dev Design Health Brief.
 - Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision|Design health card]].
 
+**[Late-Production Design & Change Management Workbook](/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/)**
+
+Investigate the need for a late-production change, trace affected work, compare feasible interventions and verify the correction without losing sight of release obligations.
+
+- Bring: a candidate, approved requirements, change request, evidence and remaining capacity.
+- Output: a Late-Production Design Change Brief.
+- Start small: [Late-production change card](/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/#quick-worksheet-investigate-one-late-production-change).
+
 ### Cross-Production
 
 **[Production-Conscious Game Design Workbook](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/)**
@@ -155,7 +164,7 @@ Keep the same question ID when you move between workbooks. Don't copy the entire
 
 ## Connect the deliverables without duplicating the work
 
-You don't need thirteen separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
+You don't need fourteen separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
 
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
@@ -172,6 +181,7 @@ You don't need thirteen separate documents for every project. A small prototype 
 | Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |
 | Production-Conscious Design Solution Brief | Approved alternative, protected requirements, affected work and acceptance conditions | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
 | Game Design Documentation Framework | Reader needs, authoritative references, open decisions and maintenance responsibilities | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
+| Late-Production Design Change Brief | Approved scope, protected behavior, candidate evidence and outstanding release obligations | [Game Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/) |
 
 When an established mechanic needs a tuning investigation, carry its current rules and representative cases from the feature or systems brief into the Balance & Tuning Workbook. Carry the candidate and remaining experience questions into the playtest brief. These are possible handoffs, not a required sequence. A feature contract may be needed before a prototype; a systemic question may precede an individual feature. Return to whichever record owns the decision when evidence changes it.
 
