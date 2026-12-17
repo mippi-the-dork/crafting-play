@@ -10527,7 +10527,7 @@
     }
   },
   "Game Design/Learning Game Design/Interactive Design Tools.md": {
-    "sha256": "df8bfbb500d42a1d420aeb6975b19b719bdb4f578e757efecb76614878278b1f",
+    "sha256": "30e5e07aa2b438ba2939600c20d1ccf6db830bb65f96de3c6e2a1bcd860ced1e",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -10551,7 +10551,7 @@
       "readability": "Source headings, prior inspected sections and recent additions reviewed; direct rendered review pending.",
       "integration": "Inventoried 86 wiki occurrences; verified 4 of 36 section occurrences against exact headings in the six pinned sources. Remaining destinations pending.",
       "references": "No directly attributed external publication identified in source; original exercises and internal framework links.",
-      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "presentation": "Converted 86 aliased wiki links to registered Markdown destinations; rendered navigation and heading anchors pending.",
       "completeness": "Directory completeness pending until registry-to-directory coverage is reconciled."
     }
   },
