@@ -1,4 +1,4 @@
-# Playtest Planning & Iteration Workbook: initial editorial review
+# Playtesting Workbook: initial editorial review
 
 Pass 276. Source SHA-256 bdeaea34fdb848163dab7198857efbd72ad35baa10123baaf32ad8fd91592834. Based on workbook authoring standard and pass 275 comparative corrections. Relevant source chapters inspected: Playtesting Practice Exercise, Research Questions and Design Hypotheses, Observing Player Behavior, Experimental Design and Controlled Iteration, Prioritizing Design Changes, Recruiting and Selecting Playtesters. The workbook applies these to the reader's own project rather than repeating Relay Annex.
 

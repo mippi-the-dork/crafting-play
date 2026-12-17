@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/design-conviction-iteration-and-pivoting-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/persevere-or-pivot-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** This workbook helps you decide whether a design deserves further investment, a different approach or closure. Project Marsh Warden MW-05 and its evidence packets are fictional teaching examples, not actual playtest findings.
@@ -20,7 +20,7 @@ The mindset of this workbook is **confidence earned through evidence**:
 - **Challenge Your Explanation:** Identify evidence that could change your mind, including evidence that supports a competing explanation.
 - **Earn Further Investment:** Decide what another iteration could establish and whether that knowledge is worth its cost.
 
-The [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] helps construct credible experiments. This workbook uses successive experiments to decide whether to continue developing an approach. The [[Game Design/Game Design Production and Collaboration/Iterative Design in Production|Iterative Design in Production]] chapter addresses the practical cost of iteration.
+The [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook|Prototyping Workbook]] helps construct credible experiments. This workbook uses successive experiments to decide whether to continue developing an approach. The [[Game Design/Game Design Production and Collaboration/Iterative Design in Production|Iterative Design in Production]] chapter addresses the practical cost of iteration.
 
 ### 2. Prerequisites: What to Bring to This Session
 
@@ -610,7 +610,7 @@ For example, after P1 the short record could recommend retaining free placement 
 
 Give the brief to someone who wasn't involved in the investigation. Ask them to identify the protected experience, why the previous candidate was reconsidered, which work is authorized, what the evidence cannot establish and what would justify reopening the decision. If they cannot do so without your explanation, revise the record. For a solo project, a later reread is useful but is not independent reader verification.
 
-Use [[Game Design/Workbooks & Tools/Cross-Production/Game Design Documentation Workbook|Game Design Documentation Workbook]] to maintain the decision record and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] to investigate lessons from a discontinued design.
+Use [[Game Design/Workbooks & Tools/Cross-Production/Design Documentation Workbook|Design Documentation Workbook]] to maintain the decision record and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] to investigate lessons from a discontinued design.
 
 ## Closing perspective
 

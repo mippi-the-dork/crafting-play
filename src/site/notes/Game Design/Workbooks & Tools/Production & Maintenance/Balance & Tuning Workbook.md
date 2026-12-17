@@ -34,7 +34,7 @@ It is not a requirement to make every option equally strong, every match equally
 
 Start small. A solo developer might investigate the recovery time of one ability. A team working on a large economy might investigate one purchase decision for a specified progression cohort. Don't attempt to rebalance the entire game in the same experiment.
 
-If the rules themselves are still unclear, establish them with the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]]. If the relationships are unknown, map them with the [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]]. If you need player evidence, use the [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]]. These are complementary investigations, not prerequisites to complete in a particular order.
+If the rules themselves are still unclear, establish them with the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]]. If the relationships are unknown, map them with the [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook|Systems Design Workbook]]. If you need player evidence, use the [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook|Playtesting Workbook]]. These are complementary investigations, not prerequisites to complete in a particular order.
 
 ### 3. The 3-Step Micro-Framework
 
@@ -385,7 +385,7 @@ Crossfire B is preferable to C for CF-01 because B changes the Carbine's relevan
 
 Examine the distribution of situations before the outcome. Separate cases where the option was unavailable, selected but not usable, usable but not chosen, and chosen but ineffective. If available, stratify real evidence by relevant progression, skill, mode and scenario instead of treating all opportunities as interchangeable.
 
-Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]] when the actual issue is a content family that repeatedly demands the same approach. If player information is the suspected cause, use appropriate observation rather than assuming an arithmetic change will teach the player the role.
+Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook|Content Design Workbook]] when the actual issue is a content family that repeatedly demands the same approach. If player information is the suspected cause, use appropriate observation rather than assuming an arithmetic change will teach the player the role.
 
 ### Step 3: Spec Sheet Entry
 
@@ -545,7 +545,7 @@ The first eight rows can be investigated on paper. The final two need a suitable
 
 Use a representative collection of encounters, not merely an arena created to favor the Carbine. Establish what players know before selecting a loadout. Keep availability and instructions consistent between A and B, account for repeated exposure and document departures from the comparison. Record selection and context, opportunities to act, completion, relevant incoming risk and the reason players give for their choices separately.
 
-The [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] provides the process for collecting and interpreting this evidence. The balance brief owns the mechanical candidate and protected relationships; the playtest brief owns the observed evidence and its limits.
+The [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook|Playtesting Workbook]] provides the process for collecting and interpreting this evidence. The balance brief owns the mechanical candidate and protected relationships; the playtest brief owns the observed evidence and its limits.
 
 #### Red Flag Diagnostic 5.1: The Displaced Problem
 
@@ -666,7 +666,7 @@ The result is a supported recommendation for the next experiment, not a declarat
 
 Marsh Warden's MW-01 investigation concerns whether suggesting lure placement replaces the player's observation of creature behavior. A related tuning question might ask how long a creature remains distracted by a lure once placed. Keep that new question identifiable, for example MW-02, and link it to the original intent rather than conflating duration with the placement recommendation.
 
-The Systems & Dependencies Workbook can establish which enemy, movement and timing rules consume the distraction duration. The Feature Design & Specification Workbook owns the supported behavior and units. The tuning brief can compare duration against crossing opportunities, preserving the intent that players read the creature. The Playtest Planning & Iteration Workbook can establish whether real players understand the relationship. If most crossings never require this decision, investigate the content family before increasing every lure duration.
+The Systems Design Workbook can establish which enemy, movement and timing rules consume the distraction duration. The Feature Design Workbook owns the supported behavior and units. The tuning brief can compare duration against crossing opportunities, preserving the intent that players read the creature. The Playtesting Workbook can establish whether real players understand the relationship. If most crossings never require this decision, investigate the content family before increasing every lure duration.
 
 For economic relationships, [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation|Economy Balance and Inflation]] extends the inquiry to longer-term purchasing power and resource flows. The same investigation record can be applied, but its outcome measures and cases need to reflect those longer horizons rather than assuming that combat turn comparisons transfer directly.
 

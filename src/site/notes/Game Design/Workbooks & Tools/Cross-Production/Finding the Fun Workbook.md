@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/finding-the-fun-designing-rewarding-gameplay-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/finding-the-fun-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** This workbook helps you investigate whether the activity a player performs is worth doing, rather than relying on the reward they receive for completing it. Project Marsh Warden MW-07 and its teaching records are fictional.
@@ -34,7 +34,7 @@ Bring an activity you can inspect in a playable build or represent in a small pr
 
 If you cannot build or recruit for a test, use the fictional exercises to practice structuring the investigation. Do not substitute your predictions or paper exercise results for actual player evidence.
 
-The [Prototype Planning & Evaluation Workbook](/game-design/workbooks-and-tools/pre-production/prototype-planning-and-evaluation-workbook/) helps you qualify an experiment. The [Design Conviction, Iteration & Pivoting Workbook](/game-design/workbooks-and-tools/cross-production/design-conviction-iteration-and-pivoting-workbook/) helps you decide whether an implementation deserves further investment. This workbook focuses on diagnosing and improving the experience of performing an activity.
+The [Prototyping Workbook](/game-design/workbooks-and-tools/pre-production/prototyping-workbook/) helps you qualify an experiment. The [Persevere or Pivot Workbook](/game-design/workbooks-and-tools/cross-production/persevere-or-pivot-workbook/) helps you decide whether an implementation deserves further investment. This workbook focuses on diagnosing and improving the experience of performing an activity.
 
 ### 3. The 3-Step Micro-Framework
 
@@ -607,7 +607,7 @@ A content author can inadvertently replace interpretation with a visible marker 
 | Readability in representative sites | Relevant sign can be perceived and interpreted without revealing the answer automatically | Design / UX / relevant artists |
 | Repeated exposure | Player accounts and observed reasoning support the intended contribution | Design / UX |
 
-The table is proposed follow-up coverage, not a replacement for the six functional checks recorded in Phase 4. Adapt completion checks if an authorized future assignment changes its required count. Record the applicable fixture and revision rather than silently changing the original contract. Use the [Content Design & Scaling Workbook](/game-design/workbooks-and-tools/production-and-maintenance/content-design-and-scaling-workbook/) when the activity needs a reusable content family and authoring acceptance process.
+The table is proposed follow-up coverage, not a replacement for the six functional checks recorded in Phase 4. Adapt completion checks if an authorized future assignment changes its required count. Record the applicable fixture and revision rather than silently changing the original contract. Use the [Content Design Workbook](/game-design/workbooks-and-tools/production-and-maintenance/content-design-workbook/) when the activity needs a reusable content family and authoring acceptance process.
 
 #### Worked exercise: when to stop iterating
 
@@ -700,7 +700,7 @@ Before handing the brief to another contributor, ask whether they can identify w
 
 ## Related workbooks
 
-Use the [Playtest Planning & Iteration Workbook](/game-design/workbooks-and-tools/production-and-maintenance/playtest-planning-and-iteration-workbook/) to plan participant recruitment, observation and retesting. Use the [Balance & Tuning Workbook](/game-design/workbooks-and-tools/production-and-maintenance/balance-and-tuning-workbook/) when the investigation concerns established parameter relationships. Use the [Design Health Check Workbook](/game-design/workbooks-and-tools/production-and-maintenance/design-health-check-workbook/) when the activity is one symptom of a wider playable-build problem.
+Use the [Playtesting Workbook](/game-design/workbooks-and-tools/production-and-maintenance/playtesting-workbook/) to plan participant recruitment, observation and retesting. Use the [Balance & Tuning Workbook](/game-design/workbooks-and-tools/production-and-maintenance/balance-and-tuning-workbook/) when the investigation concerns established parameter relationships. Use the [Design Health Check Workbook](/game-design/workbooks-and-tools/production-and-maintenance/design-health-check-workbook/) when the activity is one symptom of a wider playable-build problem.
 
 ## Closing exercise
 

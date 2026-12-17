@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/collaborative-game-design-and-cross-disciplinary-problem-solving-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/collaborative-design-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** Project Marsh Warden MW-06 and its evidence records are fictional teaching examples, not actual production or playtest findings.
@@ -484,7 +484,7 @@ A strong answer separates the observation from the diagnosis, invites contributo
 
 ## Related workbooks
 
-Use the [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] to plan experiments that distinguish competing explanations. Use the [[Game Design/Workbooks & Tools/Cross-Production/Design Conviction, Iteration & Pivoting Workbook|Design Conviction, Iteration & Pivoting Workbook]] when the evidence raises a broader question about whether to retain or replace an approach.
+Use the [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook|Prototyping Workbook]] to plan experiments that distinguish competing explanations. Use the [[Game Design/Workbooks & Tools/Cross-Production/Persevere or Pivot Workbook|Persevere or Pivot Workbook]] when the evidence raises a broader question about whether to retain or replace an approach.
 
 ## Closing exercise
 

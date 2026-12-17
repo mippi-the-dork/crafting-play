@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/playtest-planning-and-iteration-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/playtesting-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** This workbook guides a formative playtest and design iteration. All participant records, builds, counts and outcomes in the worked example are invented for instruction. They are not findings from human participants or universal acceptance thresholds.
@@ -29,7 +29,7 @@ Use this workbook for an investigation of a playable mechanic, encounter, tutori
 - **A Recording Method:** A simple sheet, notes or approved recording arrangement. Collect only the information you need and make participation voluntary.
 - **A Decision Owner:** The person who can act on the findings, including the owners of affected rules or systems.
 
-Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] if the expected behavior isn't agreed. A functional bug can invalidate an experience comparison even when the session produces useful observations.
+Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]] if the expected behavior isn't agreed. A functional bug can invalidate an experience comparison even when the session produces useful observations.
 
 ### 3. The 3-Step Micro-Framework
 
@@ -476,7 +476,7 @@ If the original observation cannot be reproduced, investigate the difference in 
 
 Give the player another courtyard where the patrol state has the same meaning but the geometry differs. Investigate whether they can recognize the cue and make their own decision. Preserve the original meaningful stealth challenge.
 
-A cue that explicitly reveals the best crossing time might increase completion while replacing observation. That is a different candidate and needs a different design decision. This mirrors MW-01 in Marsh Warden: a recommendation can improve success without establishing understanding. See the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] and the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] for maintaining common rules and experimental boundaries.
+A cue that explicitly reveals the best crossing time might increase completion while replacing observation. That is a different candidate and needs a different design decision. This mirrors MW-01 in Marsh Warden: a recommendation can improve success without establishing understanding. See the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] and the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]] for maintaining common rules and experimental boundaries.
 
 ### Step 3: Spec Sheet Entry
 

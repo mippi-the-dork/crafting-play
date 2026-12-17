@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/feature-design-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** This workbook guides you through specifying a playable feature. Its case study and numerical values are fictional teaching examples, not validated tuning targets or evidence from a shipped game.

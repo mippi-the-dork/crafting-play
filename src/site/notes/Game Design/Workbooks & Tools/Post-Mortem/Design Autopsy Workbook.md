@@ -741,6 +741,6 @@ In the brief, record the version, mode and reproduction steps alongside the obse
 
 ## Carry a lesson into the next project
 
-A supported lesson from an autopsy can inform a new context brief without becoming a universal rule. If it suggests a different feature or content family, retain the conditions under which the original observation was made and identify the new question to investigate. The [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] helps test that question; the [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]] helps establish whether a reusable authoring pattern can support the new content promise.
+A supported lesson from an autopsy can inform a new context brief without becoming a universal rule. If it suggests a different feature or content family, retain the conditions under which the original observation was made and identify the new question to investigate. The [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook|Prototyping Workbook]] helps test that question; the [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook|Content Design Workbook]] helps establish whether a reusable authoring pattern can support the new content promise.
 
 Return to the [[Game Design/Workbooks & Tools/Workbook Directory|Workbook Directory]] to select the next investigation.

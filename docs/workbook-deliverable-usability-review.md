@@ -10,23 +10,23 @@ Quick card is a working capture record; preserve decision ID and carry the unres
 
 Five phase records feed the master sections; repeated risk fields are one record per distinct risk, not five copies of one decision.
 
-## Prototype Planning & Evaluation Workbook
+## Prototyping Workbook
 
 Five phase records feed the master; preserve actual fixture results, substitutions and unresolved next investment separately.
 
-## Systems & Dependencies Workbook
+## Systems Design Workbook
 
 Five phase records feed the master; preserve relationship identity, authority, tested state and open decisions.
 
-## Feature Design & Specification Workbook
+## Feature Design Workbook
 
 Five phase records feed seven master sections; communication is extracted from phase 2 and phase 4, open decisions from every phase.
 
-## Playtest Planning & Iteration Workbook
+## Playtesting Workbook
 
 Five phase records feed the master; session-level records remain linked, aggregate evidence retains exclusions and denominators.
 
-## Content Design & Scaling Workbook
+## Content Design Workbook
 
 Five phase records feed the master; preserve candidate versus accepted IDs, exact constraints and estimate versus actual effort.
 

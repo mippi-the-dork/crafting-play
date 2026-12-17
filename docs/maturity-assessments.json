@@ -13340,7 +13340,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump.md": {
-    "sha256": "d921e38afd0454c9b340cab5ae3c99925a657a9df09fa5e990f778e4da37d3d1",
+    "sha256": "ba476374a34601f4cbdabdd86e5c20f6096d4a28ca10169191340d061bb7aadc",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13369,7 +13369,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook.md": {
-    "sha256": "4ef245d7d8debbb1178cc83043acb6657917b8102a5a8da7480a8dd05cfdd4c5",
+    "sha256": "f7f0f50789ab95e03287f6ceecc396794ea8b9bed52e6131a0f5e3eb87206431",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13398,7 +13398,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook.md": {
-    "sha256": "f095bc6eeeab7e45727283aea4d25b1050770ce803edbd91253fcaf265e7180b",
+    "sha256": "ecd79dc0f8fcbe1dd86c3db90b80479a66d9e391ecdfcecb7bec14127192887a",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13427,7 +13427,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook.md": {
-    "sha256": "1e53fa3b1fadde9f29ce6c9403014414b2762b9f6d06ab334f244761622b659e",
+    "sha256": "f4fdc3a033850bc51c23b6c3a6232e62af26eb53e1e082f9003cc114f4216f80",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "afebf572ae2c2be06c02f15f5e672797f49ddb8f7aa7875b225b10e79510f737",
+    "sha256": "868fcf1847440503aefb0da80ac1908e77faac6cc81c26dd1da7194b68ea8685",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13484,8 +13484,8 @@
       "completeness": "All seventeen workbooks represented; unpublished candidates excluded."
     }
   },
-  "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
-    "sha256": "ec27c8bc03c443106470a1671f4c323a597cf1e47f6a5076144d69d5d06f44f7",
+  "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook.md": {
+    "sha256": "d53d4b39f424de45f86c7af001dd99a97b4694fa89f67bcbb8be4a34849efa06",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13513,8 +13513,8 @@
       "completeness": "All five phases and synthesis, worked candidate, boundaries, owner and handoff included; independent use pending under verification."
     }
   },
-  "Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook.md": {
-    "sha256": "1da92bece8c0b2f24e8994fc0ccc4b9e4bd20beabedc3bb4de631719a302e18b",
+  "Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook.md": {
+    "sha256": "5769933b03da3b0f6b3ca766bc1f862af8246f42056b42578b92c4ee0971e0ce",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13542,8 +13542,8 @@
       "completeness": "Complete five-phase workflow with master artifact, filled example, ownership, limitations and handoff."
     }
   },
-  "Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook.md": {
-    "sha256": "db786ed4ebdfa3e80bd2622903fa7847e11585ec70687f047747be15a2308fd1",
+  "Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook.md": {
+    "sha256": "4e28238110b6eaa41aac507606bb5d2a92da8acf49a77b9bfa0b00db7f3a4903",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13571,8 +13571,8 @@
       "completeness": "Five-phase workflow with master artifact, worked case, explicit disposition, owner and remaining risks."
     }
   },
-  "Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook.md": {
-    "sha256": "39fddd68f1c72308cadaa624d9f49605ad304778b21d42fed3eed1aef4a17cd9",
+  "Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook.md": {
+    "sha256": "f10ee67e22704fe84a54d6f228706d5f8f132d64c9608206b57ea9b3db4b0b88",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13600,8 +13600,8 @@
       "completeness": "Five-phase workflow with master artifact, filled case, explicit ownership, limitations and decision record."
     }
   },
-  "Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook.md": {
-    "sha256": "248736c5f822a2dd1bde64ea6e2ac905fb4d41c00f655b5f4960d196b2ae5c4f",
+  "Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook.md": {
+    "sha256": "10e3a93d9de302c3934d94992637a3ca76e99f48ac38f1e64c58e81dfa6984df",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13630,7 +13630,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook.md": {
-    "sha256": "1338a3111413d798859b8217866c71aa9e316b8851cde66c7324c245888b1598",
+    "sha256": "471e1b0888202124b16de3e6e273b2ebefe216f8333fd65ddef12b7fa68fa6aa",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13658,8 +13658,8 @@
       "completeness": "Five-phase workflow, reproducible fixture, conditional diagnostics, master brief, worked example, change ownership, evidence limits and handoff."
     }
   },
-  "Game Design/Workbooks & Tools/Production & Maintenance/Player Feedback & Live Iteration Workbook.md": {
-    "sha256": "bac8fae9154e9287b160638bf5c57be59fbab91eb46c2b286218f40b565b129d",
+  "Game Design/Workbooks & Tools/Production & Maintenance/Live Iteration Workbook.md": {
+    "sha256": "8995e5d3c15c330dbcc80623d59a46a2049d9076e1c2e227ca9a5ae38ac92659",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13687,8 +13687,8 @@
       "completeness": "Five phases, diagnostics, protocols, worksheets, worked brief and closure checklist."
     }
   },
-  "Game Design/Workbooks & Tools/Cross-Production/Production-Conscious Game Design Workbook.md": {
-    "sha256": "0f78a2df23424438ca18bd10330689c237c956917e10c03249217e95b985f9b3",
+  "Game Design/Workbooks & Tools/Cross-Production/Production Design Workbook.md": {
+    "sha256": "c9d6329af320f7073a3edc24678780cfd99ccd12c6496c25306fd249795003ba",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13716,8 +13716,8 @@
       "completeness": "Five phases, diagnostics, protocols, templates, worked brief and closure checklist."
     }
   },
-  "Game Design/Workbooks & Tools/Cross-Production/Game Design Documentation Workbook.md": {
-    "sha256": "602a6d5da602975bd146fff52ce0df8be06d899ca6a49c1fe041a3f471bbcd79",
+  "Game Design/Workbooks & Tools/Cross-Production/Design Documentation Workbook.md": {
+    "sha256": "2419702062f9fe8f55c0227afe59d5598cdcec7021870a38415f49137a949dd2",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13745,8 +13745,8 @@
       "completeness": "Five phases, diagnostics, protocols, eight templates, worked framework and readiness criteria."
     }
   },
-  "Game Design/Workbooks & Tools/Production & Maintenance/Late-Production Design & Change Management Workbook.md": {
-    "sha256": "74f7bf206315b16b12d1312235d5beda4a005f7d2f42aa8905757fc9fe4df174",
+  "Game Design/Workbooks & Tools/Production & Maintenance/Late-Production Changes Workbook.md": {
+    "sha256": "e293a31e2469bca663c84325410acbf8852e85d71f0a735c6b2f222ecf97dca6",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13774,8 +13774,8 @@
       "completeness": "Five phases, diagnostics, protocols, eight templates and worked master brief."
     }
   },
-  "Game Design/Workbooks & Tools/Cross-Production/Design Conviction, Iteration & Pivoting Workbook.md": {
-    "sha256": "6732ce6f3e3013af6df4964771c85b2e5587862068da456bdc90dad9e622ecd7",
+  "Game Design/Workbooks & Tools/Cross-Production/Persevere or Pivot Workbook.md": {
+    "sha256": "c216a3dbaa5ed06d38f4f38cc490cfaecc4639e809a7b4d786133d65ec5248a5",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13803,8 +13803,8 @@
       "completeness": "Five phases, five diagnostics, ten protocols, eight templates and worked master brief."
     }
   },
-  "Game Design/Workbooks & Tools/Cross-Production/Collaborative Game Design & Cross-Disciplinary Problem-Solving Workbook.md": {
-    "sha256": "090991f1d3b44d1b0f838d07f8af60d1ff67b2fe7d44034f39315af77a6b1cec",
+  "Game Design/Workbooks & Tools/Cross-Production/Collaborative Design Workbook.md": {
+    "sha256": "f429a18dc721a7226187820c1288197dc2cb9be6d0c839412bf561d99a4e6a6c",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13832,8 +13832,8 @@
       "completeness": "Five phases, diagnostics, protocols, templates and worked brief."
     }
   },
-  "Game Design/Workbooks & Tools/Cross-Production/Finding the Fun - Designing Rewarding Gameplay Workbook.md": {
-    "sha256": "38b34ef94ff9a9f0eea5f8da940531001529989c3b6d1e406586bd60acaeca08",
+  "Game Design/Workbooks & Tools/Cross-Production/Finding the Fun Workbook.md": {
+    "sha256": "e9a2e5ba3aac468c637492bbdfabafac459325585fdd37ba38882385b63af86b",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/design-documentation-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** This workbook guides the creation and maintenance of game design documentation. Its project records and revision examples are fictional teaching materials, not evidence from an actual studio.
@@ -22,7 +22,7 @@ The mindset of this workbook is **write for the people who need to use the infor
 
 Use this workbook when establishing a project's documentation practices, preparing a feature for collaboration or repairing documentation that no longer represents the game. You can also use it on a solo project. Your future self is a reader who may not remember why you made a decision six months ago.
 
-[[Game Design/Game Design Production and Collaboration/Game Design Documentation|Game Design Documentation]] introduces the principles behind these practices. The [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] helps establish the feature's behavioral contract. This workbook investigates how that contract and other design knowledge should be communicated, located and maintained.
+[[Game Design/Game Design Production and Collaboration/Game Design Documentation|Game Design Documentation]] introduces the principles behind these practices. The [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]] helps establish the feature's behavioral contract. This workbook investigates how that contract and other design knowledge should be communicated, located and maintained.
 
 ### 2. Prerequisites: What to Bring to This Session
 
@@ -811,4 +811,4 @@ Review the maintenance plan against a real change. If updating one rule requires
 
 Do not confuse documentation readiness with feature readiness. A clear record of an unresolved feature can be useful documentation, and a well-written approved specification does not prove that the game implements it correctly.
 
-For defining the underlying playable contract, return to the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]]. For the cost of changing the design itself, use the [[Game Design/Workbooks & Tools/Cross-Production/Production-Conscious Game Design Workbook|Production-Conscious Game Design Workbook]]. For ongoing review of design decisions, see [[Game Design/Game Design Production and Collaboration/Managing Design Changes|Managing Design Changes]].
+For defining the underlying playable contract, return to the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]]. For the cost of changing the design itself, use the [[Game Design/Workbooks & Tools/Cross-Production/Production Design Workbook|Production Design Workbook]]. For ongoing review of design decisions, see [[Game Design/Game Design Production and Collaboration/Managing Design Changes|Managing Design Changes]].

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/player-feedback-and-live-iteration-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/live-iteration-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** Project Wayfarer and its evidence packets are fictional teaching examples. The calculations describe the supplied records, not measured behavior from a shipped game.
@@ -30,7 +30,7 @@ Read [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals
 
 A small team can use a handful of reproducible reports and manually recorded observations. Don't invent precision when data is unavailable. Engineering and data specialists normally own telemetry implementation and validation; community and support specialists help interpret reports. Design owns the intended experience and contributes to the decision about changing it.
 
-Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] when a question requires a controlled playtest. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook|Balance & Tuning Workbook]] when a mechanical relationship needs investigation.
+Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook|Playtesting Workbook]] when a question requires a controlled playtest. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook|Balance & Tuning Workbook]] when a mechanical relationship needs investigation.
 
 ### 3. The 3-Step Micro-Framework
 
@@ -627,7 +627,7 @@ Consolidate the five phase outputs into one reviewable record. Link authoritativ
 
 ## Carry the live investigation between workbooks
 
-Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] to define the preparation interface and its authoritative equipment-state dependency. The [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] can investigate why parties choose not to launch. If evidence later establishes excessive combat pressure, open a separate linked question using the [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook|Balance & Tuning Workbook]] rather than treating the original difficulty request as an approved change.
+Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]] to define the preparation interface and its authoritative equipment-state dependency. The [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook|Playtesting Workbook]] can investigate why parties choose not to launch. If evidence later establishes excessive combat pressure, open a separate linked question using the [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook|Balance & Tuning Workbook]] rather than treating the original difficulty request as an approved change.
 
 ## Before you close the live investigation
 

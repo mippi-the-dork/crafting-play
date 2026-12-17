@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/content-design-and-scaling-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/content-design-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** This workbook guides the design and sustainable expansion of a content family. Its case study, costs and acceptance criteria are fictional teaching examples, not measured studio throughput or player findings.
@@ -24,7 +24,7 @@ Use this workbook once you have a promising mechanic or content pattern and need
 
 [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets|Content Variation and Authoring Budgets]] introduces the relationship between gameplay variation and production effort. [[Game Design/Level and Encounter Design/Encounter and Activity Variety|Encounter and Activity Variety]] focuses on how successive situations change the player's decisions. This workbook turns those principles into an authoring framework for your project.
 
-The [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] helps establish whether a mechanic warrants further investment. The [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] investigates shared rules and systemic interactions. Neither replaces the need to decide what content should exist and how the team can support it.
+The [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook|Prototyping Workbook]] helps establish whether a mechanic warrants further investment. The [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook|Systems Design Workbook]] investigates shared rules and systemic interactions. Neither replaces the need to decide what content should exist and how the team can support it.
 
 ### 2. Prerequisites: What to Bring to This Session
 
@@ -152,7 +152,7 @@ If the existing route rule cannot support an important encounter, sketch a share
 
 Suppose you want players to share charge between two expedition members. That introduces ownership, transfer, eligibility and feedback questions. It might deserve a new shared mechanic. If it exists solely to solve one location, a simpler authored situation may support the intended experience with less risk.
 
-Use [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] if a new shared rule needs a contract. Don't hide a feature inside a content task.
+Use [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]] if a new shared rule needs a contract. Don't hide a feature inside a content task.
 
 ### Step 3: Spec Sheet Entry
 
@@ -354,7 +354,7 @@ Take an earlier rule and apply it to a contrasting situation without adding inst
 
 In a continuous campaign, identify how the player reaches that starting condition. If charge carries over, test plausible arrival states or establish a replenishment policy. If encounters reset resources as independent challenges, state that rule. Do not treat these designs as interchangeable.
 
-Use [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] to investigate actual learning and transfer rather than treating the planned teaching sequence as evidence of success.
+Use [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook|Playtesting Workbook]] to investigate actual learning and transfer rather than treating the planned teaching sequence as evidence of success.
 
 ### Step 3: Spec Sheet Entry
 
@@ -532,7 +532,7 @@ The Yard powered route still fits, but its detour does not. The Bridge powered r
 
 The theoretical combination count remains twelve. Supported configurations decrease from eleven to nine. W5 changes from two legal plans to one, and its exact-deadline detour is no longer covered. The proposed change affects both content legality and the intended player demand.
 
-Use the [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] to trace affected shared relationships. Revise the coverage plan and relevant authored content before accepting the new deadline.
+Use the [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook|Systems Design Workbook]] to trace affected shared relationships. Revise the coverage plan and relevant authored content before accepting the new deadline.
 
 #### Red Flag Diagnostic 5.1: The Unrepeatable Slice
 
@@ -675,9 +675,9 @@ In Marsh Warden, the persistent MW-01 investigation concerns whether suggesting 
 
 An introductory crossing might let the player observe the creature clearly. A later crossing might require interpreting the same behavior from another angle. A transfer case could place the creature in an unfamiliar layout. These are proposed content purposes, not evidence that the sequence teaches the intended skill.
 
-If every new crossing requires a different lure rule, review the shared contract in the Feature Design & Specification Workbook. If the creature responds correctly but its reaction is hidden, investigate feedback and layout with the Design Health Check Workbook. Don't automatically increase lure range across the entire family to solve a local communication problem.
+If every new crossing requires a different lure rule, review the shared contract in the Feature Design Workbook. If the creature responds correctly but its reaction is hidden, investigate feedback and layout with the Design Health Check Workbook. Don't automatically increase lure range across the entire family to solve a local communication problem.
 
-Use the Playtest Planning & Iteration Workbook to establish evidence of learning and transfer. When a family is completed, carry supported lessons into the [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] without assuming that the same scope or workflow applies to every future project.
+Use the Playtesting Workbook to establish evidence of learning and transfer. When a family is completed, carry supported lessons into the [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] without assuming that the same scope or workflow applies to every future project.
 
 ## Before you expand the family
 

@@ -2,31 +2,31 @@
 
 Baseline 6f3179ac9d6eafd7f2187fe68dfec623a3f6694b. Pass 280 CI 49746636914 succeeded. Reviewed written rule tables and relevant surrounding source for five new workbooks. This is a second authoring-side review using independent calculation methods where feasible, not independent human review.
 
-## Feature Design & Specification Workbook
+## Feature Design Workbook
 
 Quick card aligned with full eligibility; three missing boundary cases and acceptance fixture clarified. 288 eligibility combinations examined, four accepted.
 
 Source replacements: 3.
 
-## Playtest Planning & Iteration Workbook
+## Playtesting Workbook
 
 Clarified current state versus future detection, prompt reference phase, explicit first-attempt failure before later assistance, and observation versus explanation. Eleven analytic interval cases and eight invented records checked.
 
 Source replacements: 4.
 
-## Prototype Planning & Evaluation Workbook
+## Prototyping Workbook
 
 Independent bounded path enumeration confirms 17 returning sequences, five non-dominated pairs and maximum qualifying reserve value 8; added reproducible enumeration instructions.
 
 Source replacements: 2.
 
-## Systems & Dependencies Workbook
+## Systems Design Workbook
 
 Clarified separate repair commitment and interval resolution; added rejection/retry trace and recovery success definition. Analytic recovery boundary checked for 18 starting flood/material pairs.
 
 Source replacements: 3.
 
-## Content Design & Scaling Workbook
+## Content Design Workbook
 
 Aligned preview and combined commitment, terminal state and zero detour charge. Recomputed 48 plans per deadline; 11 and 9 supported configurations.
 

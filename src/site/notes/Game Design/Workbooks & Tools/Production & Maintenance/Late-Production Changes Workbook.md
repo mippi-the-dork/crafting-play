@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/late-production-changes-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** Project Wayfarer and its production records are fictional teaching examples. The estimates, constraints and observations are supplied for practice, not evidence from an actual studio.
@@ -21,7 +21,7 @@ Late production doesn't mean design stops. It means the consequences of a decisi
 - **Protect Existing Work:** Identify which dependencies and acceptance results a change could invalidate.
 - **Close the Change:** Establish what needs to be verified, communicated and maintained.
 
-Read [[Game Design/Game Design Production and Collaboration/Managing Design Changes|Managing Design Changes]] for the surrounding production practice. Use the [[Game Design/Workbooks & Tools/Cross-Production/Production-Conscious Game Design Workbook|Production-Conscious Game Design Workbook]] when investigating alternative designs to solve a production constraint. This workbook concentrates on decisions made after substantial commitments already exist.
+Read [[Game Design/Game Design Production and Collaboration/Managing Design Changes|Managing Design Changes]] for the surrounding production practice. Use the [[Game Design/Workbooks & Tools/Cross-Production/Production Design Workbook|Production Design Workbook]] when investigating alternative designs to solve a production constraint. This workbook concentrates on decisions made after substantial commitments already exist.
 
 ### 2. Prerequisites: What to Bring to This Session
 
@@ -54,7 +54,7 @@ These paths describe design decisions, not release authority. Preserving behavio
 
 Establish production reality, investigate the need for change, trace dependencies, compare alternatives and validate the selected action. Record your answers before reading the worked interpretations. Revisit earlier entries when new evidence changes their assumptions.
 
-Our persistent example is Project Wayfarer, a cooperative expedition game about preparation, equipment coordination, navigating hazards and extraction. Investigation WF-02 concerns a fictional pre-release candidate. It is separate from the released-version evidence in the [[Game Design/Workbooks & Tools/Production & Maintenance/Player Feedback & Live Iteration Workbook|Player Feedback & Live Iteration Workbook]]; neither packet establishes a real chronology or measured player behavior.
+Our persistent example is Project Wayfarer, a cooperative expedition game about preparation, equipment coordination, navigating hazards and extraction. Investigation WF-02 concerns a fictional pre-release candidate. It is separate from the released-version evidence in the [[Game Design/Workbooks & Tools/Production & Maintenance/Live Iteration Workbook|Live Iteration Workbook]]; neither packet establishes a real chronology or measured player behavior.
 
 ## Quick worksheet: investigate one late-production change
 
@@ -668,7 +668,7 @@ Compare the approved change and protected behavior to candidate-specific results
 
 ##### Protocol B: The Closure and Handoff Review
 
-Record the decision authority, accepted scope, remaining obligations and evidence references. Update the current documentation without erasing historical results. Assign maintenance and follow-up responsibilities. If restoring a prior candidate is necessary, explicitly retain any unresolved defect from that candidate. See [[Game Design/Workbooks & Tools/Cross-Production/Game Design Documentation Workbook|Game Design Documentation Workbook]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|Feature Handoff and Release Readiness]].
+Record the decision authority, accepted scope, remaining obligations and evidence references. Update the current documentation without erasing historical results. Assign maintenance and follow-up responsibilities. If restoring a prior candidate is necessary, explicitly retain any unresolved defect from that candidate. See [[Game Design/Workbooks & Tools/Cross-Production/Design Documentation Workbook|Design Documentation Workbook]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|Feature Handoff and Release Readiness]].
 
 ### Step 3: Spec Sheet Entry
 
@@ -832,6 +832,6 @@ Before handing it off, ask whether another designer, producer or QA owner could 
 
 For a solo project, a later reread can expose missing information but is not independent reader verification. For a team, ask an affected reader to use the brief to identify their next action and its evidence. Correct ambiguity rather than adding detail indiscriminately.
 
-Use the [[Game Design/Workbooks & Tools/Cross-Production/Game Design Documentation Workbook|Game Design Documentation Workbook]] to maintain the record and the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] when an approved intervention requires a revised feature contract. Use the [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] to examine what the investigation revealed about earlier design and production decisions.
+Use the [[Game Design/Workbooks & Tools/Cross-Production/Design Documentation Workbook|Design Documentation Workbook]] to maintain the record and the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]] when an approved intervention requires a revised feature contract. Use the [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]] to examine what the investigation revealed about earlier design and production decisions.
 
 The goal isn't to avoid change late in production. It's to make the changes the game needs, understand their consequences and leave the project with a defensible decision and reliable evidence.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/pre-production/systems-and-dependencies-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/pre-production/systems-design-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** This workbook guides an audit of interacting gameplay systems. Its worked case is fictional, and its numerical rules are teaching examples. Results from its paper model establish properties of that model, not player enjoyment or production readiness.
@@ -22,7 +22,7 @@ The mindset of this workbook is **designing the relationships, not just the part
 
 Use this workbook during pre-production when you're establishing interacting systems, or during production when a change to one feature has consequences elsewhere. The [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence|Systemic Design and Emergence]] chapter explains why shared primitives can produce behavior beyond individually authored sequences. This workbook helps you map and evaluate those relationships in your own project.
 
-The [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] establishes the individual feature contracts. The [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] helps diagnose problems in a playable build. Here we're concerned with the rules that connect features and the consequences that develop between them.
+The [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]] establishes the individual feature contracts. The [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] helps diagnose problems in a playable build. Here we're concerned with the rules that connect features and the consequences that develop between them.
 
 A gameplay dependency graph is not a task dependency graph. The former describes how the game behaves; the latter describes how work gets completed. Use [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|Development Dependencies and Risk]] when estimating production consequences. You may need both graphs, but don't confuse a loop in gameplay with a circular prerequisite in your schedule.
 
@@ -539,7 +539,7 @@ Maintain a compact comparison. In A, Critical has no independent material source
 
 The review should check both the new behavior and the ordinary states that should remain unchanged. Test Healthy and Damaged allocations, rejected requests, repair commitment and terminal failure. Then test the new Critical-only action, including its rejection outside Critical.
 
-A successful check of the paper contract does not establish that the feature is correctly implemented in the engine. Give QA and implementation owners the representative cases, and use [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] when an additional test artifact is needed.
+A successful check of the paper contract does not establish that the feature is correctly implemented in the engine. Give QA and implementation owners the representative cases, and use [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook|Prototyping Workbook]] when an additional test artifact is needed.
 
 ##### Protocol B: The Impact & Ownership Review
 
@@ -547,7 +547,7 @@ Identify who owns the changed gameplay relationship. The feature designer and re
 
 For a solo project, keep the same distinctions in a small decision record. You may perform all those responsibilities, but documenting the intended rules separately from the implementation still helps you evaluate later changes.
 
-If the structural change survives the review, use [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] to investigate whether players recognize the recovery opportunity and understand when it's worth taking. Do not treat an enumerated recovery path as evidence that players will discover it.
+If the structural change survives the review, use [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook|Playtesting Workbook]] to investigate whether players recognize the recovery opportunity and understand when it's worth taking. Do not treat an enumerated recovery path as evidence that players will discover it.
 
 ### Step 3: Spec Sheet Entry
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/pre-production/prototype-planning-and-evaluation-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/pre-production/prototyping-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** This workbook guides the planning, construction and evaluation of design prototypes. The example rules, costs and review criteria are illustrative. The worked paper model can be reproduced; its results are not human playtest findings or evidence of production readiness.
@@ -22,7 +22,7 @@ The mindset of this workbook is **reducing uncertainty before increasing commitm
 
 The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook|Concept Stress-Test Workbook]] helps identify which assumptions need investigating. This workbook starts with one of those assumptions and takes you through selecting a test artifact, establishing its rules, running a useful experiment and deciding what to do next.
 
-The [[Game Design/Playtesting Iteration and Evidence/Prototype Validation|Prototype Validation]] chapter provides the underlying guidance on fidelity and evidence. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]] when the next step requires recruiting participants, collecting observations or comparing player behavior. This workbook is concerned with making the experiment capable of answering its question in the first place.
+The [[Game Design/Playtesting Iteration and Evidence/Prototype Validation|Prototype Validation]] chapter provides the underlying guidance on fidelity and evidence. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook|Playtesting Workbook]] when the next step requires recruiting participants, collecting observations or comparing player behavior. This workbook is concerned with making the experiment capable of answering its question in the first place.
 
 ### 2. Prerequisites: What to Bring to This Session
 
@@ -249,7 +249,7 @@ A broken experiment can produce convincing-looking evidence about the wrong game
 
 Write a temporary rule contract for the test. It doesn't need to be a production specification, but the expected outcomes must be clear enough to establish whether the artifact actually represents the hypothesis.
 
-Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|Mechanic Specifications and System Validation]] for observable rules and [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] when a more substantial shared contract is required.
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|Mechanic Specifications and System Validation]] for observable rules and [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]] when a more substantial shared contract is required.
 
 ### Step 2: Stress-Test Audit & Diagnostics
 
@@ -436,7 +436,7 @@ Try to break your preferred explanation. If you believe battery restrictions cre
 
 For a puzzle game, a single optimal solution may be intentional. For a repeated salvage activity, a permanently optimal route might undermine the intended planning. The same mathematical property can support one design and challenge another.
 
-Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|Meaningful Decisions and Trade-offs]] to evaluate the decision in context. When you need evidence about actual players, use the Playtest Planning & Iteration Workbook rather than treating a designer's own solution as a playtest sample.
+Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|Meaningful Decisions and Trade-offs]] to evaluate the decision in context. When you need evidence about actual players, use the Playtesting Workbook rather than treating a designer's own solution as a playtest sample.
 
 ### Step 3: Spec Sheet Entry
 
@@ -620,7 +620,7 @@ The calculations support the stated model, not a claim about observed player pre
 
 In Marsh Warden, MW-01 concerns whether suggesting a lure placement replaces the player's observation of creature behavior. A paper model could establish possible placements and creature movement rules. It would not reproduce the real-time observation challenge if the creature's behavior were simply announced to the player.
 
-A suitable next artifact may be a small playable crossing with representative creature motion, tool behavior and feedback. Compare a version with behavior information against a version that also recommends a placement, preserving the common rules. Use the Concept Stress-Test to retain the original question and the Feature Design & Specification Workbook to document the shared contract. Use Playtest Planning & Iteration for the actual participant investigation.
+A suitable next artifact may be a small playable crossing with representative creature motion, tool behavior and feedback. Compare a version with behavior information against a version that also recommends a placement, preserving the common rules. Use the Concept Stress-Test to retain the original question and the Feature Design Workbook to document the shared contract. Use Playtest Planning & Iteration for the actual participant investigation.
 
 If a later build contains a functioning lure whose effect is hard to perceive, the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] helps distinguish the implementation, feedback and experience problems. Do not treat the prototype's existence as evidence that the original question was resolved.
 

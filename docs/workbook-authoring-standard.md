@@ -24,6 +24,10 @@ Reference paths, relative to src/site/notes/Game Design/Workbooks & Tools/:
 
 ## 2. Collection identity and scope
 
+### Workbook names
+
+Use a concise, recognizable name, preferably two to four words before “Workbook.” Prefer established game development terminology, with memorable names such as Finding the Fun when they convey the subject clearly. Avoid subtitles and unnecessary qualifiers; explain the scope, intended reader and output in the introduction instead. Preserve the original four workbook names and Balance & Tuning Workbook. Keep the filename, permalink, directory labels, internal links and review-register keys aligned whenever a name changes.
+
 A workbook guides a designer through a recognizable development problem and produces a usable artifact. It is not a chapter with a long questionnaire attached. Before drafting, identify the intended reader, triggering situation, inputs, decisions, deliverable, completion boundary, and neighboring workbook that already owns any overlapping activity.
 
 The collection supports solo designers and multidisciplinary teams. Allow entry at any relevant stage; preceding workbooks supply useful inputs, not mandatory paperwork. Keep the scope within game design. State what design owns and where production, engineering, art, audio, UX, analytics or QA must contribute or approve. Scale the investigation to the consequences and reversibility of the decision.

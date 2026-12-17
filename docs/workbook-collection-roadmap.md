@@ -8,23 +8,23 @@ The repository inventory contains 464 Markdown notes and four existing workbooks
 
 | Candidate | Existing coverage | Decision and unique output |
 |---|---|---|
-| Feature Design & Specification | Game Design Documentation; Mechanic Specifications and System Validation; Acceptance Criteria and Working with QA; Feature Ownership and Decision Making; Workshop Access | First batch. Guided specification from intent through rule boundaries, shared contracts, independent interpretation and handoff. Feature Design Specification. |
-| Playtest Planning & Iteration | Playtesting Practice Exercise; Experimental Design and Controlled Iteration; Diagnosing Symptoms and Root Causes; Playtest Evidence Workbench | First batch. Apply the full investigation cycle to the reader's project, rather than reproducing Relay Annex. Playtest and Iteration Plan with decision and retest record. |
-| Prototype Planning & Evaluation | Concept Stress-Test; Prototype Validation; Prototypes and Vertical Slices | First batch. Execute the test plan, select fidelity, validate the fixture and interpret evidence. Prototype Evaluation Record; do not repeat pitch stress-testing. |
-| Systems & Dependencies | Systemic Design and Emergence; Development Dependencies and Risk; Circuit Works; Health Check dependency phase | First batch. Map shared gameplay rules, inputs, outputs, invariants and failure propagation; distinguish design relationships from production scheduling. Systems Dependency Map and integration test plan. |
-| Content Design & Scaling | Content Variation and Authoring Budgets; Content Coverage Builder; discipline-specific authoring chapters | First batch. Establish a reusable content family, contrast examples, variation coverage, constraints and review criteria. Content Design Framework. |
+| Feature Design | Game Design Documentation; Mechanic Specifications and System Validation; Acceptance Criteria and Working with QA; Feature Ownership and Decision Making; Workshop Access | First batch. Guided specification from intent through rule boundaries, shared contracts, independent interpretation and handoff. Feature Design Specification. |
+| Playtesting | Playtesting Practice Exercise; Experimental Design and Controlled Iteration; Diagnosing Symptoms and Root Causes; Playtest Evidence Workbench | First batch. Apply the full investigation cycle to the reader's project, rather than reproducing Relay Annex. Playtest and Iteration Plan with decision and retest record. |
+| Prototyping | Concept Stress-Test; Prototype Validation; Prototypes and Vertical Slices | First batch. Execute the test plan, select fidelity, validate the fixture and interpret evidence. Prototype Evaluation Record; do not repeat pitch stress-testing. |
+| Systems Design | Systemic Design and Emergence; Development Dependencies and Risk; Circuit Works; Health Check dependency phase | First batch. Map shared gameplay rules, inputs, outputs, invariants and failure propagation; distinguish design relationships from production scheduling. Systems Dependency Map and integration test plan. |
+| Content Design | Content Variation and Authoring Budgets; Content Coverage Builder; discipline-specific authoring chapters | First batch. Establish a reusable content family, contrast examples, variation coverage, constraints and review criteria. Content Design Framework. |
 | Player Experience Definition | Context Dump; Player Fantasy Motivation Framework; Design Pillars and Creative Direction; fantasy alignment card | Defer pending first-batch review. Distinct scope would be operationalizing intended experiences into behaviors and evidence, not repeating vision capture. |
 | Reference Game Analysis | Design Autopsy external track; Game Design Critique; Genre Dissection | Prefer an explicit pre-production reference-analysis route through existing material first. Reconsider standalone workbook only if a distinct comparative design opportunity brief warrants it. |
 | Vertical Slice Readiness | Prototypes and Vertical Slices; Milestones and Readiness Gates; Readiness Review | Defer. Focus on evidence for design repeatability and representative experience, not whole-studio approval. |
 | Balance & Tuning | Balancing and Tuning Mechanics; Spreadsheets and Balance Models; Progression Sensitivity | Defer. A future workbook should guide a complete tuning investigation with baseline, relationships, breakpoints and retest, not duplicate models. |
 | Scope Reduction & Feature Triage | Health Check phases 3–5; Feature Prioritization and Scope Control; feature trade-off card | Consolidation candidate. Extend the existing Health Check route if a missing decision exercise is identified. Do not delete existing content or create a parallel workbook by default. |
 | Design Readiness & Release | Feature Handoff and Release Readiness; Acceptance Criteria and Working with QA; readiness gates | Defer. Focus on design risks, experience acceptance and ownership after release; certification and release engineering remain other disciplines' responsibilities. |
-| Player Feedback & Live Iteration | Player Interviews and Feedback; Telemetry and Gameplay Analytics; Telemetry Event Inspector | Defer. Focus on live evidence, affected cohorts, prioritization, bounded interventions and monitoring. |
+| Live Iteration | Player Interviews and Feedback; Telemetry and Gameplay Analytics; Telemetry Event Inspector | Defer. Focus on live evidence, affected cohorts, prioritization, bounded interventions and monitoring. |
 | Design Process Retrospective | Design Autopsy; Design Reviews and Feedback; Game Design in Production | Defer. Evaluate communication, decision flow and iteration effectiveness rather than the shipped game's mechanics. |
 
 Thirteen candidates: five selected for initial development, six deferred, two preferentially routed into existing material. These are editorial scope choices, not permanent exclusions or publication promises.
 
-## First workbook: Feature Design & Specification
+## First workbook: Feature Design
 
 Use the three-step diagnostic architecture of Concept Stress-Test and Health Check. The source chapters already teach minimum contracts, state transitions, exact boundaries, interruption, persistence, duplicate requests, shared rules, requirements versus illustrative examples, and QA collaboration. Link to these rather than reproducing them.
 
@@ -49,8 +49,8 @@ Initial public directory must link only to the four existing published workbooks
 | Stage | Existing | Planned first batch |
 |---|---|---|
 | Ideation & Discovery | Unfiltered Ideation & The Context Dump | None initially |
-| Pre-Production | Concept Stress-Test Workbook | Prototype Planning & Evaluation; Systems & Dependencies |
-| Production & Maintenance | Design Health Check Workbook | Feature Design & Specification; Playtest Planning & Iteration; Content Design & Scaling |
+| Pre-Production | Concept Stress-Test Workbook | Prototyping; Systems Design |
+| Production & Maintenance | Design Health Check Workbook | Feature Design; Playtesting; Content Design |
 | Release & Live Operations | None | Later evaluation |
 | Post-Mortem | Design Autopsy Workbook | None initially |
 
@@ -59,12 +59,12 @@ Problem-based entry prompts: organize ideas; stress-test a pitch; diagnose a pla
 ## Proposed development sequence
 
 - Pass 273: publish directory with four existing destinations; validate navigation, links, maturity and presentation registration.
-- Pass 274: Feature Design & Specification Workbook.
+- Pass 274: Feature Design Workbook.
 - Pass 275: comparative editorial review against original four; correct meaningful differences.
-- Pass 276: Playtest Planning & Iteration Workbook.
-- Pass 277: Prototype Planning & Evaluation Workbook.
-- Pass 278: Systems & Dependencies Workbook.
-- Pass 279: Content Design & Scaling Workbook.
+- Pass 276: Playtesting Workbook.
+- Pass 277: Prototyping Workbook.
+- Pass 278: Systems Design Workbook.
+- Pass 279: Content Design Workbook.
 - Pass 280: collection integration and reassessment of remaining candidates.
 
 Sequence may change based on validation, scope overlap and editorial priorities. Continue existing maturity work; don't equate an expanded collection with completed verification.
@@ -72,4 +72,4 @@ Sequence may change based on validation, scope overlap and editorial priorities.
 
 ## Pass 280 outcome
 
-Initial five additions completed in passes 274, 276–279; comparative review in 275. Collection integration and remaining candidate reassessment recorded in docs/workbook-collection-integration-review.md. Prioritize existing workbook verification. Balance & Tuning and Player Feedback & Live Iteration are the strongest remaining standalone candidates, not approved publication commitments.
+Initial five additions completed in passes 274, 276–279; comparative review in 275. Collection integration and remaining candidate reassessment recorded in docs/workbook-collection-integration-review.md. Prioritize existing workbook verification. Balance & Tuning and Live Iteration are the strongest remaining standalone candidates, not approved publication commitments.

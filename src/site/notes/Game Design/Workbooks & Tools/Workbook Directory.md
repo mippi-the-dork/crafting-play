@@ -12,21 +12,21 @@ You don't need to finish a workbook to start making a game. Use one when it help
 |---|---|
 | Sort ideas into a coherent vision and identify what's still unknown | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |
 | Stress-test a pitch before committing to production | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] |
-| Investigate a design assumption before committing development resources | [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook\|Prototype Planning & Evaluation Workbook]] |
-| Map interacting mechanics and investigate the consequences of changing shared rules | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook\|Systems & Dependencies Workbook]] |
-| Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook\|Feature Design & Specification Workbook]] |
-| Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook\|Playtest Planning & Iteration Workbook]] |
+| Investigate a design assumption before committing development resources | [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook\|Prototyping Workbook]] |
+| Map interacting mechanics and investigate the consequences of changing shared rules | [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook\|Systems Design Workbook]] |
+| Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook\|Feature Design Workbook]] |
+| Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook\|Playtesting Workbook]] |
 | Adjust established parameters and preserve intended option relationships | [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook\|Balance & Tuning Workbook]] |
-| Investigate live feedback and evaluate a bounded intervention | [Player Feedback & Live Iteration Workbook](/game-design/workbooks-and-tools/production-and-maintenance/player-feedback-and-live-iteration-workbook/) |
-| Expand a working activity into a sustainable family of content | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook\|Content Design & Scaling Workbook]] |
+| Investigate live feedback and evaluate a bounded intervention | [Live Iteration Workbook](/game-design/workbooks-and-tools/production-and-maintenance/live-iteration-workbook/) |
+| Expand a working activity into a sustainable family of content | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook\|Content Design Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
-| Solve a production constraint by changing the design while preserving player value | [Production-Conscious Game Design Workbook](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/) |
-| Write for the people using design documentation and keep their information current | [Game Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/) |
-| Evaluate a late-production change against existing commitments and release obligations | [Late-Production Design & Change Management Workbook](/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/) |
-| Decide whether a design deserves continued investment, a pivot or closure | [Design Conviction, Iteration & Pivoting Workbook](/game-design/workbooks-and-tools/cross-production/design-conviction-iteration-and-pivoting-workbook/) |
-| Investigate a design problem with relevant disciplines and compare competing solutions | [Collaborative Game Design & Cross-Disciplinary Problem-Solving Workbook](/game-design/workbooks-and-tools/cross-production/collaborative-game-design-and-cross-disciplinary-problem-solving-workbook/) |
-| Investigate whether a gameplay activity itself is rewarding and preserve its value | [Finding the Fun: Designing Rewarding Gameplay Workbook](/game-design/workbooks-and-tools/cross-production/finding-the-fun-designing-rewarding-gameplay-workbook/) |
+| Solve a production constraint by changing the design while preserving player value | [Production Design Workbook](/game-design/workbooks-and-tools/cross-production/production-design-workbook/) |
+| Write for the people using design documentation and keep their information current | [Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/design-documentation-workbook/) |
+| Evaluate a late-production change against existing commitments and release obligations | [Late-Production Changes Workbook](/game-design/workbooks-and-tools/production-and-maintenance/late-production-changes-workbook/) |
+| Decide whether a design deserves continued investment, a pivot or closure | [Persevere or Pivot Workbook](/game-design/workbooks-and-tools/cross-production/persevere-or-pivot-workbook/) |
+| Investigate a design problem with relevant disciplines and compare competing solutions | [Collaborative Design Workbook](/game-design/workbooks-and-tools/cross-production/collaborative-design-workbook/) |
+| Investigate whether a gameplay activity itself is rewarding and preserve its value | [Finding the Fun Workbook](/game-design/workbooks-and-tools/cross-production/finding-the-fun-workbook/) |
 
 ## Workbooks by development stage
 
@@ -50,39 +50,39 @@ Identify what the player actually does, how systems might compete for attention 
 - Output: a Concept Stress-Test Brief with prototype priorities and decision records.
 - Start small: [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable|Concept test card]].
 
-**[[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]]**
+**[[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook|Prototyping Workbook]]**
 
 Choose the smallest credible experiment, establish its fidelity and functional contract, evaluate the evidence and decide what to investigate next.
 
 - Bring: a design promise, unresolved assumption, decision boundary and available test means.
 - Output: a Prototype Evaluation Brief.
-- Start small: [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook#Quick worksheet: choose the smallest credible prototype|Prototype planning card]].
+- Start small: [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook#Quick worksheet: choose the smallest credible prototype|Prototype planning card]].
 
-**[[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]]**
+**[[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook|Systems Design Workbook]]**
 
 Map gameplay relationships, establish shared rules, trace feedback loops and recovery conditions, and evaluate the consequences of a systemic change.
 
 - Bring: intended player decisions, current rules, representative states and known interactions.
 - Output: a Systems Dependency Brief.
-- Start small: [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook#Quick worksheet: trace one gameplay dependency|System interaction card]].
+- Start small: [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook#Quick worksheet: trace one gameplay dependency|System interaction card]].
 
 ### Production & Maintenance
 
-**[[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]]**
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]]**
 
 Turn design intent into a player-facing contract. Establish observable behavior, shared rules, acceptance cases and ownership without prescribing every implementation detail.
 
 - Bring: feature intent, current notes or prototype, representative situations and known constraints.
 - Output: a Feature Design Specification.
-- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook#Quick worksheet: turn an idea into a feature contract|Feature contract card]].
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook#Quick worksheet: turn an idea into a feature contract|Feature contract card]].
 
-**[[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook|Playtest Planning & Iteration Workbook]]**
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook|Playtesting Workbook]]**
 
 Plan and conduct a focused playtest, preserve the evidence, compare explanations and establish a bounded iteration and retest.
 
 - Bring: a design question, testable artifact, relevant participants and known constraints.
 - Output: a Playtest & Iteration Brief.
-- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook#Quick worksheet: turn an observation into a test|Playtest investigation card]].
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook#Quick worksheet: turn an observation into a test|Playtest investigation card]].
 
 **[[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook|Balance & Tuning Workbook]]**
 
@@ -92,21 +92,21 @@ Define intended option relationships, reproduce a baseline, investigate mechanic
 - Output: a Balance & Tuning Brief.
 - Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook#Quick worksheet: investigate one balance relationship|Balance investigation card]].
 
-**[[Game Design/Workbooks & Tools/Production & Maintenance/Player Feedback & Live Iteration Workbook|Player Feedback & Live Iteration Workbook]]**
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Live Iteration Workbook|Live Iteration Workbook]]**
 
 Interpret player reports, reconcile population evidence, plan a bounded intervention and review its consequences against protected outcomes.
 
 - Bring: a released experience, versioned evidence, player concerns and existing commitments.
 - Output: a Live Iteration Brief.
-- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Player Feedback & Live Iteration Workbook#Quick worksheet: investigate one live design concern|Live investigation card]].
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Live Iteration Workbook#Quick worksheet: investigate one live design concern|Live investigation card]].
 
-**[[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]]**
+**[[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook|Content Design Workbook]]**
 
 Define content families, meaningful variation, supported combinations, coverage, authoring capacity and representative acceptance.
 
 - Bring: an established activity, content promise, shared rules, representative content and capacity assumptions.
 - Output: a Content Design Framework.
-- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook#Quick worksheet: define a reusable content family|Content family card]].
+- Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook#Quick worksheet: define a reusable content family|Content family card]].
 
 **[[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]]**
 
@@ -116,55 +116,55 @@ Work from observations in a playable build. Investigate competing explanations b
 - Output: a Mid-Dev Design Health Brief.
 - Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision|Design health card]].
 
-**[Late-Production Design & Change Management Workbook](/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/)**
+**[Late-Production Changes Workbook](/game-design/workbooks-and-tools/production-and-maintenance/late-production-changes-workbook/)**
 
 Investigate the need for a late-production change, trace affected work, compare feasible interventions and verify the correction without losing sight of release obligations.
 
 - Bring: a candidate, approved requirements, change request, evidence and remaining capacity.
 - Output: a Late-Production Design Change Brief.
-- Start small: [Late-production change card](/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/#quick-worksheet-investigate-one-late-production-change).
+- Start small: [Late-production change card](/game-design/workbooks-and-tools/production-and-maintenance/late-production-changes-workbook/#quick-worksheet-investigate-one-late-production-change).
 
 ### Cross-Production
 
-**[Production-Conscious Game Design Workbook](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/)**
+**[Production Design Workbook](/game-design/workbooks-and-tools/cross-production/production-design-workbook/)**
 
 Separate the intended experience from its proposed implementation, investigate production constraints, compare alternatives and validate their player value and feasibility.
 
 - Bring: a design proposal, reported production constraint, protected requirements and affected owners.
 - Output: a Production-Conscious Design Solution Brief.
-- Start small: [Production-conscious design card](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/#quick-worksheet-investigate-one-production-constraint).
+- Start small: [Production-conscious design card](/game-design/workbooks-and-tools/cross-production/production-design-workbook/#quick-worksheet-investigate-one-production-constraint).
 
-**[Game Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/)**
+**[Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/design-documentation-workbook/)**
 
 Identify reader needs, choose useful artifacts, communicate requirements clearly, establish authoritative information and maintain it as development changes.
 
 - Bring: a design subject, existing records or the supplied fictional packet, intended readers and a representative change.
 - Output: a Game Design Documentation Framework.
-- Start small: [Documentation purpose card](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/#quick-worksheet-make-a-document-useful-to-its-reader).
+- Start small: [Documentation purpose card](/game-design/workbooks-and-tools/cross-production/design-documentation-workbook/#quick-worksheet-make-a-document-useful-to-its-reader).
 
-**[Design Conviction, Iteration & Pivoting Workbook](/game-design/workbooks-and-tools/cross-production/design-conviction-iteration-and-pivoting-workbook/)**
+**[Persevere or Pivot Workbook](/game-design/workbooks-and-tools/cross-production/persevere-or-pivot-workbook/)**
 
 Separate the intended experience from the preferred solution, qualify successive experiments and decide whether to persevere, pivot or stop.
 
 - Bring: a contested design, candidate history, evidence and remaining capacity.
 - Output: a Design Conviction & Iteration Decision Brief.
-- Start small: [Design conviction card](/game-design/workbooks-and-tools/cross-production/design-conviction-iteration-and-pivoting-workbook/#quick-worksheet-decide-whether-a-design-deserves-another-iteration).
+- Start small: [Design conviction card](/game-design/workbooks-and-tools/cross-production/persevere-or-pivot-workbook/#quick-worksheet-decide-whether-a-design-deserves-another-iteration).
 
-**[Collaborative Game Design & Cross-Disciplinary Problem-Solving Workbook](/game-design/workbooks-and-tools/cross-production/collaborative-game-design-and-cross-disciplinary-problem-solving-workbook/)**
+**[Collaborative Design Workbook](/game-design/workbooks-and-tools/cross-production/collaborative-design-workbook/)**
 
 Investigate player-facing problems with relevant specialists, compare proposals on evidence and establish accountable decisions and verification.
 
 - Bring: a playable problem, intended experience, observations and available capacity.
 - Output: a Collaborative Design Problem-Solving Brief.
-- Start small: [Collaborative Problem Note](/game-design/workbooks-and-tools/cross-production/collaborative-game-design-and-cross-disciplinary-problem-solving-workbook/#quick-worksheet-collaborative-problem-note).
+- Start small: [Collaborative Problem Note](/game-design/workbooks-and-tools/cross-production/collaborative-design-workbook/#quick-worksheet-collaborative-problem-note).
 
-**[Finding the Fun: Designing Rewarding Gameplay Workbook](/game-design/workbooks-and-tools/cross-production/finding-the-fun-designing-rewarding-gameplay-workbook/)**
+**[Finding the Fun Workbook](/game-design/workbooks-and-tools/cross-production/finding-the-fun-workbook/)**
 
 Investigate the value of performing an activity, compare gameplay changes and preserve the intended experience as content scales.
 
 - Bring: a playable activity, intended experience, reward and observations.
 - Output: a Gameplay Experience & Iteration Brief.
-- Start small: [Gameplay experience card](/game-design/workbooks-and-tools/cross-production/finding-the-fun-designing-rewarding-gameplay-workbook/#quick-worksheet-investigate-one-gameplay-activity).
+- Start small: [Gameplay experience card](/game-design/workbooks-and-tools/cross-production/finding-the-fun-workbook/#quick-worksheet-investigate-one-gameplay-activity).
 
 ### Post-Mortem
 
@@ -196,22 +196,22 @@ You don't need seventeen separate documents for every project. A small prototype
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
 | Living Context Brief | Intent, boundaries and unresolved question | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] |
-| Concept Stress-Test Brief | Risk, prediction and decision criteria | [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook\|Prototype Planning & Evaluation Workbook]] |
-| Prototype Evaluation Brief | Tested conditions, limitations and candidate rules | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook\|Feature Design & Specification Workbook]] |
-| Feature Design Specification | Shared rules, open decisions and acceptance cases | [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook\|Systems & Dependencies Workbook]] |
-| Systems Dependency Brief | Affected relationships, invariants and combination cases | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook\|Content Design & Scaling Workbook]] |
+| Concept Stress-Test Brief | Risk, prediction and decision criteria | [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook\|Prototyping Workbook]] |
+| Prototype Evaluation Brief | Tested conditions, limitations and candidate rules | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook\|Feature Design Workbook]] |
+| Feature Design Specification | Shared rules, open decisions and acceptance cases | [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook\|Systems Design Workbook]] |
+| Systems Dependency Brief | Affected relationships, invariants and combination cases | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook\|Content Design Workbook]] |
 | Playtest & Iteration Brief | Observations, evidence limits and next decision | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
-| Balance & Tuning Brief | Parameter revision, protected relationships, comparison cases and regression obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtest Planning & Iteration Workbook\|Playtest Planning & Iteration Workbook]] |
-| Live Iteration Brief | Evidence, protected outcomes, release disposition and outstanding commitments | [Playtest Planning & Iteration Workbook](/game-design/workbooks-and-tools/production-and-maintenance/playtest-planning-and-iteration-workbook/) |
+| Balance & Tuning Brief | Parameter revision, protected relationships, comparison cases and regression obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook\|Playtesting Workbook]] |
+| Live Iteration Brief | Evidence, protected outcomes, release disposition and outstanding commitments | [Playtesting Workbook](/game-design/workbooks-and-tools/production-and-maintenance/playtesting-workbook/) |
 | Content Design Framework | Supported content, coverage and workflow obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Mid-Dev Design Health Brief | Diagnosis, decisions, unresolved risks and regression evidence | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 | Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |
-| Production-Conscious Design Solution Brief | Approved alternative, protected requirements, affected work and acceptance conditions | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
-| Game Design Documentation Framework | Reader needs, authoritative references, open decisions and maintenance responsibilities | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
-| Late-Production Design Change Brief | Approved scope, protected behavior, candidate evidence and outstanding release obligations | [Game Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/) |
-| Design Conviction & Iteration Decision Brief | Protected experience, decision, evidence limits and authorized next investigation | [Prototype Planning & Evaluation Workbook](/game-design/workbooks-and-tools/pre-production/prototype-planning-and-evaluation-workbook/) |
-| Collaborative Design Problem-Solving Brief | Protected experience, candidate evidence, accountable decision and open verification | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
-| Gameplay Experience & Iteration Brief | Intended contribution, candidate evidence, iteration decision and preservation requirements | [Content Design & Scaling Workbook](/game-design/workbooks-and-tools/production-and-maintenance/content-design-and-scaling-workbook/) |
+| Production-Conscious Design Solution Brief | Approved alternative, protected requirements, affected work and acceptance conditions | [Feature Design Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-workbook/) |
+| Game Design Documentation Framework | Reader needs, authoritative references, open decisions and maintenance responsibilities | [Feature Design Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-workbook/) |
+| Late-Production Design Change Brief | Approved scope, protected behavior, candidate evidence and outstanding release obligations | [Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/design-documentation-workbook/) |
+| Design Conviction & Iteration Decision Brief | Protected experience, decision, evidence limits and authorized next investigation | [Prototyping Workbook](/game-design/workbooks-and-tools/pre-production/prototyping-workbook/) |
+| Collaborative Design Problem-Solving Brief | Protected experience, candidate evidence, accountable decision and open verification | [Feature Design Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-workbook/) |
+| Gameplay Experience & Iteration Brief | Intended contribution, candidate evidence, iteration decision and preservation requirements | [Content Design Workbook](/game-design/workbooks-and-tools/production-and-maintenance/content-design-workbook/) |
 
 When an established mechanic needs a tuning investigation, carry its current rules and representative cases from the feature or systems brief into the Balance & Tuning Workbook. Carry the candidate and remaining experience questions into the playtest brief. These are possible handoffs, not a required sequence. A feature contract may be needed before a prototype; a systemic question may precede an individual feature. Return to whichever record owns the decision when evidence changes it.
 

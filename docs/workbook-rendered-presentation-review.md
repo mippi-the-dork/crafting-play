@@ -13,11 +13,11 @@ Pass 283 push workflow 49753551017 (run 899) completed successfully.
 | Workbook Directory | 3 | 0 | 0 | N/A | 1 | 0 |
 | Unfiltered Ideation & The Context Dump | 6 | 4 | 1 | Yes | 1 | 1 |
 | Concept Stress-Test | 10 | 8 | 0 | Yes | 8 | 7 |
-| Prototype Planning & Evaluation | 10 | 8 | 1 | Yes | 8 | 7 |
-| Systems & Dependencies | 12 | 8 | 1 | Yes | 8 | 7 |
-| Feature Design & Specification | 13 | 8 | 1 | Yes | 8 | 7 |
-| Playtest Planning & Iteration | 10 | 8 | 0 | Yes | 8 | 7 |
-| Content Design & Scaling | 11 | 8 | 1 | Yes | 8 | 7 |
+| Prototyping | 10 | 8 | 1 | Yes | 8 | 7 |
+| Systems Design | 12 | 8 | 1 | Yes | 8 | 7 |
+| Feature Design | 13 | 8 | 1 | Yes | 8 | 7 |
+| Playtesting | 10 | 8 | 0 | Yes | 8 | 7 |
+| Content Design | 11 | 8 | 1 | Yes | 8 | 7 |
 | Design Health Check | 7 | 7 | 1 | Yes | 8 | 7 |
 | Design Autopsy | 3 | 7 | 0 | Yes | 3 | 2 |
 

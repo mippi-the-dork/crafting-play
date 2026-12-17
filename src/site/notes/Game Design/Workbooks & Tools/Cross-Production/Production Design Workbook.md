@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/cross-production/production-design-workbook/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** Project Marsh Warden, its production constraints and its examples are fictional teaching material, not estimates from an actual studio or validated player findings.
@@ -27,7 +27,7 @@ A cheaper feature isn't automatically a better feature. A more sophisticated fea
 
 [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|Feature Scoping and Feasibility]] introduces the production footprint of a feature. [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration|Cross-Disciplinary Collaboration]] addresses the responsibilities involved in making those decisions together.
 
-Use the [[Game Design/Workbooks & Tools/Pre-Production/Systems & Dependencies Workbook|Systems & Dependencies Workbook]] when you need to trace the rules affected by an alternative. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook|Content Design & Scaling Workbook]] when the principal question is how to expand a family of content. This workbook investigates whether changing the design itself can solve a production problem.
+Use the [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook|Systems Design Workbook]] when you need to trace the rules affected by an alternative. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook|Content Design Workbook]] when the principal question is how to expand a family of content. This workbook investigates whether changing the design itself can solve a production problem.
 
 ### 2. Prerequisites: What to Bring to This Session
 
@@ -808,7 +808,7 @@ An unresolved decision can be a valid workbook outcome. The purpose is to make t
 
 ## Where to Go Next
 
-Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook|Feature Design & Specification Workbook]] to turn an approved alternative into an observable feature contract. Use the [[Game Design/Workbooks & Tools/Pre-Production/Prototype Planning & Evaluation Workbook|Prototype Planning & Evaluation Workbook]] to investigate unresolved feasibility. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] when a production feature needs reassessment.
+Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook|Feature Design Workbook]] to turn an approved alternative into an observable feature contract. Use the [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook|Prototyping Workbook]] to investigate unresolved feasibility. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook|Design Health Check Workbook]] when a production feature needs reassessment.
 
 For the supporting principles, revisit [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|Feature Scoping and Feasibility]], [[Game Design/Game Design Production and Collaboration/Managing Design Changes|Managing Design Changes]] and [[Game Design/Game Design Production and Collaboration/Game Design Documentation|Game Design Documentation]].
 
