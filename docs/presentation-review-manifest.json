@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "ab2f8a5ae6112c1b102a92d74d2bc17029d604fb6f5f71b7487e9d3b6dfb1a3a",
+      "sha256": "f24dd43ee5cfbe91c22e7a33a6dff01b20caf5a42295c98eb88427c0afb100f5",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6132,6 +6132,19 @@
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Player Feedback & Live Iteration Workbook.md",
       "sha256": "bac8fae9154e9287b160638bf5c57be59fbab91eb46c2b286218f40b565b129d",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/player-feedback-and-live-iteration-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Cross-Production/Production-Conscious Game Design Workbook.md",
+      "sha256": "0f78a2df23424438ca18bd10330689c237c956917e10c03249217e95b985f9b3",
+      "url": "/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

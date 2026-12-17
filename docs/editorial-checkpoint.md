@@ -1317,3 +1317,7 @@ Pass 286 CI 49877432578 succeeded. Authored and reviewed the eleventh workbook, 
 ## Original workbook consistency review, passes 304–310
 
 Pass 303 CI 49898694440 succeeded; owner confirmed Live Iteration deployment and initial visual rendering. Four original workbook drafts revised: 19 phases, 15 diagnostics retained, 24 explicit Markdown blocks, 26 balanced fence pairs, four worked master deliverables, MW-01 continuity and 63 registered internal destinations reviewed. Ten heading-specific references remain subject to anchor verification. Four source hashes rebound in maturity and presentation records; 472 entries each, no promotions. No theme or workflow changes. Independent learner, subject and detailed rendered verification pending. Next: publish four revised sources and three metadata files in one commit; verify CI and deployment.
+
+## Production-Conscious Game Design Workbook, passes 313–326
+
+Prepared twelfth workbook (Cross-Production), fictional Project Marsh Warden MW-03, five phases, five diagnostics, ten protocols, eight templates and worked master brief. 400 cost threshold checks passed; sixteen internal destinations registered; editorial and directory review complete. Workbook and directory hashes registered; 473 maturity and presentation entries. Needs Polish; no promotions or workflow changes. Next: publish workbook, directory and three metadata files in one commit, then verify CI and deployment. Independent learner, subject and rendered review pending.

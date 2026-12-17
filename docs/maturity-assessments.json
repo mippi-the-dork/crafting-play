@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "ab2f8a5ae6112c1b102a92d74d2bc17029d604fb6f5f71b7487e9d3b6dfb1a3a",
+    "sha256": "f24dd43ee5cfbe91c22e7a33a6dff01b20caf5a42295c98eb88427c0afb100f5",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13478,9 +13478,9 @@
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Pass 280 collection review: 38 wiki occurrences resolved to registry paths; workbook section targets checked directly. Added contextual handoff and directory navigation; other section targets and previous evidence remain subject to their original review scope. Pass 286: tenth workbook added with find, stage, quick and deliverable links; table aliases escaped and quick heading matched in source.",
+      "integration": "Twelve workbook discovery and handoff entries prepared; rendered navigation pending.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
-      "presentation": "Capture request rebound after collection navigation changes; rendered review pending. Pass 285 source correction: escaped all 18 table wiki aliases; destinations matched against the nine registered workbook paths. Deployed rendering and remaining responsive/accessibility checks pending. Pass 286: new directory source hash rebound; deployed review pending.",
+      "presentation": "Revised directory requires rendered link and responsive review.",
       "completeness": "All ten current workbooks represented; unpublished candidates excluded."
     }
   },
@@ -13685,6 +13685,35 @@
       "references": "Original fictional example; internal references only.",
       "presentation": "Responsive, keyboard, clipboard and rendered link review pending. Pass 303 CI succeeded (49898694440); owner confirmed deployment and initial visual rendering. Detailed responsive, keyboard, clipboard and link checks remain pending.",
       "completeness": "Five phases, diagnostics, protocols, worksheets, worked brief and closure checklist."
+    }
+  },
+  "Game Design/Workbooks & Tools/Cross-Production/Production-Conscious Game Design Workbook.md": {
+    "sha256": "0f78a2df23424438ca18bd10330689c237c956917e10c03249217e95b985f9b3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Authoring-side continuity review; independent subject review pending.",
+      "depth": "Five phases from intent through alternative validation.",
+      "application": "Eight copy-ready templates, paper exercises and master brief; independent learner pending.",
+      "examples": "Fictional Project Marsh Warden MW-03 investigation and worked master brief.",
+      "verification": "400 cost threshold checks passed; independent learner and production validation pending.",
+      "readability": "Five ordered phases, five diagnostics, ten protocols and eight balanced templates; rendered review pending.",
+      "integration": "Sixteen registered internal destinations verified; directory discovery and handoff prepared.",
+      "references": "Original fictional teaching example; internal references only.",
+      "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
+      "completeness": "Five phases, diagnostics, protocols, templates, worked brief and closure checklist."
     }
   }
 }

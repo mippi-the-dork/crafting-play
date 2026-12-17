@@ -21,6 +21,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Expand a working activity into a sustainable family of content | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design & Scaling Workbook\|Content Design & Scaling Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
+| Solve a production constraint by changing the design while preserving player value | [Production-Conscious Game Design Workbook](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/) |
 
 ## Workbooks by development stage
 
@@ -110,6 +111,16 @@ Work from observations in a playable build. Investigate competing explanations b
 - Output: a Mid-Dev Design Health Brief.
 - Start small: [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision|Design health card]].
 
+### Cross-Production
+
+**[Production-Conscious Game Design Workbook](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/)**
+
+Separate the intended experience from its proposed implementation, investigate production constraints, compare alternatives and validate their player value and feasibility.
+
+- Bring: a design proposal, reported production constraint, protected requirements and affected owners.
+- Output: a Production-Conscious Design Solution Brief.
+- Start small: [Production-conscious design card](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/#quick-worksheet-investigate-one-production-constraint).
+
 ### Post-Mortem
 
 **[[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]]**
@@ -122,7 +133,7 @@ Examine the rules, decisions and feedback that contributed to an experience. Rec
 
 ## Carry a decision through development
 
-Marsh Warden is a fictional game used across the workbook collection. The designer wants players to interpret a creature's behavior and choose where to place a lure. The proposal to recommend a placement raises question MW-01: would the recommendation help players learn or replace the decision they are supposed to make?
+Project Marsh Warden is a fictional game used across the workbook collection. The designer wants players to interpret a creature's behavior and choose where to place a lure. The proposal to recommend a placement raises question MW-01: would the recommendation help players learn or replace the decision they are supposed to make?
 
 | Stage | What the designer records |
 |---|---|
@@ -135,7 +146,7 @@ Keep the same question ID when you move between workbooks. Don't copy the entire
 
 ## Connect the deliverables without duplicating the work
 
-You don't need eleven separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
+You don't need twelve separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
 
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
@@ -150,6 +161,7 @@ You don't need eleven separate documents for every project. A small prototype ma
 | Content Design Framework | Supported content, coverage and workflow obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Mid-Dev Design Health Brief | Diagnosis, decisions, unresolved risks and regression evidence | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 | Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |
+| Production-Conscious Design Solution Brief | Approved alternative, protected requirements, affected work and acceptance conditions | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
 
 When an established mechanic needs a tuning investigation, carry its current rules and representative cases from the feature or systems brief into the Balance & Tuning Workbook. Carry the candidate and remaining experience questions into the playtest brief. These are possible handoffs, not a required sequence. A feature contract may be needed before a prototype; a systemic question may precede an individual feature. Return to whichever record owns the decision when evidence changes it.
 
