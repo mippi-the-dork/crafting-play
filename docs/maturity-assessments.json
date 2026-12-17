@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "4b2e44fac693c80f7befbc16835b038dae9a32b46a521c7a9b32505101f415c9",
+    "sha256": "afebf572ae2c2be06c02f15f5e672797f49ddb8f7aa7875b225b10e79510f737",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13472,16 +13472,16 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Prior eight descriptions reviewed; added Content Design & Scaling description checked against manuscript. Pass 286: added Balance & Tuning directory description checked against manuscript.",
+      "accuracy": "Prior eight descriptions reviewed; added Content Design & Scaling description checked against manuscript. Pass 286: added Balance & Tuning directory description checked against manuscript. Pass 379: added Finding the Fun source-reviewed description.",
       "depth": "Explains stage and problem-based selection, scope, small worksheets and continuity within directory scope.",
       "application": "Direct paths to full workbooks and four copy-ready worksheets. Added Balance investigation quick-card route and master brief handoff.",
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Sixteen workbook discovery and handoff entries; rendered navigation pending.",
+      "integration": "Seventeen workbook discovery and handoff entries; rendered navigation pending.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Revised directory requires rendered link and responsive review.",
-      "completeness": "All sixteen workbooks represented; unpublished candidates excluded."
+      "completeness": "All seventeen workbooks represented; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
@@ -13830,6 +13830,35 @@
       "references": "Original People Make Games interview link identified; independent source review pending.",
       "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
       "completeness": "Five phases, diagnostics, protocols, templates and worked brief."
+    }
+  },
+  "Game Design/Workbooks & Tools/Cross-Production/Finding the Fun - Designing Rewarding Gameplay Workbook.md": {
+    "sha256": "38b34ef94ff9a9f0eea5f8da940531001529989c3b6d1e406586bd60acaeca08",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Authoring-side source review; independent subject review pending.",
+      "depth": "Five phases from journey and destination through preservation and scaling.",
+      "application": "Eight copy-ready templates and worked exercises; independent learner review pending.",
+      "examples": "Fictional MW-07 exploratory and comparison evidence.",
+      "verification": "Prospective criteria and arithmetic reviewed in manuscript preparation; independent verification pending.",
+      "readability": "Five phases, five diagnostics, ten protocols, eight balanced fence pairs.",
+      "integration": "Six related source permalinks verified; directory discovery, worksheet and handoff registered; rendered navigation pending.",
+      "references": "Original fictional teaching scenarios and internal references only.",
+      "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
+      "completeness": "Five phases and master deliverable complete."
     }
   }
 }
