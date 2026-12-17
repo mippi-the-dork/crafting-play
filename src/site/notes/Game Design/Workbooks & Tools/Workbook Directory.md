@@ -22,6 +22,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 | Solve a production constraint by changing the design while preserving player value | [Production-Conscious Game Design Workbook](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/) |
+| Write for the people using design documentation and keep their information current | [Game Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/) |
 
 ## Workbooks by development stage
 
@@ -121,6 +122,14 @@ Separate the intended experience from its proposed implementation, investigate p
 - Output: a Production-Conscious Design Solution Brief.
 - Start small: [Production-conscious design card](/game-design/workbooks-and-tools/cross-production/production-conscious-game-design-workbook/#quick-worksheet-investigate-one-production-constraint).
 
+**[Game Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/)**
+
+Identify reader needs, choose useful artifacts, communicate requirements clearly, establish authoritative information and maintain it as development changes.
+
+- Bring: a design subject, existing records or the supplied fictional packet, intended readers and a representative change.
+- Output: a Game Design Documentation Framework.
+- Start small: [Documentation purpose card](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/#quick-worksheet-make-a-document-useful-to-its-reader).
+
 ### Post-Mortem
 
 **[[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]]**
@@ -146,7 +155,7 @@ Keep the same question ID when you move between workbooks. Don't copy the entire
 
 ## Connect the deliverables without duplicating the work
 
-You don't need twelve separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
+You don't need thirteen separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
 
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
@@ -162,6 +171,7 @@ You don't need twelve separate documents for every project. A small prototype ma
 | Mid-Dev Design Health Brief | Diagnosis, decisions, unresolved risks and regression evidence | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 | Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |
 | Production-Conscious Design Solution Brief | Approved alternative, protected requirements, affected work and acceptance conditions | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
+| Game Design Documentation Framework | Reader needs, authoritative references, open decisions and maintenance responsibilities | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
 
 When an established mechanic needs a tuning investigation, carry its current rules and representative cases from the feature or systems brief into the Balance & Tuning Workbook. Carry the candidate and remaining experience questions into the playtest brief. These are possible handoffs, not a required sequence. A feature contract may be needed before a prototype; a systemic question may precede an individual feature. Return to whichever record owns the decision when evidence changes it.
 

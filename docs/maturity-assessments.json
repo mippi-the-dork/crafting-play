@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "f24dd43ee5cfbe91c22e7a33a6dff01b20caf5a42295c98eb88427c0afb100f5",
+    "sha256": "091645e729e96b3860130c21d713ee639d7686ccfd6259e145d81ef92a505120",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13478,10 +13478,10 @@
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Twelve workbook discovery and handoff entries prepared; rendered navigation pending.",
+      "integration": "Thirteen workbook discovery and handoff entries prepared; rendered navigation pending.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Revised directory requires rendered link and responsive review.",
-      "completeness": "All ten current workbooks represented; unpublished candidates excluded."
+      "completeness": "All thirteen current workbooks represented; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
@@ -13712,8 +13712,37 @@
       "readability": "Five ordered phases, five diagnostics, ten protocols and eight balanced templates; rendered review pending.",
       "integration": "Sixteen registered internal destinations verified; directory discovery and handoff prepared.",
       "references": "Original fictional teaching example; internal references only.",
-      "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
+      "presentation": "Owner confirmed deployment and initial visual review after CI run 49965104674; detailed responsive, keyboard, clipboard and link review pending.",
       "completeness": "Five phases, diagnostics, protocols, templates, worked brief and closure checklist."
+    }
+  },
+  "Game Design/Workbooks & Tools/Cross-Production/Game Design Documentation Workbook.md": {
+    "sha256": "602a6d5da602975bd146fff52ce0df8be06d899ca6a49c1fe041a3f471bbcd79",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Authoring-side continuity and editorial review; independent subject review pending.",
+      "depth": "Five phases covering reader needs, artifact selection, communication, integrity and maintenance.",
+      "application": "Eight copy-ready templates, paper exercises, full and lightweight frameworks; independent learner pending.",
+      "examples": "Fictional Project Marsh Warden MW-04 records, conflicting sources, maintenance events and worked master framework.",
+      "verification": "Source-level exercise review and structural checks; independent reader and subject verification pending.",
+      "readability": "Five phases, five diagnostics, ten protocols, eight Markdown templates and nine balanced fence pairs; rendered review pending.",
+      "integration": "Six registered internal destinations checked; directory discovery, quick worksheet and handoff prepared.",
+      "references": "Original fictional teaching records and internal references only.",
+      "presentation": "Rendered responsive, keyboard, clipboard, diagram and link review pending.",
+      "completeness": "Five phases, diagnostics, protocols, eight templates, worked framework and readiness criteria."
     }
   }
 }
