@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "868fcf1847440503aefb0da80ac1908e77faac6cc81c26dd1da7194b68ea8685",
+      "sha256": "c06ef30cb3ecbc40c58e4ddb6130ef29ac08963c1ef326879dc6e0f33e5bdaa0",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6130,7 +6130,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Live Iteration Workbook.md",
-      "sha256": "8995e5d3c15c330dbcc80623d59a46a2049d9076e1c2e227ca9a5ae38ac92659",
+      "sha256": "daa49c03e4f03fde7583d05c90e57b3932321e160b028768b1c3530d8e0c2e73",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/live-iteration-workbook/index.html",
       "checks": [
         "heading hierarchy",
@@ -6210,6 +6210,19 @@
       "note": "Game Design/Workbooks & Tools/Cross-Production/Finding the Fun Workbook.md",
       "sha256": "e9a2e5ba3aac468c637492bbdfabafac459325585fdd37ba38882385b63af86b",
       "url": "/game-design/workbooks-and-tools/cross-production/finding-the-fun-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Production & Maintenance/Post-Launch Support Workbook.md",
+      "sha256": "036406ed768b61db97d1b0553b57732269fb7bde522049bf6f71ca848435b82d",
+      "url": "/game-design/workbooks-and-tools/production-and-maintenance/post-launch-support-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

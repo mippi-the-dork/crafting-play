@@ -17,7 +17,7 @@ Feedback identifies experiences worth investigating. It does not necessarily ide
 - **Protect Existing Commitments:** Account for progression, learned strategies and earned rewards.
 - **Keep the Decision Reversible:** Establish how you will recognize an unsuccessful intervention.
 
-Read [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals|Live Game Design Fundamentals]] for the surrounding production context. This workbook concentrates on an investigation of an existing player experience rather than the operation of the entire live service.
+Read [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals|Live Game Design Fundamentals]] for the surrounding production context. This workbook concentrates on an investigation of an existing player experience rather than the operation of the entire live service. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Post-Launch Support Workbook|Post-Launch Support Workbook]] to qualify that investigation against the wider support portfolio, continuing obligations and lifecycle decisions.
 
 ### 2. Prerequisites: What to Bring to This Session
 

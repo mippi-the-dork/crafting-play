@@ -18,6 +18,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook\|Playtesting Workbook]] |
 | Adjust established parameters and preserve intended option relationships | [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook\|Balance & Tuning Workbook]] |
 | Investigate live feedback and evaluate a bounded intervention | [Live Iteration Workbook](/game-design/workbooks-and-tools/production-and-maintenance/live-iteration-workbook/) |
+| Plan sustainable support for a released game, including maintenance, compatibility and lifecycle commitments | [Post-Launch Support Workbook](/game-design/workbooks-and-tools/production-and-maintenance/post-launch-support-workbook/) |
 | Expand a working activity into a sustainable family of content | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook\|Content Design Workbook]] |
 | Diagnose a problem in a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Learn from a finished game, cancelled project or completed milestone | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
@@ -124,6 +125,14 @@ Investigate the need for a late-production change, trace affected work, compare 
 - Output: a Late-Production Design Change Brief.
 - Start small: [Late-production change card](/game-design/workbooks-and-tools/production-and-maintenance/late-production-changes-workbook/#quick-worksheet-investigate-one-late-production-change).
 
+**[Post-Launch Support Workbook](/game-design/workbooks-and-tools/production-and-maintenance/post-launch-support-workbook/)**
+
+Plan the work a released game needs, protect existing player commitments, evaluate support capacity, qualify release and recovery decisions, and review the remaining product lifecycle.
+
+- Bring: a released game, supported versions, player commitments, backlog, current capacity and release obligations.
+- Output: a Post-Launch Support Brief.
+- Start small: [Post-launch commitment card](/game-design/workbooks-and-tools/production-and-maintenance/post-launch-support-workbook/#quick-worksheet-qualify-a-post-launch-commitment).
+
 ### Cross-Production
 
 **[Production Design Workbook](/game-design/workbooks-and-tools/cross-production/production-design-workbook/)**
@@ -191,7 +200,7 @@ Keep the same question ID when you move between workbooks. Don't copy the entire
 
 ## Connect the deliverables without duplicating the work
 
-You don't need seventeen separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
+You don't need eighteen separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
 
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
@@ -202,7 +211,8 @@ You don't need seventeen separate documents for every project. A small prototype
 | Systems Dependency Brief | Affected relationships, invariants and combination cases | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook\|Content Design Workbook]] |
 | Playtest & Iteration Brief | Observations, evidence limits and next decision | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Balance & Tuning Brief | Parameter revision, protected relationships, comparison cases and regression obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook\|Playtesting Workbook]] |
-| Live Iteration Brief | Evidence, protected outcomes, release disposition and outstanding commitments | [Playtesting Workbook](/game-design/workbooks-and-tools/production-and-maintenance/playtesting-workbook/) |
+| Live Iteration Brief | Evidence, protected outcomes, release disposition and outstanding commitments | [Playtesting Workbook](/game-design/workbooks-and-tools/production-and-maintenance/playtesting-workbook/) or [Post-Launch Support Workbook](/game-design/workbooks-and-tools/production-and-maintenance/post-launch-support-workbook/) |
+| Post-Launch Support Brief | Protected commitments, portfolio, release and recovery requirements, unresolved support obligations | [Live Iteration Workbook](/game-design/workbooks-and-tools/production-and-maintenance/live-iteration-workbook/) or [Design Autopsy Workbook](/game-design/workbooks-and-tools/post-mortem/design-autopsy-workbook/) |
 | Content Design Framework | Supported content, coverage and workflow obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Mid-Dev Design Health Brief | Diagnosis, decisions, unresolved risks and regression evidence | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 | Design Autopsy Brief | Contextual lessons and their supporting evidence | [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] |

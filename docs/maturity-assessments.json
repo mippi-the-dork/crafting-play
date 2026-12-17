@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "868fcf1847440503aefb0da80ac1908e77faac6cc81c26dd1da7194b68ea8685",
+    "sha256": "c06ef30cb3ecbc40c58e4ddb6130ef29ac08963c1ef326879dc6e0f33e5bdaa0",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13472,16 +13472,16 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Prior eight descriptions reviewed; added Content Design & Scaling description checked against manuscript. Pass 286: added Balance & Tuning directory description checked against manuscript. Pass 379: added Finding the Fun source-reviewed description.",
+      "accuracy": "Prior eight descriptions reviewed; added Content Design & Scaling description checked against manuscript. Pass 286: added Balance & Tuning directory description checked against manuscript. Pass 379: added Finding the Fun source-reviewed description. Pass 381: added Post-Launch Support selection and scope, checked against the manuscript and distinguished from Live Iteration.",
       "depth": "Explains stage and problem-based selection, scope, small worksheets and continuity within directory scope.",
-      "application": "Direct paths to full workbooks and four copy-ready worksheets. Added Balance investigation quick-card route and master brief handoff.",
+      "application": "Direct paths to full workbooks and four copy-ready worksheets. Added Balance investigation quick-card route and master brief handoff. Added commitment card and Post-Launch Support Brief transfer routes.",
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Seventeen workbook discovery and handoff entries; rendered navigation pending.",
+      "integration": "Eighteen workbook discovery and handoff entries; rendered navigation pending. Pass 381 verified new discovery, stage, quick-card and handoff routes in source.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Revised directory requires rendered link and responsive review.",
-      "completeness": "All seventeen workbooks represented; unpublished candidates excluded."
+      "completeness": "All eighteen workbooks represented; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook.md": {
@@ -13659,7 +13659,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Live Iteration Workbook.md": {
-    "sha256": "8995e5d3c15c330dbcc80623d59a46a2049d9076e1c2e227ca9a5ae38ac92659",
+    "sha256": "daa49c03e4f03fde7583d05c90e57b3932321e160b028768b1c3530d8e0c2e73",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13681,7 +13681,7 @@
       "examples": "Five fictional Wayfarer evidence packets and worked brief.",
       "verification": "23 numerical checks passed; independent learner and production validation pending.",
       "readability": "Five ordered phases and nine balanced templates; rendered review pending. Owner confirmed initial live visual review; no detailed presentation or learner verification claim.",
-      "integration": "Eleven unique internal destinations verified; directory discovery, quick card and deliverable routes prepared.",
+      "integration": "Eleven unique internal destinations verified; directory discovery, quick card and deliverable routes prepared. Pass 381: added a reciprocal source-verified link to Post-Launch Support for portfolio, commitments and lifecycle review.",
       "references": "Original fictional example; internal references only.",
       "presentation": "Responsive, keyboard, clipboard and rendered link review pending. Pass 303 CI succeeded (49898694440); owner confirmed deployment and initial visual rendering. Detailed responsive, keyboard, clipboard and link checks remain pending.",
       "completeness": "Five phases, diagnostics, protocols, worksheets, worked brief and closure checklist."
@@ -13859,6 +13859,35 @@
       "references": "Original fictional teaching scenarios and internal references only.",
       "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
       "completeness": "Five phases and master deliverable complete."
+    }
+  },
+  "Game Design/Workbooks & Tools/Production & Maintenance/Post-Launch Support Workbook.md": {
+    "sha256": "036406ed768b61db97d1b0553b57732269fb7bde522049bf6f71ca848435b82d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Authoring-side source review; independent subject review pending. Compared scope with Live Iteration and existing Sustainable Live Production, Live Content Cadence and Roadmaps, Feature Rollouts and Compatibility, Rollback Recovery and Compensation, Live Incident Triage and Sunset and Long-Term Access chapters.",
+      "depth": "Five phases from support contract and capacity through existing state, release/recovery and lifecycle transition. Distinguishes support from individual live experience investigation.",
+      "application": "Quick card, five phase entries, release disposition card and master brief with worked MW-08 case; independent learner review pending.",
+      "examples": "Fictional Project Marsh Warden MW-08 with explicit capacity estimates, protected badge ownership cases, incomplete monitoring and future support options.",
+      "verification": "Source-level arithmetic and example requirements checked; no live deployment, real player observation, technical migration test or independent verification performed.",
+      "readability": "Five phases, five diagnostics, ten resolution protocols and eight balanced fenced Markdown templates. Compared architecture and voice with Concept Stress-Test, Design Health Check, Live Iteration and Finding the Fun.",
+      "integration": "Verified qualified source targets and directory quick-card, discovery, stage, handoff and reciprocal Live Iteration link; rendered navigation pending.",
+      "references": "Original fictional teaching records and internal resource links only; no external attributed claims.",
+      "presentation": "Rendered review at 390, 768 and 1440 px, keyboard, clipboard, link and reader review pending.",
+      "completeness": "Complete five-phase exercise, eight copy-ready templates, worked master brief, completion checks and routes to other workbooks."
     }
   }
 }
