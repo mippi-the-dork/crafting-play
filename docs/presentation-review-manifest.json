@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "56a22f7058edf56ead2b1005b1b4623d0f21f50923ac4879d5aed4e686f073f1",
+      "sha256": "a5ee01bc9ca905274d2957023de61bcd9e2ae3379342b1d38c1a08b9de11f003",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6171,6 +6171,19 @@
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Late-Production Design & Change Management Workbook.md",
       "sha256": "74f7bf206315b16b12d1312235d5beda4a005f7d2f42aa8905757fc9fe4df174",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Cross-Production/Design Conviction, Iteration & Pivoting Workbook.md",
+      "sha256": "6732ce6f3e3013af6df4964771c85b2e5587862068da456bdc90dad9e622ecd7",
+      "url": "/game-design/workbooks-and-tools/cross-production/design-conviction-iteration-and-pivoting-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",

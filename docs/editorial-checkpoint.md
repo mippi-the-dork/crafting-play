@@ -1329,3 +1329,9 @@ Pass 328 CI 49965104674 succeeded; owner confirmed Production-Conscious workbook
 ## Late-Production Design & Change Management Workbook, passes 340–347
 
 Pass 338 CI 50000988505 succeeded. Prepared fourteenth workbook (Production & Maintenance), fictional Project Wayfarer WF-02, five phases, five diagnostics, ten protocols, eight templates and worked master brief. Capacity arithmetic, eleven internal destinations and eight balanced fence pairs checked. Directory and source hashes registered; 475 maturity and presentation entries. Needs Polish; no promotions or workflow changes. Next: publish workbook, directory and three metadata files in one commit; verify CI and deployment. Independent learner, subject and rendered review pending.
+
+## Design Conviction, Iteration & Pivoting Workbook, passes 351–359
+
+Pass 350 verified CI 50017659942 and 50018372318 succeeded. Prepared fifteenth workbook (Cross-Production), fictional Project Marsh Warden MW-05, five phases, five diagnostics, ten protocols, eight templates and worked master brief. Eight registered destinations and eight balanced fence pairs checked. Directory and source hashes registered; 476 maturity and presentation entries. Needs Polish; no promotions or workflow changes. Next: publish workbook, directory and three metadata files in one commit; verify CI and deployment. Independent learner, subject and rendered review pending.
+
+Remaining workbook order: Collaborative Game Design & Cross-Disciplinary Problem-Solving; Finding the Fun: Designing Rewarding Gameplay; Post-Launch Support; Player Journey & Onboarding; Level & Encounter Design; Progression & Reward Design. Target 21 workbooks. Verify the Wolfenstein: Enemy Territory audio anecdote before citing it; avoid unsupported department or causal claims. Keep the existing three fictional projects and workbook structure. Broader malformed-link audit deferred by owner.

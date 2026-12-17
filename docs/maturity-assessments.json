@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "56a22f7058edf56ead2b1005b1b4623d0f21f50923ac4879d5aed4e686f073f1",
+    "sha256": "a5ee01bc9ca905274d2957023de61bcd9e2ae3379342b1d38c1a08b9de11f003",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13478,10 +13478,10 @@
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Fourteen workbook discovery and handoff entries prepared; rendered navigation pending.",
+      "integration": "Fifteen workbook discovery and handoff entries prepared; rendered navigation pending.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Revised directory requires rendered link and responsive review.",
-      "completeness": "All fourteen workbooks represented in prepared publication; other unpublished candidates excluded."
+      "completeness": "All fifteen workbooks represented in prepared publication; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
@@ -13772,6 +13772,35 @@
       "references": "Original fictional teaching records and internal references only.",
       "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
       "completeness": "Five phases, diagnostics, protocols, eight templates and worked master brief."
+    }
+  },
+  "Game Design/Workbooks & Tools/Cross-Production/Design Conviction, Iteration & Pivoting Workbook.md": {
+    "sha256": "6732ce6f3e3013af6df4964771c85b2e5587862068da456bdc90dad9e622ecd7",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Authoring-side continuity review; independent subject review pending.",
+      "depth": "Five phases from design intent through decision follow-through.",
+      "application": "Eight copy-ready templates and paper exercises; independent learner review pending.",
+      "examples": "Fictional Project Marsh Warden MW-05, P1–P3, E1–E15 and worked master brief.",
+      "verification": "Capacity and participant arithmetic checked; independent verification pending.",
+      "readability": "Five phases, five diagnostics, ten protocols and eight balanced fence pairs.",
+      "integration": "Eight registered internal destinations; directory discovery, quick worksheet and handoff prepared.",
+      "references": "Original fictional teaching records and internal references only.",
+      "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
+      "completeness": "Five phases, five diagnostics, ten protocols, eight templates and worked master brief."
     }
   }
 }
