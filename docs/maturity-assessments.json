@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "a5ee01bc9ca905274d2957023de61bcd9e2ae3379342b1d38c1a08b9de11f003",
+    "sha256": "4b2e44fac693c80f7befbc16835b038dae9a32b46a521c7a9b32505101f415c9",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13478,10 +13478,10 @@
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Fifteen workbook discovery and handoff entries prepared; rendered navigation pending.",
+      "integration": "Sixteen workbook discovery and handoff entries; rendered navigation pending.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Revised directory requires rendered link and responsive review.",
-      "completeness": "All fifteen workbooks represented in prepared publication; unpublished candidates excluded."
+      "completeness": "All sixteen workbooks represented; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design & Specification Workbook.md": {
@@ -13801,6 +13801,35 @@
       "references": "Original fictional teaching records and internal references only.",
       "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
       "completeness": "Five phases, five diagnostics, ten protocols, eight templates and worked master brief."
+    }
+  },
+  "Game Design/Workbooks & Tools/Cross-Production/Collaborative Game Design & Cross-Disciplinary Problem-Solving Workbook.md": {
+    "sha256": "090991f1d3b44d1b0f838d07f8af60d1ff67b2fe7d44034f39315af77a6b1cec",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Source review; independent subject review pending.",
+      "depth": "Five phases from problem ownership through integrated verification.",
+      "application": "Eight phase and master templates plus quick worksheet; independent learner review pending.",
+      "examples": "Fictional MW-06, E01 through E14 and worked brief.",
+      "verification": "Counts and capacity arithmetic checked; independent verification pending.",
+      "readability": "Five phases, five diagnostics, ten protocols, nine balanced fence pairs.",
+      "integration": "Two manuscript destinations verified in GitHub; directory discovery, worksheet and handoff registered.",
+      "references": "Original People Make Games interview link identified; independent source review pending.",
+      "presentation": "Rendered responsive, keyboard, clipboard and link review pending.",
+      "completeness": "Five phases, diagnostics, protocols, templates and worked brief."
     }
   }
 }

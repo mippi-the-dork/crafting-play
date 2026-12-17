@@ -25,6 +25,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Write for the people using design documentation and keep their information current | [Game Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/) |
 | Evaluate a late-production change against existing commitments and release obligations | [Late-Production Design & Change Management Workbook](/game-design/workbooks-and-tools/production-and-maintenance/late-production-design-and-change-management-workbook/) |
 | Decide whether a design deserves continued investment, a pivot or closure | [Design Conviction, Iteration & Pivoting Workbook](/game-design/workbooks-and-tools/cross-production/design-conviction-iteration-and-pivoting-workbook/) |
+| Investigate a design problem with relevant disciplines and compare competing solutions | [Collaborative Game Design & Cross-Disciplinary Problem-Solving Workbook](/game-design/workbooks-and-tools/cross-production/collaborative-game-design-and-cross-disciplinary-problem-solving-workbook/) |
 
 ## Workbooks by development stage
 
@@ -148,6 +149,14 @@ Separate the intended experience from the preferred solution, qualify successive
 - Output: a Design Conviction & Iteration Decision Brief.
 - Start small: [Design conviction card](/game-design/workbooks-and-tools/cross-production/design-conviction-iteration-and-pivoting-workbook/#quick-worksheet-decide-whether-a-design-deserves-another-iteration).
 
+**[Collaborative Game Design & Cross-Disciplinary Problem-Solving Workbook](/game-design/workbooks-and-tools/cross-production/collaborative-game-design-and-cross-disciplinary-problem-solving-workbook/)**
+
+Investigate player-facing problems with relevant specialists, compare proposals on evidence and establish accountable decisions and verification.
+
+- Bring: a playable problem, intended experience, observations and available capacity.
+- Output: a Collaborative Design Problem-Solving Brief.
+- Start small: [Collaborative Problem Note](/game-design/workbooks-and-tools/cross-production/collaborative-game-design-and-cross-disciplinary-problem-solving-workbook/#quick-worksheet-collaborative-problem-note).
+
 ### Post-Mortem
 
 **[[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook|Design Autopsy Workbook]]**
@@ -173,7 +182,7 @@ Keep the same question ID when you move between workbooks. Don't copy the entire
 
 ## Connect the deliverables without duplicating the work
 
-You don't need fifteen separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
+You don't need sixteen separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
 
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
@@ -192,6 +201,7 @@ You don't need fifteen separate documents for every project. A small prototype m
 | Game Design Documentation Framework | Reader needs, authoritative references, open decisions and maintenance responsibilities | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
 | Late-Production Design Change Brief | Approved scope, protected behavior, candidate evidence and outstanding release obligations | [Game Design Documentation Workbook](/game-design/workbooks-and-tools/cross-production/game-design-documentation-workbook/) |
 | Design Conviction & Iteration Decision Brief | Protected experience, decision, evidence limits and authorized next investigation | [Prototype Planning & Evaluation Workbook](/game-design/workbooks-and-tools/pre-production/prototype-planning-and-evaluation-workbook/) |
+| Collaborative Design Problem-Solving Brief | Protected experience, candidate evidence, accountable decision and open verification | [Feature Design & Specification Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-and-specification-workbook/) |
 
 When an established mechanic needs a tuning investigation, carry its current rules and representative cases from the feature or systems brief into the Balance & Tuning Workbook. Carry the candidate and remaining experience questions into the playtest brief. These are possible handoffs, not a required sequence. A feature contract may be needed before a prototype; a systemic question may precede an individual feature. Return to whichever record owns the decision when evidence changes it.
 
