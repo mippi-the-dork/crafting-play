@@ -14,6 +14,7 @@ You don't need to finish a workbook to start making a game. Use one when it help
 | Stress-test a pitch before committing to production | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] |
 | Investigate a design assumption before committing development resources | [[Game Design/Workbooks & Tools/Pre-Production/Prototyping Workbook\|Prototyping Workbook]] |
 | Map interacting mechanics and investigate the consequences of changing shared rules | [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook\|Systems Design Workbook]] |
+| Teach players to understand and independently apply a mechanic | [Onboarding Workbook](/game-design/workbooks-and-tools/pre-production/onboarding-workbook/) |
 | Communicate a feature's rules, boundaries and acceptance criteria | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook\|Feature Design Workbook]] |
 | Plan a playtest, interpret evidence and validate a change | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook\|Playtesting Workbook]] |
 | Adjust established parameters and preserve intended option relationships | [[Game Design/Workbooks & Tools/Production & Maintenance/Balance & Tuning Workbook\|Balance & Tuning Workbook]] |
@@ -66,6 +67,14 @@ Map gameplay relationships, establish shared rules, trace feedback loops and rec
 - Bring: intended player decisions, current rules, representative states and known interactions.
 - Output: a Systems Dependency Brief.
 - Start small: [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook#Quick worksheet: trace one gameplay dependency|System interaction card]].
+
+**[Onboarding Workbook](/game-design/workbooks-and-tools/pre-production/onboarding-workbook/)**
+
+Define what players need to learn, sequence the teaching situations, preserve necessary assistance and investigate whether players can apply the rule in a new situation.
+
+- Bring: an intended mechanic, player learning requirements, representative situations and current teaching or help behavior.
+- Output: a Player Onboarding Brief.
+- Start small: [Learning objective card](/game-design/workbooks-and-tools/pre-production/onboarding-workbook/#quick-worksheet-define-one-learning-objective).
 
 ### Production & Maintenance
 
@@ -200,7 +209,7 @@ Keep the same question ID when you move between workbooks. Don't copy the entire
 
 ## Connect the deliverables without duplicating the work
 
-You don't need eighteen separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
+You don't need nineteen separate documents for every project. A small prototype may have one working record containing intent, a temporary contract, a test and its result. A larger team may need separate records with different owners. The important thing is that each decision has an identifiable source and the people relying on it can find the current version.
 
 | When you have... | Carry forward... | Use next when needed |
 |---|---|---|
@@ -209,6 +218,7 @@ You don't need eighteen separate documents for every project. A small prototype 
 | Prototype Evaluation Brief | Tested conditions, limitations and candidate rules | [[Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook\|Feature Design Workbook]] |
 | Feature Design Specification | Shared rules, open decisions and acceptance cases | [[Game Design/Workbooks & Tools/Pre-Production/Systems Design Workbook\|Systems Design Workbook]] |
 | Systems Dependency Brief | Affected relationships, invariants and combination cases | [[Game Design/Workbooks & Tools/Production & Maintenance/Content Design Workbook\|Content Design Workbook]] |
+| Player Onboarding Brief | Learning requirements, teaching sequence, assistance rules, transfer cases and unresolved evidence | [Playtesting Workbook](/game-design/workbooks-and-tools/production-and-maintenance/playtesting-workbook/) or [Feature Design Workbook](/game-design/workbooks-and-tools/production-and-maintenance/feature-design-workbook/) |
 | Playtest & Iteration Brief | Observations, evidence limits and next decision | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
 | Balance & Tuning Brief | Parameter revision, protected relationships, comparison cases and regression obligations | [[Game Design/Workbooks & Tools/Production & Maintenance/Playtesting Workbook\|Playtesting Workbook]] |
 | Live Iteration Brief | Evidence, protected outcomes, release disposition and outstanding commitments | [Playtesting Workbook](/game-design/workbooks-and-tools/production-and-maintenance/playtesting-workbook/) or [Post-Launch Support Workbook](/game-design/workbooks-and-tools/production-and-maintenance/post-launch-support-workbook/) |

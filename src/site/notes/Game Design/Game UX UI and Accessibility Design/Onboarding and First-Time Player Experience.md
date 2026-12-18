@@ -124,6 +124,8 @@ onboarding-transfer
 
 This tiny demonstration illustrates the difference in task structure. It is not a measurement of learning: the rule remains visible, the task is trivial and repeated attempts are allowed. In a playtest, record independent first attempts and distinguish remembered instructions from understanding. Retain required accessibility support.
 
+For a guided project exercise, use the [Onboarding Workbook](/game-design/workbooks-and-tools/pre-production/onboarding-workbook/) to define learning requirements, plan teaching and assistance, investigate transfer and produce a Player Onboarding Brief.
+
 ## Further reading
 
 - Celia Hodent, [*The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*](https://www.gdcvault.com/play/1023231/The-Gamer-s-Brain-Part), GDC (2016).

@@ -116,7 +116,7 @@
     }
   },
   "Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience.md": {
-    "sha256": "0c9e6c138281ba129e409d518128cec820ed4f8eef7fccccbefbc273f051a8e8",
+    "sha256": "d63bd686a7d8c28d786aa7d1ed66f538849bc903bd8ebae208ebcb14319f0e96",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -138,7 +138,7 @@
       "examples": "Fictional power and shape tasks are explicitly scoped; fixed shape answers do not establish measured learning. New 12-participant fictional fixture distinguishes assistance levels.",
       "verification": "Earlier transferAnswer and renderer inspection retained as historical evidence; pass 171 arithmetic checked. Comprehensive verification against changed source pending. Pass 178 confirmed current source hash, recalculated independent and overall completion, and verified successful pass 174 repository workflow. Actual participant evidence and comprehensive verification remain pending.",
       "readability": "Consolidated repeated guidance about removing prompts and clarified the role of accessible cues.",
-      "integration": "All 15 current wiki occurrences checked against pinned source destinations, including the exact Marsh Warden heading. Rendered navigation remains separate.",
+      "integration": "All 15 current wiki occurrences checked against pinned source destinations, including the exact Marsh Warden heading. Rendered navigation remains separate. Pass 388 added contextual link to the Onboarding Workbook.",
       "references": "Official GDC Vault session 1023231 and author's thegamersbrain.com site plus CRC Press 2017 bibliographic metadata verified. Added authoritative destinations; no claim of unrestricted full book access.",
       "presentation": "Earlier CI capture applies to prior hash only; direct rendered inspection and fresh capture pending.",
       "completeness": "Covers first-time path and later unfamiliar systems, including skip, help and testing; not a complete accessibility standard."
@@ -13456,7 +13456,7 @@
     }
   },
   "Game Design/Workbooks & Tools/Workbook Directory.md": {
-    "sha256": "c06ef30cb3ecbc40c58e4ddb6130ef29ac08963c1ef326879dc6e0f33e5bdaa0",
+    "sha256": "9f573ea7f886c03e7a32104896cdb7d0f7594af0fcb46e0c02b776d9928fa048",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -13472,16 +13472,16 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Prior eight descriptions reviewed; added Content Design & Scaling description checked against manuscript. Pass 286: added Balance & Tuning directory description checked against manuscript. Pass 379: added Finding the Fun source-reviewed description. Pass 381: added Post-Launch Support selection and scope, checked against the manuscript and distinguished from Live Iteration.",
+      "accuracy": "Prior eight descriptions reviewed; added Content Design & Scaling description checked against manuscript. Pass 286: added Balance & Tuning directory description checked against manuscript. Pass 379: added Finding the Fun source-reviewed description. Pass 381: added Post-Launch Support selection and scope, checked against the manuscript and distinguished from Live Iteration. Pass 388 added Onboarding selection guidance checked against the reviewed manuscript.",
       "depth": "Explains stage and problem-based selection, scope, small worksheets and continuity within directory scope.",
-      "application": "Direct paths to full workbooks and four copy-ready worksheets. Added Balance investigation quick-card route and master brief handoff. Added commitment card and Post-Launch Support Brief transfer routes.",
+      "application": "Direct paths to full workbooks and four copy-ready worksheets. Added Balance investigation quick-card route and master brief handoff. Added commitment card and Post-Launch Support Brief transfer routes. Added learning objective card and Player Onboarding Brief handoff.",
       "examples": "Marsh Warden MW-01 illustrates how a decision persists across four stages.",
       "verification": "Source-level route review only; representative reader navigation and rendered filetree checks pending.",
       "readability": "Concise sections, short lists and two-column tables inspected in source; mobile rendering pending. Added short contextual routing section in existing Markdown style; rendered review remains pending.",
-      "integration": "Eighteen workbook discovery and handoff entries; rendered navigation pending. Pass 381 verified new discovery, stage, quick-card and handoff routes in source.",
+      "integration": "Nineteen workbooks represented; Pass 388 added discovery, stage, quick-card and handoff routes. Rendered navigation pending.",
       "references": "Original directory of internal instructional resources; no external attributed claims.",
       "presentation": "Revised directory requires rendered link and responsive review.",
-      "completeness": "All eighteen workbooks represented; unpublished candidates excluded."
+      "completeness": "All nineteen published workbooks represented; unpublished candidates excluded."
     }
   },
   "Game Design/Workbooks & Tools/Production & Maintenance/Feature Design Workbook.md": {
@@ -13888,6 +13888,35 @@
       "references": "Original fictional teaching records and internal resource links only; no external attributed claims.",
       "presentation": "Rendered review at 390, 768 and 1440 px, keyboard, clipboard, link and reader review pending.",
       "completeness": "Complete five-phase exercise, eight copy-ready templates, worked master brief, completion checks and routes to other workbooks."
+    }
+  },
+  "Game Design/Workbooks & Tools/Pre-Production/Onboarding Workbook.md": {
+    "sha256": "c5d0864af0f3a547aa8887b9c5452b21033322ac6c6511d3db0f7b0c0c537aa5",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Pass 387 authoring-side editorial review compared existing onboarding, teaching and workbook standards; independent subject review pending.",
+      "depth": "Five phases cover learning requirements, teaching sequence, assistance, transfer evidence and integration. Distinguishes onboarding investigation from feature specification and general playtest planning.",
+      "application": "Quick card, five phase records, assistance and transfer card, and Player Onboarding Brief with worked MW-09 case; independent learner review pending.",
+      "examples": "Fictional Project Marsh Warden MW-09 patrol and lure transfer cases; novel configuration reverses useful placement, with separate range and occupied-state requirements.",
+      "verification": "Four fictional percentage-point differences independently recalculated in P387; conservative independent success excludes requested or received solution assistance, retaining necessary accessibility support. No actual player or implementation verification.",
+      "readability": "Five phases, five diagnostics, ten protocols, eight balanced fenced templates; compared original workbook architecture and voice in P387.",
+      "integration": "27 qualified links to 19 published destination notes reviewed; directory discovery, stage, quick card and handoff plus contextual chapter route added in P388. Rendered navigation pending.",
+      "references": "Original fictional evidence and internal instructional resources; no external attributed claims.",
+      "presentation": "Rendered review at 390, 768 and 1440 px, keyboard, clipboard, link and reader review pending.",
+      "completeness": "Complete guided five-phase exercise, supporting worksheet, eight copy-ready templates, worked master brief and closure checks."
     }
   }
 }

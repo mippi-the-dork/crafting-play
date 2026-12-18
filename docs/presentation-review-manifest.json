@@ -59,7 +59,7 @@
     },
     {
       "note": "Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience.md",
-      "sha256": "0c9e6c138281ba129e409d518128cec820ed4f8eef7fccccbefbc273f051a8e8",
+      "sha256": "d63bd686a7d8c28d786aa7d1ed66f538849bc903bd8ebae208ebcb14319f0e96",
       "url": "/game-design/game-ux-ui-and-accessibility-design/onboarding-and-first-time-player-experience/index.html",
       "checks": [
         "heading hierarchy",
@@ -6039,7 +6039,7 @@
     },
     {
       "note": "Game Design/Workbooks & Tools/Workbook Directory.md",
-      "sha256": "c06ef30cb3ecbc40c58e4ddb6130ef29ac08963c1ef326879dc6e0f33e5bdaa0",
+      "sha256": "9f573ea7f886c03e7a32104896cdb7d0f7594af0fcb46e0c02b776d9928fa048",
       "url": "/game-design/workbooks-and-tools/workbook-directory/index.html",
       "checks": [
         "heading hierarchy",
@@ -6223,6 +6223,19 @@
       "note": "Game Design/Workbooks & Tools/Production & Maintenance/Post-Launch Support Workbook.md",
       "sha256": "036406ed768b61db97d1b0553b57732269fb7bde522049bf6f71ca848435b82d",
       "url": "/game-design/workbooks-and-tools/production-and-maintenance/post-launch-support-workbook/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Workbooks & Tools/Pre-Production/Onboarding Workbook.md",
+      "sha256": "c5d0864af0f3a547aa8887b9c5452b21033322ac6c6511d3db0f7b0c0c537aa5",
+      "url": "/game-design/workbooks-and-tools/pre-production/onboarding-workbook/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",
